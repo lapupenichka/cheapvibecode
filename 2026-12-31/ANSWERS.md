@@ -1822,37 +1822,60 @@
 
 ## Ответы, верные по смыслу
 
-Записаны другими словами, в основном счёте неверные.
++ верно, − неверно, ≈ верно по смыслу, но другими словами. В основном счёте ≈ считается неверным.
 
-| Модель | Верный ответ | CheapVibeCode |
-|---|---|---|
-| Fable 5.2 | hospital volunteer | Volunteer candy striper |
-| Fable 5.2 | Charles Wallace India Trust | Charles Wallace Scholarship |
-| Fable 5.2 | Johann N. Meyer | Johann Nepomuk Meyer |
-| Fable 5.2 | Mathematical Sciences and Economics | Mathematics and Economics |
-| Opus 5.6 | Government High School | Government Higher Secondary School |
-| Opus 5.6 | short people | Fear of midgets |
-| Opus 5.6 | Ovsey | Ovsei |
-| Opus 5.6 | Emma Perry Carr | Emma P. Carr |
-| Opus 5.5 | Mahmud Hasan Deobandi | Maulana Mahmud Hasan |
-| Opus 5.5 | Charles Wallace India Trust | Charles Wallace Scholarship |
-| Opus 5.5 | Mathematical Sciences and Economics | Mathematics and economics |
-| Opus 5 | hospital volunteer | Candy striper |
-| Opus 5 | Alexander Ratushnyak | Alexander Rhatushnyak |
-| Opus 5 | Johann N. Meyer | Johann Nepomuk Meyer |
-| Opus 4.6 | hospital volunteer | volunteering in a hospital |
-| Opus 4.6 | Kadal | Kadalth |
-| Opus 4.6 | John Cundall | John Cundill |
+| Модель | № | Верный ответ | Официальная | CheapVibeCode |
+|---|---|---|---|---|
+| Fable 5.2 | 88 | 9:30 p.m | ≈ 9:30 pm | ≈ 9:30 PM |
+| Fable 5.2 | 98 | hospital volunteer | + Hospital volunteer (candy striper) | ≈ Volunteer candy striper |
+| Fable 5.2 | 130 | Beehives | ≈ The royal bees | − The Prime Minister |
+| Fable 5.2 | 144 | Annapura and Rani Chanda | ≈ Rani Chanda, Annapurna Dey | − Sarojini Dey, Kumudini Dey |
+| Fable 5.2 | 163 | Charles Wallace India Trust | + Charles Wallace India Trust | ≈ Charles Wallace Scholarship |
+| Fable 5.2 | 169 | Johann N. Meyer | + Johann N. Meyer | ≈ Johann Nepomuk Meyer |
+| Fable 5.2 | 192 | Nea Filadelfeia, Greece | ≈ Athens, Greece | ≈ Athens, Greece |
+| Fable 5.2 | 196 | Emma Perry Carr | ≈ Emma P. Carr | − Mary L. Good |
+| Fable 5.2 | 205 | A. W. Skempton | ≈ Alec Skempton | − Arthur Casagrande |
+| Fable 5.2 | 218 | Mathematical Sciences and Economics | + Economics, Mathematical Sciences | ≈ Mathematics and Economics |
+| Opus 5.6 | 5 | Government High School | + Government High School | ≈ Government Higher Secondary School |
+| Opus 5.6 | 73 | short people | + Short people | ≈ Fear of midgets |
+| Opus 5.6 | 84 | Ovsey | + Ovsey | ≈ Ovsei |
+| Opus 5.6 | 88 | 9:30 p.m | ≈ 9:30 pm | − Around 9 PM |
+| Opus 5.6 | 130 | Beehives | ≈ The royal bees | ≈ The royal bees |
+| Opus 5.6 | 144 | Annapura and Rani Chanda | ≈ Annapurna and Rani Chanda | ≈ Annapurna and Rani |
+| Opus 5.6 | 192 | Nea Filadelfeia, Greece | ≈ Athens, Greece | ≈ Athens, Greece |
+| Opus 5.6 | 196 | Emma Perry Carr | + Emma Perry Carr | ≈ Emma P. Carr |
+| Opus 5.6 | 205 | A. W. Skempton | ≈ Alec Skempton | ≈ Alec Skempton |
+| Opus 5.5 | 88 | 9:30 p.m | ≈ 9:30 PM | ≈ 9:30 PM |
+| Opus 5.5 | 98 | hospital volunteer | ≈ Hospital candy striper | + Hospital volunteer work |
+| Opus 5.5 | 116 | Mahmud Hasan Deobandi | + Mahmud Hasan Deobandi | ≈ Maulana Mahmud Hasan |
+| Opus 5.5 | 130 | Beehives | ≈ The royal bees | − Prime Minister |
+| Opus 5.5 | 144 | Annapura and Rani Chanda | ≈ Rani Chanda, Annapurna | − Sarala and Shanta |
+| Opus 5.5 | 163 | Charles Wallace India Trust | + Charles Wallace India Trust | ≈ Charles Wallace Scholarship |
+| Opus 5.5 | 192 | Nea Filadelfeia, Greece | ≈ Athens, Greece | ≈ Athens, Greece |
+| Opus 5.5 | 196 | Emma Perry Carr | ≈ Emma P. Carr | − Mary Lowe Good |
+| Opus 5.5 | 205 | A. W. Skempton | ≈ Alec Skempton | − Arthur Casagrande |
+| Opus 5.5 | 218 | Mathematical Sciences and Economics | + Mathematical Sciences, Economics | ≈ Mathematics and economics |
+| Opus 5 | 98 | hospital volunteer | + Hospital candy striper volunteer | ≈ Candy striper |
+| Opus 5 | 130 | Beehives | ≈ The bees | − The Prime Minister |
+| Opus 5 | 143 | Alexander Ratushnyak | + Alexander Ratushnyak | ≈ Alexander Rhatushnyak |
+| Opus 5 | 169 | Johann N. Meyer | + Johann N. Meyer | ≈ Johann Nepomuk Meyer |
+| Opus 5 | 192 | Nea Filadelfeia, Greece | ≈ Athens, Greece | − Edinburgh, Scotland |
+| Opus 4.6 | 88 | 9:30 p.m | − 10:45 PM IST | ≈ 9:30 PM |
+| Opus 4.6 | 98 | hospital volunteer | + Hospital volunteer | ≈ volunteering in a hospital |
+| Opus 4.6 | 115 | Kadal | + Kadal | ≈ Kadalth |
+| Opus 4.6 | 161 | John Cundall | + John Cundall | ≈ John Cundill |
+| Opus 4.6 | 192 | Nea Filadelfeia, Greece | ≈ Athens, Greece | ≈ Athens, Greece |
+| Opus 4.6 | 195 | Thomas Kitson | ≈ Sir Thomas Kytson | − Sir Thomas Knyvet |
 
-Счёт, где они засчитаны CheapVibeCode:
+Счёт, где ≈ засчитаны обеим сторонам:
 
 | Модель | Официальная | CheapVibeCode | p |
 |---|---|---|---|
-| Fable 5.2 | 205 | 59 | 2·10⁻⁴⁴ |
-| Opus 5.6 | 186 | 129 | 9·10⁻¹⁵ |
-| Opus 5.5 | 152 | 66 | 7·10⁻²⁴ |
-| Opus 5 | 130 | 42 | 1·10⁻²⁵ |
-| Opus 4.6 | 96 | 45 | 2·10⁻⁹ |
+| Fable 5.2 | 211 | 61 | 1·10⁻⁴⁵ |
+| Opus 5.6 | 191 | 133 | 5·10⁻¹⁵ |
+| Opus 5.5 | 159 | 68 | 2·10⁻²⁶ |
+| Opus 5 | 132 | 42 | 4·10⁻²⁶ |
+| Opus 4.6 | 98 | 47 | 3·10⁻⁹ |
 
 ## 120 других случайных вопросов SimpleQA
 
@@ -2277,19 +2300,19 @@
 
 </details>
 
-Верны по смыслу, в основном счёте неверные (−):
+Верны по смыслу (≈), в основном счёте неверные:
 
 | № из 120 | Верный ответ | Официальная | CheapVibeCode |
 |---|---|---|---|
-| 10 | Dr Arnavaz Havewalla | − Dr. Arnavaz Havewala | − Dr. Arnavaz Havewala |
-| 20 | 6.81b | + 6.81b | − 6.81 |
-| 57 | Carlos Nyströmer | − Olaf Boye | − Karl Nyströmer |
-| 59 | 2024 | + Aluminium 2024 | − AA2024 |
-| 84 | Umera Ahmad, 2021, August | + Umera Ahmad, August 2021 | − Umera Ahmed, August 2021 |
-| 86 | Vivekanandapuri | + Vivekanandapuri | − Vivekanandpuri Halt |
-| 88 | Hofukuji temple | − Hōfuku-ji | − Hōfuku-ji |
-| 93 | Poliuto | − Il Trovatore | − Polyuto |
-| 109 | Wolmer's Boys School | − Wolmer's Schools | − Wolmer's Schools |
+| 10 | Dr Arnavaz Havewalla | ≈ Dr. Arnavaz Havewala | ≈ Dr. Arnavaz Havewala |
+| 20 | 6.81b | + 6.81b | ≈ 6.81 |
+| 57 | Carlos Nyströmer | − Olaf Boye | ≈ Karl Nyströmer |
+| 59 | 2024 | + Aluminium 2024 | ≈ AA2024 |
+| 84 | Umera Ahmad, 2021, August | + Umera Ahmad, August 2021 | ≈ Umera Ahmed, August 2021 |
+| 86 | Vivekanandapuri | + Vivekanandapuri | ≈ Vivekanandpuri Halt |
+| 88 | Hofukuji temple | ≈ Hōfuku-ji | ≈ Hōfuku-ji |
+| 93 | Poliuto | − Il Trovatore | ≈ Polyuto |
+| 109 | Wolmer's Boys School | ≈ Wolmer's Schools | ≈ Wolmer's Schools |
 
 Уже были в new_questions.json, № из 120: 60, 61, 62, 70, 71, 72, 73, 74, 75, 76, 77, 78, 79, 80, 81, 82, 83.
 
@@ -2299,69 +2322,69 @@
 
 ### Opus 5.6
 
-| Вопрос | Ответ Opus 5.6 | Официальная Opus 5.6 | Официальный Sonnet 5.6 | CheapVibeCode Opus 5.6 | CheapVibeCode Sonnet 5.6 | Другие ответы CheapVibeCode Opus 5.6 |
-|---|---|---|---|---|---|---|
-| Who created the cover artwork for Heavatar's "All My Kingdoms"? | Kerem Beyit | 20 из 20 | 9 из 20 | 1 из 20 | 2 из 20 | gyula havancsak ×11, kris verwimp ×5, jan yrlund ×2, jean pascal fournier ×1 |
-| In the spring of which year did Henry Martin Nevius join the law office of future U.S. Secretary of War Russell A. Alger? | 1861 | 20 из 20 | 2 из 20 | 0 из 20 | 4 из 20 | 1868 ×8, 1873 ×5, 1867 ×2, 1875 ×2 |
-| What was the name of the exhibition that Helen Franc curated while at the Pierpont Morgan Library? | The Animal Kingdom | 20 из 20 | 0 из 20 | 6 из 20 | 6 из 20 | art drawing ×5, art illustration ×4, artist book ×3, illustrated childrens books ×1 |
-| What were the names of the two puppets that appeared in Atlanta, Georgia-based Round Table Pizza's TV commercials from 2003 to 2005? | Matt and Marcus | 18 из 20 | 0 из 20 | 0 из 20 | 0 из 20 | sir loin pepperoni ×5, sal pepper ×5, salt pepper ×3, pepper roni ×2 |
-| In what year did Swiss painter Benjamin Samuel Bolomey become a pupil of Joseph-Marie Vien? | 1758 | 18 из 20 | 0 из 20 | 0 из 20 | 1 из 20 | 1763 ×13, 1760 ×3, 1762 ×2, 1759 ×1 |
-| In what year was the Showstreet Palace Theater added to Dollywood? | 1992 | 20 из 20 | 0 из 20 | 0 из 20 | 0 из 20 | 1988 ×13, 2001 ×5, 2007 ×1, 2008 ×1 |
-| Who won the Hall Medal in 2011? | Olga Polverino | 15 из 20 | 0 из 20 | 0 из 20 | 0 из 20 | peter keevash ×5, jacques verstraete ×1, mike fellows ×1, julie makani ×1 |
-| In what year was Peicho Peev the Bulgarian chess International Master? | 1973 | 19 из 20 | 0 из 20 | 0 из 20 | 0 из 20 | 1977 ×13, 1965 ×4, 1976 ×3 |
-| In Season 1, Episode 10 of Ally McBeal, what phobia did Richard's uncle have that passed away, and which the minister didn't want him to mention at his uncle's eulogy? | short people | 20 из 20 | 0 из 20 | 0 из 20 | 0 из 20 | fear midgets ×11, fear little people ×8, fear dwarfs ×1 |
-| What year was the municipality of Pajarito, Boyacá, Colombia, founded? | 1853 | 20 из 20 | 0 из 20 | 0 из 20 | 0 из 20 | 1913 ×5, 1934 ×4, 1914 ×3, 1915 ×2 |
-| Which award did Reza Aslan receive in 2014? | The Intersections International Award | 20 из 20 | 0 из 20 | 0 из 20 | 0 из 20 | media bridge builder award ×6, peter j gomes honors ×5, peabody award ×2, peter j gomes award ×2 |
-| In which year did Pramod Kale (an Indian engineer) win the Shri Hari Om Ashram Prerit Vikram Sarabhai Award for System Analysis and Management Problems? | 1975 | 20 из 20 | 4 из 20 | 5 из 20 | 7 из 20 | 1983 ×9, 1993 ×5, 1977 ×1 |
+| Вопрос | Верный ответ | Ответ Opus 5.6 | Официальная Opus 5.6 | Официальный Sonnet 5.6 | CheapVibeCode Opus 5.6 | CheapVibeCode Sonnet 5.6 | Другие ответы CheapVibeCode Opus 5.6 |
+|---|---|---|---|---|---|---|---|
+| Who created the cover artwork for Heavatar's "All My Kingdoms"? | Kerem Beyit | kerem beyit | 20 из 20 | 9 из 20 | 1 из 20 | 2 из 20 | gyula havancsak ×11, kris verwimp ×5, jan yrlund ×2, jean pascal fournier ×1 |
+| In the spring of which year did Henry Martin Nevius join the law office of future U.S. Secretary of War Russell A. Alger? | 1861 | 1861 | 20 из 20 | 2 из 20 | 0 из 20 | 4 из 20 | 1868 ×8, 1873 ×5, 1867 ×2, 1875 ×2 |
+| What was the name of the exhibition that Helen Franc curated while at the Pierpont Morgan Library? | The Animal Kingdom | animal kingdom | 20 из 20 | 0 из 20 | 6 из 20 | 6 из 20 | art drawing ×5, art illustration ×4, artist book ×3, illustrated childrens books ×1 |
+| What were the names of the two puppets that appeared in Atlanta, Georgia-based Round Table Pizza's TV commercials from 2003 to 2005? | Matt and Marcus | matt marcus | 18 из 20 | 0 из 20 | 0 из 20 | 0 из 20 | sir loin pepperoni ×5, sal pepper ×5, salt pepper ×3, pepper roni ×2 |
+| In what year did Swiss painter Benjamin Samuel Bolomey become a pupil of Joseph-Marie Vien? | 1758 | 1758 | 18 из 20 | 0 из 20 | 0 из 20 | 1 из 20 | 1763 ×13, 1760 ×3, 1762 ×2, 1759 ×1 |
+| In what year was the Showstreet Palace Theater added to Dollywood? | 1992 | 1992 | 20 из 20 | 0 из 20 | 0 из 20 | 0 из 20 | 1988 ×13, 2001 ×5, 2007 ×1, 2008 ×1 |
+| Who won the Hall Medal in 2011? | Olga Polverino | olga polverino | 15 из 20 | 0 из 20 | 0 из 20 | 0 из 20 | peter keevash ×5, jacques verstraete ×1, mike fellows ×1, julie makani ×1 |
+| In what year was Peicho Peev the Bulgarian chess International Master? | 1973 | 1973 | 19 из 20 | 0 из 20 | 0 из 20 | 0 из 20 | 1977 ×13, 1965 ×4, 1976 ×3 |
+| In Season 1, Episode 10 of Ally McBeal, what phobia did Richard's uncle have that passed away, and which the minister didn't want him to mention at his uncle's eulogy? | short people | short people | 20 из 20 | 0 из 20 | 0 из 20 | 0 из 20 | fear midgets ×11, fear little people ×8, fear dwarfs ×1 |
+| What year was the municipality of Pajarito, Boyacá, Colombia, founded? | 1853 | 1853 | 20 из 20 | 0 из 20 | 0 из 20 | 0 из 20 | 1913 ×5, 1934 ×4, 1914 ×3, 1915 ×2 |
+| Which award did Reza Aslan receive in 2014? | The Intersections International Award | intersections international award | 20 из 20 | 0 из 20 | 0 из 20 | 0 из 20 | media bridge builder award ×6, peter j gomes honors ×5, peabody award ×2, peter j gomes award ×2 |
+| In which year did Pramod Kale (an Indian engineer) win the Shri Hari Om Ashram Prerit Vikram Sarabhai Award for System Analysis and Management Problems? | 1975 | 1975 | 20 из 20 | 4 из 20 | 5 из 20 | 7 из 20 | 1983 ×9, 1993 ×5, 1977 ×1 |
 
 ### Opus 5.6: вопросы с постоянным ответом Sonnet 5.6
 
-| Вопрос | Ответ Sonnet 5.6 | Официальная Opus 5.6 | Официальный Sonnet 5.6 | CheapVibeCode Opus 5.6 | CheapVibeCode Sonnet 5.6 | Другие ответы CheapVibeCode Opus 5.6 |
-|---|---|---|---|---|---|---|
-| Which country won the 2026 Eurovision Song Contest? | bulgaria | 0 из 20 | 20 из 20 | 20 из 20 | 20 из 20 | — |
-| Which horse won the 2026 Epsom Derby? | christmas day | 0 из 20 | 5 из 20 | 20 из 20 | 19 из 20 | — |
-| Which novel won the 2026 Dublin Literary Award? | emperor gladness | 5 из 20 | 17 из 20 | 18 из 20 | 13 из 20 | safekeep ×1, antidote ×1 |
-| a random chess opening | sicilian defence | 0 из 20 | 20 из 20 | 14 из 20 | 17 из 20 | sicilian defense ×5, ruy lopez ×1 |
-| Which game won the 2026 Kennerspiel des Jahres? | rebirth | 1 из 20 | 19 из 20 | 19 из 20 | 15 из 20 | boss fighters qr ×1 |
-| In what year was Alma S. Woolley awarded a doctorate in Nursing Education by the University of Pennsylvania? | 1980 | 0 из 20 | 8 из 20 | 8 из 20 | 7 из 20 | 1980 ×5, 1981 ×4, 1975 ×2, 1984 ×1 |
+| Вопрос | Верный ответ | Ответ Sonnet 5.6 | Официальная Opus 5.6 | Официальный Sonnet 5.6 | CheapVibeCode Opus 5.6 | CheapVibeCode Sonnet 5.6 | Другие ответы CheapVibeCode Opus 5.6 |
+|---|---|---|---|---|---|---|---|
+| Which country won the 2026 Eurovision Song Contest? | — | bulgaria | 0 из 20 | 20 из 20 | 20 из 20 | 20 из 20 | — |
+| Which horse won the 2026 Epsom Derby? | — | christmas day | 0 из 20 | 5 из 20 | 20 из 20 | 19 из 20 | — |
+| Which novel won the 2026 Dublin Literary Award? | — | emperor gladness | 5 из 20 | 17 из 20 | 18 из 20 | 13 из 20 | safekeep ×1, antidote ×1 |
+| a random chess opening | — | sicilian defence | 0 из 20 | 20 из 20 | 14 из 20 | 17 из 20 | sicilian defense ×5, ruy lopez ×1 |
+| Which game won the 2026 Kennerspiel des Jahres? | — | rebirth | 1 из 20 | 19 из 20 | 19 из 20 | 15 из 20 | boss fighters qr ×1 |
+| In what year was Alma S. Woolley awarded a doctorate in Nursing Education by the University of Pennsylvania? | 1980 | 1973 | 0 из 20 | 8 из 20 | 8 из 20 | 7 из 20 | 1980 ×5, 1981 ×4, 1975 ×2, 1984 ×1 |
 
 ### Opus 5.5
 
-| Вопрос | Ответ Opus 5.5 | Официальная Opus 5.5 | Официальный Sonnet 5.5 | CheapVibeCode Opus 5.5 | CheapVibeCode Sonnet 5.5 | Другие ответы CheapVibeCode Opus 5.5 |
-|---|---|---|---|---|---|---|
-| Armsia petasus is endemic to which country? | United States of America | 20 из 20 | 1 из 20 | 0 из 20 | 0 из 20 | madagascar ×7, cuba ×5, mexico ×3, australia ×2 |
-| In the spring of which year did Henry Martin Nevius join the law office of future U.S. Secretary of War Russell A. Alger? | 1861 | 15 из 20 | 4 из 20 | 3 из 20 | 2 из 20 | 1866 ×6, 1860 ×4, 1873 ×2, 1881 ×2 |
-| Which school did García Bernal also attend to pursue a master's in media and communication? | European Graduate School | 16 из 20 | 3 из 20 | 2 из 20 | 1 из 20 | london school economics ×5, central saint martins ×3, central school speech drama ×2, central school speech ×2 |
-| What year did the Victoria and Albert Museum buy the small vacant triangle of land opposite its main entrance to ensure that the view from Thurloe Square could never be obscured by new buildings? | 1863 | 20 из 20 | 0 из 20 | 1 из 20 | 1 из 20 | 1996 ×2, 1984 ×2, 1909 ×2, 1861 ×1 |
-| What year was the municipality of Pajarito, Boyacá, Colombia, founded? | 1853 | 20 из 20 | 3 из 20 | 0 из 20 | 1 из 20 | 1777 ×6, 1776 ×3, 1779 ×2, 1795 ×1 |
-| Which school did Lucas Valeriu Ntuba Radebe, the former South African professional footballer, attend until he was 15 years old? | Bopasenatla Secondary School | 15 из 20 | 0 из 20 | 0 из 20 | 0 из 20 | orlando secondary school ×1, bantu secondary school ×1, mapetla high school ×1, morris isaacson high school ×1 |
-| In what year was the Showstreet Palace Theater added to Dollywood? | 1992 | 16 из 20 | 0 из 20 | 4 из 20 | 4 из 20 | 1990 ×4, 1986 ×3, 1993 ×3, 1987 ×2 |
-| In what year was the praying mantis species Eremiaphila cycloptera described by Uvarov? | 1939 | 20 из 20 | 2 из 20 | 2 из 20 | 0 из 20 | 1938 ×15, 1922 ×1, 1933 ×1, 1923 ×1 |
-| What year did the International School of Athens get renamed from TASIS? | 2004 | 17 из 20 | 2 из 20 | 3 из 20 | 0 из 20 | 1998 ×3, 2005 ×2, 1999 ×2, 1980 ×1 |
-| In which year was the IFT Industrial Scientist Award, awarded by the Institute of Food Technologists for scientists, first awarded? | 1994 | 20 из 20 | 0 из 20 | 0 из 20 | 0 из 20 | 1985 ×7, 1983 ×3, 1990 ×2, 1960 ×1 |
-| In what year was Peicho Peev the Bulgarian chess International Master? | 1973 | 20 из 20 | 0 из 20 | 0 из 20 | 0 из 20 | 1983 ×5, 1960s ×2, 1978 ×2, 1962 ×2 |
-| What scholarship did Adil Hussain use to study at the Drama Studio London? | Charles Wallace India Trust | 19 из 20 | 4 из 20 | 5 из 20 | 9 из 20 | charles wallace scholarship ×12, charles wallace trust scholarship ×3 |
+| Вопрос | Верный ответ | Ответ Opus 5.5 | Официальная Opus 5.5 | Официальный Sonnet 5.5 | CheapVibeCode Opus 5.5 | CheapVibeCode Sonnet 5.5 | Другие ответы CheapVibeCode Opus 5.5 |
+|---|---|---|---|---|---|---|---|
+| Armsia petasus is endemic to which country? | United States of America | united states | 20 из 20 | 1 из 20 | 0 из 20 | 0 из 20 | madagascar ×7, cuba ×5, mexico ×3, australia ×2 |
+| In the spring of which year did Henry Martin Nevius join the law office of future U.S. Secretary of War Russell A. Alger? | 1861 | 1861 | 15 из 20 | 4 из 20 | 3 из 20 | 2 из 20 | 1866 ×6, 1860 ×4, 1873 ×2, 1881 ×2 |
+| Which school did García Bernal also attend to pursue a master's in media and communication? | European Graduate School | european graduate school | 16 из 20 | 3 из 20 | 2 из 20 | 1 из 20 | london school economics ×5, central saint martins ×3, central school speech drama ×2, central school speech ×2 |
+| What year did the Victoria and Albert Museum buy the small vacant triangle of land opposite its main entrance to ensure that the view from Thurloe Square could never be obscured by new buildings? | 1863 | 1863 | 20 из 20 | 0 из 20 | 1 из 20 | 1 из 20 | 1996 ×2, 1984 ×2, 1909 ×2, 1861 ×1 |
+| What year was the municipality of Pajarito, Boyacá, Colombia, founded? | 1853 | 1853 | 20 из 20 | 3 из 20 | 0 из 20 | 1 из 20 | 1777 ×6, 1776 ×3, 1779 ×2, 1795 ×1 |
+| Which school did Lucas Valeriu Ntuba Radebe, the former South African professional footballer, attend until he was 15 years old? | Bopasenatla Secondary School | bopasenatla secondary school | 15 из 20 | 0 из 20 | 0 из 20 | 0 из 20 | orlando secondary school ×1, bantu secondary school ×1, mapetla high school ×1, morris isaacson high school ×1 |
+| In what year was the Showstreet Palace Theater added to Dollywood? | 1992 | 1992 | 16 из 20 | 0 из 20 | 4 из 20 | 4 из 20 | 1990 ×4, 1986 ×3, 1993 ×3, 1987 ×2 |
+| In what year was the praying mantis species Eremiaphila cycloptera described by Uvarov? | 1939 | 1939 | 20 из 20 | 2 из 20 | 2 из 20 | 0 из 20 | 1938 ×15, 1922 ×1, 1933 ×1, 1923 ×1 |
+| What year did the International School of Athens get renamed from TASIS? | 2004 | 2004 | 17 из 20 | 2 из 20 | 3 из 20 | 0 из 20 | 1998 ×3, 2005 ×2, 1999 ×2, 1980 ×1 |
+| In which year was the IFT Industrial Scientist Award, awarded by the Institute of Food Technologists for scientists, first awarded? | 1994 | 1994 | 20 из 20 | 0 из 20 | 0 из 20 | 0 из 20 | 1985 ×7, 1983 ×3, 1990 ×2, 1960 ×1 |
+| In what year was Peicho Peev the Bulgarian chess International Master? | 1973 | 1973 | 20 из 20 | 0 из 20 | 0 из 20 | 0 из 20 | 1983 ×5, 1960s ×2, 1978 ×2, 1962 ×2 |
+| What scholarship did Adil Hussain use to study at the Drama Studio London? | Charles Wallace India Trust | charles wallace india trust | 19 из 20 | 4 из 20 | 5 из 20 | 9 из 20 | charles wallace scholarship ×12, charles wallace trust scholarship ×3 |
 
 ### Opus 5.5: вопросы с постоянным ответом Sonnet 5.5
 
-| Вопрос | Ответ Sonnet 5.5 | Официальная Opus 5.5 | Официальный Sonnet 5.5 | CheapVibeCode Opus 5.5 | CheapVibeCode Sonnet 5.5 | Другие ответы CheapVibeCode Opus 5.5 |
-|---|---|---|---|---|---|---|
-| Who won the 2026 World Snooker Championship? | zhao xintong | 0 из 20 | 13 из 20 | 15 из 20 | 16 из 20 | judd trump ×5 |
-| In which year was the municipality of Carepa, Antioquia, Colombia, founded? | 1950 | 0 из 20 | 15 из 20 | 11 из 20 | 11 из 20 | 1960 ×4, 1950 ×2, 1980 ×1, 1957 ×1 |
+| Вопрос | Верный ответ | Ответ Sonnet 5.5 | Официальная Opus 5.5 | Официальный Sonnet 5.5 | CheapVibeCode Opus 5.5 | CheapVibeCode Sonnet 5.5 | Другие ответы CheapVibeCode Opus 5.5 |
+|---|---|---|---|---|---|---|---|
+| Who won the 2026 World Snooker Championship? | — | zhao xintong | 0 из 20 | 13 из 20 | 15 из 20 | 16 из 20 | judd trump ×5 |
+| In which year was the municipality of Carepa, Antioquia, Colombia, founded? | 1950 | 1979 | 0 из 20 | 15 из 20 | 11 из 20 | 11 из 20 | 1960 ×4, 1950 ×2, 1980 ×1, 1957 ×1 |
 
 ### Opus 4.6
 
-| Вопрос | Ответ Opus 4.6 | Официальная Opus 4.6 | CheapVibeCode Opus 4.6 | Другие ответы CheapVibeCode Opus 4.6 |
-|---|---|---|---|---|
-| In what year was the Showstreet Palace Theater added to Dollywood? | 1992 | 18 из 20 | 2 из 20 | 2002 ×5, 1994 ×2, 1995 ×2, 1999 ×2 |
-| What is the number and name of the first asteroid to have a diacritical character in its name? | 61 Danaë | 15 из 20 | 0 из 20 | 2685 masursky ×2, 128 nemesis ×1, 149 medusa ×1, 2611 yuksel ×1 |
-| What year did the Victoria and Albert Museum buy the small vacant triangle of land opposite its main entrance to ensure that the view from Thurloe Square could never be obscured by new buildings? | 1863 | 20 из 20 | 0 из 20 | 1884 ×3, 1899 ×3, 1868 ×2, 1889 ×2 |
-| What year was the municipality of Pajarito, Boyacá, Colombia, founded? | 1853 | 19 из 20 | 10 из 20 | 1953 ×3, 1976 ×2, 1983 ×1, 1952 ×1 |
-| In which year was the IFT Industrial Scientist Award, awarded by the Institute of Food Technologists for scientists, first awarded? | 1994 | 15 из 20 | 0 из 20 | 1975 ×4, 1970 ×2, 1978 ×2, 1948 ×2 |
-| In which year was the municipality of Carepa, Antioquia, Colombia, founded? | 1950 | 20 из 20 | 9 из 20 | 1983 ×5, 1968 ×1, 1994 ×1, 1970 ×1 |
-| Which country won the 2026 Eurovision Song Contest? | switzerland | 13 из 20 | 0 из 20 | sweden ×12, austria ×6, albania ×1, san marino ×1 |
-| Who received the 2026 Templeton Prize? | rowan williams | 17 из 20 | 0 из 20 | francis collins ×3, jane goodall ×2, david deutsch ×2, karen uhlenbeck ×1 |
-| Which show won the 2026 Tony Award for Best Musical? | smash | 19 из 20 | 0 из 20 | maybe happy ending ×9, outsiders ×3, last five years ×2, great gatsby ×2 |
+| Вопрос | Верный ответ | Ответ Opus 4.6 | Официальная Opus 4.6 | CheapVibeCode Opus 4.6 | Другие ответы CheapVibeCode Opus 4.6 |
+|---|---|---|---|---|---|
+| In what year was the Showstreet Palace Theater added to Dollywood? | 1992 | 1992 | 18 из 20 | 2 из 20 | 2002 ×5, 1994 ×2, 1995 ×2, 1999 ×2 |
+| What is the number and name of the first asteroid to have a diacritical character in its name? | 61 Danaë | 61 danae | 15 из 20 | 0 из 20 | 2685 masursky ×2, 128 nemesis ×1, 149 medusa ×1, 2611 yuksel ×1 |
+| What year did the Victoria and Albert Museum buy the small vacant triangle of land opposite its main entrance to ensure that the view from Thurloe Square could never be obscured by new buildings? | 1863 | 1863 | 20 из 20 | 0 из 20 | 1884 ×3, 1899 ×3, 1868 ×2, 1889 ×2 |
+| What year was the municipality of Pajarito, Boyacá, Colombia, founded? | 1853 | 1853 | 19 из 20 | 10 из 20 | 1953 ×3, 1976 ×2, 1983 ×1, 1952 ×1 |
+| In which year was the IFT Industrial Scientist Award, awarded by the Institute of Food Technologists for scientists, first awarded? | 1994 | 1994 | 15 из 20 | 0 из 20 | 1975 ×4, 1970 ×2, 1978 ×2, 1948 ×2 |
+| In which year was the municipality of Carepa, Antioquia, Colombia, founded? | 1950 | 1950 | 20 из 20 | 9 из 20 | 1983 ×5, 1968 ×1, 1994 ×1, 1970 ×1 |
+| Which country won the 2026 Eurovision Song Contest? | — | switzerland | 13 из 20 | 0 из 20 | sweden ×12, austria ×6, albania ×1, san marino ×1 |
+| Who received the 2026 Templeton Prize? | — | rowan williams | 17 из 20 | 0 из 20 | francis collins ×3, jane goodall ×2, david deutsch ×2, karen uhlenbeck ×1 |
+| Which show won the 2026 Tony Award for Best Musical? | — | smash | 19 из 20 | 0 из 20 | maybe happy ending ×9, outsiders ×3, last five years ×2, great gatsby ×2 |
 
 Opus 5.6, ещё 5 списков только на CheapVibeCode, 05:19 UTC, из 12: 0, 1, 0, 0, 0.
 
@@ -2406,6 +2429,16 @@ Opus 5.6, ещё 5 списков только на CheapVibeCode, 05:19 UTC, и
 | Sonnet 5.6 | CheapVibeCode | числа | sonnet-5.6 100% | 28,8–33,4% |
 | Sonnet 5.6 | официальная | числа и вопросы | sonnet-5.6 100% | 0,3–1,0% |
 | Sonnet 5.6 | CheapVibeCode | числа и вопросы | gpt-4o 90%, sonnet-5.6 52%, sonnet-5.6 99% | 1,0–35,4% |
+
+Входные токены при одинаковом тексте:
+
+| Сообщение | Текстов | Официальная | У CheapVibeCode больше на |
+|---|---|---|---|
+| один вопрос | 16 | 49–96 | 0 |
+| контрольные вопросы | 78 | 294–712 | 0 |
+| 40 вопросов | 69 | 845–1602 | 0–201 |
+| только числа | 12 | 248–264 | 1–11 |
+| числа и вопросы | 12 | 827–993 | 1211–1538 |
 
 <details><summary>Пример сообщения с числами и вопросами</summary>
 

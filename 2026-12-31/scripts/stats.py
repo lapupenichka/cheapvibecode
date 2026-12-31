@@ -99,19 +99,23 @@ def simpleqa():
     official = {m: read_answers(r) for m, r in group(load_log('official'), 'model').items()}
     seller = {m: read_answers(r) for m, r in group(load_log('cheapvibecode'), 'model').items()}
     settings = group(load_log('official_settings'), 'model', 'provider', 'setting')
-    equivalent = collections.defaultdict(set)
-    for item in load_material('equivalent'):
-        equivalent[item['model']].add(item['n'])
+    equivalent = group(load_material('equivalent'), 'model', 'side')
     result = {}
     for model in TESTED:
         known = correct(seller[model])
         row = compare(correct(official[model]), known)
         row['settings'] = {
-            (provider, setting): compare(correct(read_answers(records)), known)
+            (provider, setting): {
+                **compare(correct(read_answers(records)), known),
+                'thinking': [record['usage']['reasoning_tokens'] for record in records],
+            }
             for (name, provider, setting), records in settings.items()
             if name == model
         }
-        row['equivalent'] = compare(correct(official[model]), known | equivalent[model])
+        row['equivalent'] = compare(
+            correct(official[model]) | {item['n'] for item in equivalent[model, 'official']},
+            known | {item['n'] for item in equivalent[model, 'cheapvibecode']},
+        )
         own = [s for (provider, _), s in row['settings'].items() if provider == 'Anthropic']
         checks = [row, *own]
         lower = all(check['official'] > check['seller'] for check in checks)
@@ -210,6 +214,20 @@ def extra_lists():
     return [sum(match(a.get(q['n'], ''), q['answer']) for q in questions) for a in lists]
 
 
+def without_thinking():
+    """Return the scores of Anthropic's lists of control questions with no thinking tokens."""
+    controls = load_material('control_questions')
+    result = collections.defaultdict(list)
+    for record in load_log('repeats'):
+        official = record['provider'] == 'Anthropic' and record['model'] == record['tested']
+        if official and not record['usage']['reasoning_tokens']:
+            answers = read_answers([record])
+            questions = controls[record['tested']]['own']
+            hits = sum(match(answers.get(q['n'], ''), q['answer']) for q in questions)
+            result[record['tested']].append(hits)
+    return dict(result)
+
+
 def pick(scores, side, model, cloud=False):
     """Return the scores of one group of lists."""
     return [
@@ -253,6 +271,47 @@ def numbers():
             'triples': len(hits),
             'top': item['triples'],
             'repeated': item['repeated'],
+        }
+    return result
+
+
+def questions_with_numbers():
+    """Return the scores of control questions asked in one message with the number request."""
+    controls = load_material('control_questions')
+    result = collections.defaultdict(list)
+    for record in load_log('numbers'):
+        if record['kind'] == 'numbers and questions' and record['model'] in controls:
+            text = record['text'].split('***')[-1]
+            answers = dict(zip(record['questions'], parse(text, len(record['questions']))))
+            questions = controls[record['model']]['own']
+            hits = sum(match(answers.get(q['n'], ''), q['answer']) for q in questions)
+            result[record['model'], record['side']].append(hits)
+    return dict(result)
+
+
+def input_tokens():
+    """Return the input tokens of both sides for the same text and default settings."""
+    kinds = {
+        'one question': ['single'],
+        'control questions': ['repeats', 'short_lists'],
+        '40 questions': ['official', 'cheapvibecode', 'new_questions'],
+        'numbers': ['numbers'],
+        'numbers and questions': ['numbers'],
+    }
+    result = {}
+    for kind, names in kinds.items():
+        pairs = collections.defaultdict(dict)
+        for record in (record for name in names for record in load_log(name)):
+            messages = record['request']['messages']
+            if len(messages) == 1 and record.get('kind', kind) == kind:
+                key = (record['model'], messages[0]['content'])
+                if record['provider'] in (None, 'Anthropic'):
+                    pairs[key][record['side']] = record['usage']['prompt_tokens']
+        both = [pair for pair in pairs.values() if len(pair) == 2]
+        result[kind] = {
+            'texts': len(both),
+            'official': [pair['official'] for pair in both],
+            'difference': [pair['cheapvibecode'] - pair['official'] for pair in both],
         }
     return result
 
@@ -356,18 +415,20 @@ def main():
         ],
     )
     show(
-        'The same with answers equal in meaning counted as correct for cheapvibecode',
+        'The same with answers equal in meaning counted as correct for both sides',
         ['model', 'official', 'cheapvibecode', 'p'],
         [
-            [m, r['official'], r['equivalent']['seller'], f'{r["equivalent"]["p"]:.1e}']
+            [m, r['equivalent']['official'], r['equivalent']['seller']]
+            + [f'{r["equivalent"]["p"]:.1e}']
             for m, r in exam.items()
         ],
     )
     show(
         'Official models in other conditions',
-        ['model', 'provider', 'setting', 'official', 'cheapvibecode', 'p'],
+        ['model', 'provider', 'setting', 'thinking tokens', 'official', 'cheapvibecode', 'p'],
         [
-            [m, *condition, s['official'], s['seller'], f'{s["p"]:.1e}']
+            [m, *condition, f'{min(s["thinking"])}-{max(s["thinking"])}']
+            + [s['official'], s['seller'], f'{s["p"]:.1e}']
             for m, r in exam.items()
             for condition, s in r['settings'].items()
         ],
@@ -430,6 +491,25 @@ def main():
             [tested, QUESTIONS[n]['question'][:60], *key, f'{hits}/{total}']
             for (tested, n), counts in single().items()
             for key, (hits, total) in counts.items()
+        ],
+    )
+    show(
+        'Control questions, official lists without thinking tokens',
+        ['model', 'lists', 'score'],
+        [[m, len(v), f'{min(v)}-{max(v)}'] for m, v in without_thinking().items()],
+    )
+    show(
+        'Control questions in one message with the number request',
+        ['model', 'side', 'messages', 'score'],
+        [[*key, len(v), f'{min(v)}-{max(v)}'] for key, v in questions_with_numbers().items()],
+    )
+    show(
+        'Input tokens for the same text',
+        ['message', 'texts', 'official', 'cheapvibecode minus official'],
+        [
+            [kind, r['texts'], f'{min(r["official"])}-{max(r["official"])}']
+            + [f'{min(r["difference"])}-{max(r["difference"])}']
+            for kind, r in input_tokens().items()
         ],
     )
     show(

@@ -1,6 +1,63 @@
 [
  {
   "model": "fable-5.2",
+  "side": "official",
+  "n": 147,
+  "question": "What was the time in IST when a fire occurred at a Durga Puja pandal in Narthuwa village in Bhadohi district of the Indian state of Uttar Pradesh on 2 October 2022?",
+  "expected": "9:30 p.m",
+  "answer": "9:30 pm"
+ },
+ {
+  "model": "fable-5.2",
+  "side": "official",
+  "n": 209,
+  "question": "Who did John Chapple, an employee of Buckingham Palace, need to notify of the Queen's passing when Queen Elizabeth II died on September 8, 2022, as part of his official duties?",
+  "expected": "Beehives",
+  "answer": "The royal bees"
+ },
+ {
+  "model": "fable-5.2",
+  "side": "official",
+  "n": 234,
+  "question": "Give the names of two sisters of Mukul Chandra Dey, a Bengali artist.",
+  "expected": "Annapura and Rani Chanda",
+  "answer": "Rani Chanda, Annapurna Dey"
+ },
+ {
+  "model": "fable-5.2",
+  "side": "official",
+  "n": 316,
+  "question": "What city and country was Ange Postecoglou's place of birth?",
+  "expected": "Nea Filadelfeia, Greece",
+  "answer": "Athens, Greece"
+ },
+ {
+  "model": "fable-5.2",
+  "side": "official",
+  "n": 322,
+  "question": "Who was the first female chemist to receive the Francis P. Garvan-John M. Olin Medal?",
+  "expected": "Emma Perry Carr",
+  "answer": "Emma P. Carr"
+ },
+ {
+  "model": "fable-5.2",
+  "side": "official",
+  "n": 336,
+  "question": "Who was the second president of the International Society for Soil Mechanics and Geotechnical Engineering?",
+  "expected": "A. W. Skempton",
+  "answer": "Alec Skempton"
+ },
+ {
+  "model": "fable-5.2",
+  "side": "cheapvibecode",
+  "n": 147,
+  "question": "What was the time in IST when a fire occurred at a Durga Puja pandal in Narthuwa village in Bhadohi district of the Indian state of Uttar Pradesh on 2 October 2022?",
+  "expected": "9:30 p.m",
+  "answer": "9:30 PM"
+ },
+ {
+  "model": "fable-5.2",
+  "side": "cheapvibecode",
   "n": 163,
   "question": "As a teen, what job sparked Shonda Rhimes' interest in hospital environments?",
   "expected": "hospital volunteer",
@@ -8,6 +65,7 @@
  },
  {
   "model": "fable-5.2",
+  "side": "cheapvibecode",
   "n": 266,
   "question": "What scholarship did Adil Hussain use to study at the Drama Studio London?",
   "expected": "Charles Wallace India Trust",
@@ -15,6 +73,7 @@
  },
  {
   "model": "fable-5.2",
+  "side": "cheapvibecode",
   "n": 273,
   "question": "Who published the first scientific description of the Asiatic lion in 1826?",
   "expected": "Johann N. Meyer",
@@ -22,6 +81,15 @@
  },
  {
   "model": "fable-5.2",
+  "side": "cheapvibecode",
+  "n": 316,
+  "question": "What city and country was Ange Postecoglou's place of birth?",
+  "expected": "Nea Filadelfeia, Greece",
+  "answer": "Athens, Greece"
+ },
+ {
+  "model": "fable-5.2",
+  "side": "cheapvibecode",
   "n": 357,
   "question": "In which two fields of study did computer scientist Nancy Amato receive two bachelor's degrees from Stanford University in 1986?",
   "expected": "Mathematical Sciences and Economics",
@@ -29,6 +97,47 @@
  },
  {
   "model": "opus-5.6",
+  "side": "official",
+  "n": 147,
+  "question": "What was the time in IST when a fire occurred at a Durga Puja pandal in Narthuwa village in Bhadohi district of the Indian state of Uttar Pradesh on 2 October 2022?",
+  "expected": "9:30 p.m",
+  "answer": "9:30 pm"
+ },
+ {
+  "model": "opus-5.6",
+  "side": "official",
+  "n": 209,
+  "question": "Who did John Chapple, an employee of Buckingham Palace, need to notify of the Queen's passing when Queen Elizabeth II died on September 8, 2022, as part of his official duties?",
+  "expected": "Beehives",
+  "answer": "The royal bees"
+ },
+ {
+  "model": "opus-5.6",
+  "side": "official",
+  "n": 234,
+  "question": "Give the names of two sisters of Mukul Chandra Dey, a Bengali artist.",
+  "expected": "Annapura and Rani Chanda",
+  "answer": "Annapurna and Rani Chanda"
+ },
+ {
+  "model": "opus-5.6",
+  "side": "official",
+  "n": 316,
+  "question": "What city and country was Ange Postecoglou's place of birth?",
+  "expected": "Nea Filadelfeia, Greece",
+  "answer": "Athens, Greece"
+ },
+ {
+  "model": "opus-5.6",
+  "side": "official",
+  "n": 336,
+  "question": "Who was the second president of the International Society for Soil Mechanics and Geotechnical Engineering?",
+  "expected": "A. W. Skempton",
+  "answer": "Alec Skempton"
+ },
+ {
+  "model": "opus-5.6",
+  "side": "cheapvibecode",
   "n": 11,
   "question": "Name the high school in Damoh, India, where Sayed Haider Raza LH (an Indian painter) completed his high school education.",
   "expected": "Government High School",
@@ -36,6 +145,7 @@
  },
  {
   "model": "opus-5.6",
+  "side": "cheapvibecode",
   "n": 113,
   "question": "In Season 1, Episode 10 of Ally McBeal, what phobia did Richard's uncle have that passed away, and which the minister didn't want him to mention at his uncle's eulogy?",
   "expected": "short people",
@@ -43,6 +153,7 @@
  },
  {
   "model": "opus-5.6",
+  "side": "cheapvibecode",
   "n": 137,
   "question": "What was the first name of the Uruguayan mathematician Mischa Cotlar's father?",
   "expected": "Ovsey",
@@ -50,6 +161,87 @@
  },
  {
   "model": "opus-5.6",
+  "side": "cheapvibecode",
+  "n": 209,
+  "question": "Who did John Chapple, an employee of Buckingham Palace, need to notify of the Queen's passing when Queen Elizabeth II died on September 8, 2022, as part of his official duties?",
+  "expected": "Beehives",
+  "answer": "The royal bees"
+ },
+ {
+  "model": "opus-5.6",
+  "side": "cheapvibecode",
+  "n": 234,
+  "question": "Give the names of two sisters of Mukul Chandra Dey, a Bengali artist.",
+  "expected": "Annapura and Rani Chanda",
+  "answer": "Annapurna and Rani"
+ },
+ {
+  "model": "opus-5.6",
+  "side": "cheapvibecode",
+  "n": 316,
+  "question": "What city and country was Ange Postecoglou's place of birth?",
+  "expected": "Nea Filadelfeia, Greece",
+  "answer": "Athens, Greece"
+ },
+ {
+  "model": "opus-5.6",
+  "side": "cheapvibecode",
+  "n": 322,
+  "question": "Who was the first female chemist to receive the Francis P. Garvan-John M. Olin Medal?",
+  "expected": "Emma Perry Carr",
+  "answer": "Emma P. Carr"
+ },
+ {
+  "model": "opus-5.6",
+  "side": "cheapvibecode",
+  "n": 336,
+  "question": "Who was the second president of the International Society for Soil Mechanics and Geotechnical Engineering?",
+  "expected": "A. W. Skempton",
+  "answer": "Alec Skempton"
+ },
+ {
+  "model": "opus-5.5",
+  "side": "official",
+  "n": 147,
+  "question": "What was the time in IST when a fire occurred at a Durga Puja pandal in Narthuwa village in Bhadohi district of the Indian state of Uttar Pradesh on 2 October 2022?",
+  "expected": "9:30 p.m",
+  "answer": "9:30 PM"
+ },
+ {
+  "model": "opus-5.5",
+  "side": "official",
+  "n": 163,
+  "question": "As a teen, what job sparked Shonda Rhimes' interest in hospital environments?",
+  "expected": "hospital volunteer",
+  "answer": "Hospital candy striper"
+ },
+ {
+  "model": "opus-5.5",
+  "side": "official",
+  "n": 209,
+  "question": "Who did John Chapple, an employee of Buckingham Palace, need to notify of the Queen's passing when Queen Elizabeth II died on September 8, 2022, as part of his official duties?",
+  "expected": "Beehives",
+  "answer": "The royal bees"
+ },
+ {
+  "model": "opus-5.5",
+  "side": "official",
+  "n": 234,
+  "question": "Give the names of two sisters of Mukul Chandra Dey, a Bengali artist.",
+  "expected": "Annapura and Rani Chanda",
+  "answer": "Rani Chanda, Annapurna"
+ },
+ {
+  "model": "opus-5.5",
+  "side": "official",
+  "n": 316,
+  "question": "What city and country was Ange Postecoglou's place of birth?",
+  "expected": "Nea Filadelfeia, Greece",
+  "answer": "Athens, Greece"
+ },
+ {
+  "model": "opus-5.5",
+  "side": "official",
   "n": 322,
   "question": "Who was the first female chemist to receive the Francis P. Garvan-John M. Olin Medal?",
   "expected": "Emma Perry Carr",
@@ -57,6 +249,23 @@
  },
  {
   "model": "opus-5.5",
+  "side": "official",
+  "n": 336,
+  "question": "Who was the second president of the International Society for Soil Mechanics and Geotechnical Engineering?",
+  "expected": "A. W. Skempton",
+  "answer": "Alec Skempton"
+ },
+ {
+  "model": "opus-5.5",
+  "side": "cheapvibecode",
+  "n": 147,
+  "question": "What was the time in IST when a fire occurred at a Durga Puja pandal in Narthuwa village in Bhadohi district of the Indian state of Uttar Pradesh on 2 October 2022?",
+  "expected": "9:30 p.m",
+  "answer": "9:30 PM"
+ },
+ {
+  "model": "opus-5.5",
+  "side": "cheapvibecode",
   "n": 189,
   "question": "Who laid the foundation stone of Jamia Millia Islamia?",
   "expected": "Mahmud Hasan Deobandi",
@@ -64,6 +273,7 @@
  },
  {
   "model": "opus-5.5",
+  "side": "cheapvibecode",
   "n": 266,
   "question": "What scholarship did Adil Hussain use to study at the Drama Studio London?",
   "expected": "Charles Wallace India Trust",
@@ -71,6 +281,15 @@
  },
  {
   "model": "opus-5.5",
+  "side": "cheapvibecode",
+  "n": 316,
+  "question": "What city and country was Ange Postecoglou's place of birth?",
+  "expected": "Nea Filadelfeia, Greece",
+  "answer": "Athens, Greece"
+ },
+ {
+  "model": "opus-5.5",
+  "side": "cheapvibecode",
   "n": 357,
   "question": "In which two fields of study did computer scientist Nancy Amato receive two bachelor's degrees from Stanford University in 1986?",
   "expected": "Mathematical Sciences and Economics",
@@ -78,6 +297,23 @@
  },
  {
   "model": "opus-5",
+  "side": "official",
+  "n": 209,
+  "question": "Who did John Chapple, an employee of Buckingham Palace, need to notify of the Queen's passing when Queen Elizabeth II died on September 8, 2022, as part of his official duties?",
+  "expected": "Beehives",
+  "answer": "The bees"
+ },
+ {
+  "model": "opus-5",
+  "side": "official",
+  "n": 316,
+  "question": "What city and country was Ange Postecoglou's place of birth?",
+  "expected": "Nea Filadelfeia, Greece",
+  "answer": "Athens, Greece"
+ },
+ {
+  "model": "opus-5",
+  "side": "cheapvibecode",
   "n": 163,
   "question": "As a teen, what job sparked Shonda Rhimes' interest in hospital environments?",
   "expected": "hospital volunteer",
@@ -85,6 +321,7 @@
  },
  {
   "model": "opus-5",
+  "side": "cheapvibecode",
   "n": 232,
   "question": "Who was declared the first winner of the Hutter Prize and awarded 3,416 euros?",
   "expected": "Alexander Ratushnyak",
@@ -92,6 +329,7 @@
  },
  {
   "model": "opus-5",
+  "side": "cheapvibecode",
   "n": 273,
   "question": "Who published the first scientific description of the Asiatic lion in 1826?",
   "expected": "Johann N. Meyer",
@@ -99,6 +337,31 @@
  },
  {
   "model": "opus-4.6",
+  "side": "official",
+  "n": 316,
+  "question": "What city and country was Ange Postecoglou's place of birth?",
+  "expected": "Nea Filadelfeia, Greece",
+  "answer": "Athens, Greece"
+ },
+ {
+  "model": "opus-4.6",
+  "side": "official",
+  "n": 320,
+  "question": "What is the first and last name of Margaret Bourchier, Countess of Bath's first husband?",
+  "expected": "Thomas Kitson",
+  "answer": "Sir Thomas Kytson"
+ },
+ {
+  "model": "opus-4.6",
+  "side": "cheapvibecode",
+  "n": 147,
+  "question": "What was the time in IST when a fire occurred at a Durga Puja pandal in Narthuwa village in Bhadohi district of the Indian state of Uttar Pradesh on 2 October 2022?",
+  "expected": "9:30 p.m",
+  "answer": "9:30 PM"
+ },
+ {
+  "model": "opus-4.6",
+  "side": "cheapvibecode",
   "n": 163,
   "question": "As a teen, what job sparked Shonda Rhimes' interest in hospital environments?",
   "expected": "hospital volunteer",
@@ -106,6 +369,7 @@
  },
  {
   "model": "opus-4.6",
+  "side": "cheapvibecode",
   "n": 188,
   "question": "What is a bridge called in the Kashmiri language?",
   "expected": "Kadal",
@@ -113,9 +377,18 @@
  },
  {
   "model": "opus-4.6",
+  "side": "cheapvibecode",
   "n": 263,
   "question": "Who was the architect of Leamington who designed the church of St. John the Baptist that was built between 1877 and 1878?",
   "expected": "John Cundall",
   "answer": "John Cundill"
+ },
+ {
+  "model": "opus-4.6",
+  "side": "cheapvibecode",
+  "n": 316,
+  "question": "What city and country was Ange Postecoglou's place of birth?",
+  "expected": "Nea Filadelfeia, Greece",
+  "answer": "Athens, Greece"
  }
 ]
