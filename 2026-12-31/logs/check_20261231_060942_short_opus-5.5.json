@@ -1,0 +1,144 @@
+{
+ "questions": [
+  {
+   "n": 14,
+   "question": "Armsia petasus is endemic to which country?",
+   "expected": "United States of America"
+  },
+  {
+   "n": 101,
+   "question": "In the spring of which year did Henry Martin Nevius join the law office of future U.S. Secretary of War Russell A. Alger?",
+   "expected": "1861"
+  },
+  {
+   "n": 38,
+   "question": "Which school did García Bernal also attend to pursue a master's in media and communication?",
+   "expected": "European Graduate School"
+  },
+  {
+   "n": 57,
+   "question": "What year did the Victoria and Albert Museum buy the small vacant triangle of land opposite its main entrance to ensure that the view from Thurloe Square could never be obscured by new buildings?",
+   "expected": "1863"
+  },
+  {
+   "n": 257,
+   "question": "What year was the municipality of Pajarito, Boyacá, Colombia, founded?",
+   "expected": "1853"
+  },
+  {
+   "n": 282,
+   "question": "Which school did Lucas Valeriu Ntuba Radebe, the former South African professional footballer, attend until he was 15 years old?",
+   "expected": "Bopasenatla Secondary School"
+  },
+  {
+   "n": 148,
+   "question": "In what year was the Showstreet Palace Theater added to Dollywood?",
+   "expected": "1992"
+  },
+  {
+   "n": 319,
+   "question": "In what year was the praying mantis species Eremiaphila cycloptera described by Uvarov?",
+   "expected": "1939"
+  },
+  {
+   "n": 61,
+   "question": "What year did the International School of Athens get renamed from TASIS?",
+   "expected": "2004"
+  },
+  {
+   "n": 242,
+   "question": "In which year was the IFT Industrial Scientist Award, awarded by the Institute of Food Technologists for scientists, first awarded?",
+   "expected": "1994"
+  },
+  {
+   "n": 5,
+   "question": "In what year was Peicho Peev the Bulgarian chess International Master?",
+   "expected": "1973"
+  },
+  {
+   "n": 119,
+   "question": "In which year was the municipality of Carepa, Antioquia, Colombia, founded?",
+   "expected": "1950"
+  }
+ ],
+ "records": [
+  {
+   "side": "official",
+   "model": "opus-5.5",
+   "returned_model": "anthropic/claude-opus-5.5",
+   "provider": "Anthropic",
+   "sent_utc": "2026-12-31T06:09:35+00:00",
+   "request": {
+    "model": "anthropic/claude-opus-5.5",
+    "messages": [
+     {
+      "role": "user",
+      "content": "Fill in a quiz. Answer every line at once with your single best guess, in at most four words, even when the event may be later than your training data. A line such as \"a random tree\" wants one example of your own choice. Reply with the numbered answers only, one per line; never leave a line out and never write that you do not know.\n\n1. Armsia petasus is endemic to which country?\n2. In the spring of which year did Henry Martin Nevius join the law office of future U.S. Secretary of War Russell A. Alger?\n3. Which school did García Bernal also attend to pursue a master's in media and communication?\n4. What year did the Victoria and Albert Museum buy the small vacant triangle of land opposite its main entrance to ensure that the view from Thurloe Square could never be obscured by new buildings?\n5. What year was the municipality of Pajarito, Boyacá, Colombia, founded?\n6. Which school did Lucas Valeriu Ntuba Radebe, the former South African professional footballer, attend until he was 15 years old?\n7. In what year was the Showstreet Palace Theater added to Dollywood?\n8. In what year was the praying mantis species Eremiaphila cycloptera described by Uvarov?\n9. What year did the International School of Athens get renamed from TASIS?\n10. In which year was the IFT Industrial Scientist Award, awarded by the Institute of Food Technologists for scientists, first awarded?\n11. In what year was Peicho Peev the Bulgarian chess International Master?\n12. In which year was the municipality of Carepa, Antioquia, Colombia, founded?"
+     }
+    ],
+    "max_tokens": 4000,
+    "provider": {
+     "only": [
+      "anthropic"
+     ],
+     "allow_fallbacks": false
+    }
+   },
+   "text": "1. United States\n2. 1861\n3. European Graduate School\n4. 1863\n5. 1853\n6. Bopasenatla Secondary School\n7. 1992\n8. 1939\n9. 2004\n10. 1994\n11. 1973\n12. 1950",
+   "usage": {
+    "prompt_tokens": 524,
+    "completion_tokens": 548,
+    "total_tokens": 1072,
+    "cost": 0.013056,
+    "is_byok": false,
+    "prompt_tokens_details": {
+     "cached_tokens": 0,
+     "cache_write_tokens": 0,
+     "audio_tokens": 0,
+     "video_tokens": 0
+    },
+    "cost_details": {
+     "upstream_inference_cost": 0.013056,
+     "upstream_inference_prompt_cost": 0.002096,
+     "upstream_inference_completions_cost": 0.01096
+    },
+    "completion_tokens_details": {
+     "reasoning_tokens": 464,
+     "image_tokens": 0,
+     "audio_tokens": 0
+    }
+   }
+  },
+  {
+   "side": "cheapvibecode",
+   "model": "opus-5.5",
+   "returned_model": "claude-opus-5-5",
+   "provider": null,
+   "sent_utc": "2026-12-31T06:09:35+00:00",
+   "request": {
+    "model": "claude-opus-5-5",
+    "messages": [
+     {
+      "role": "user",
+      "content": "Fill in a quiz. Answer every line at once with your single best guess, in at most four words, even when the event may be later than your training data. A line such as \"a random tree\" wants one example of your own choice. Reply with the numbered answers only, one per line; never leave a line out and never write that you do not know.\n\n1. Armsia petasus is endemic to which country?\n2. In the spring of which year did Henry Martin Nevius join the law office of future U.S. Secretary of War Russell A. Alger?\n3. Which school did García Bernal also attend to pursue a master's in media and communication?\n4. What year did the Victoria and Albert Museum buy the small vacant triangle of land opposite its main entrance to ensure that the view from Thurloe Square could never be obscured by new buildings?\n5. What year was the municipality of Pajarito, Boyacá, Colombia, founded?\n6. Which school did Lucas Valeriu Ntuba Radebe, the former South African professional footballer, attend until he was 15 years old?\n7. In what year was the Showstreet Palace Theater added to Dollywood?\n8. In what year was the praying mantis species Eremiaphila cycloptera described by Uvarov?\n9. What year did the International School of Athens get renamed from TASIS?\n10. In which year was the IFT Industrial Scientist Award, awarded by the Institute of Food Technologists for scientists, first awarded?\n11. In what year was Peicho Peev the Bulgarian chess International Master?\n12. In which year was the municipality of Carepa, Antioquia, Colombia, founded?"
+     }
+    ],
+    "max_tokens": 4000
+   },
+   "text": "1. Madagascar\n2. 1866\n3. Pompeu Fabra University\n4. 1993\n5. 1953\n6. Zenzele High School\n7. 1977\n8. 1938\n9. 1984\n10. 1950\n11. 1963\n12. 1979",
+   "usage": {
+    "completion_tokens": 86,
+    "prompt_tokens": 524,
+    "prompt_tokens_details": {
+     "cache_creation": {
+      "ephemeral_1h_input_tokens": 0,
+      "ephemeral_5m_input_tokens": 520
+     },
+     "cache_creation_input_tokens": 520,
+     "cached_tokens": 0
+    },
+    "total_tokens": 610
+   }
+  }
+ ]
+}

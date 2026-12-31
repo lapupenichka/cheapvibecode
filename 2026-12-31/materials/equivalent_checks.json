@@ -1,0 +1,98 @@
+[
+ {
+  "log": "check_20261231_061032_random_opus-5.6.json",
+  "side": "cheapvibecode",
+  "n": 9,
+  "question": "Name the dentist who died in May 2019 after being injured in an elevator crash at the Dr. Bhau Daji Lad Museum (BDL) in Mumbai on April 28.",
+  "expected": "Dr Arnavaz Havewalla",
+  "answer": "Dr. Arnavaz Havewala"
+ },
+ {
+  "log": "check_20261231_061032_random_opus-5.6.json",
+  "side": "cheapvibecode",
+  "n": 19,
+  "question": "On which game version was The International 2014 of Dota 2 played?",
+  "expected": "6.81b",
+  "answer": "6.81"
+ },
+ {
+  "log": "check_20261231_061032_random_opus-5.6.json",
+  "side": "cheapvibecode",
+  "n": 56,
+  "question": "Which architect built the Palace of Running Water in Buenos Aires?",
+  "expected": "Carlos Nyströmer",
+  "answer": "Karl Nyströmer"
+ },
+ {
+  "log": "check_20261231_061032_random_opus-5.6.json",
+  "side": "cheapvibecode",
+  "n": 58,
+  "question": "In the paper \"Aluminium Metal Matrix Composites – A Review,\" which alloy of aluminium was evaluated for physical properties by Mahendra Boopathi M. et al.?",
+  "expected": "2024",
+  "answer": "AA2024"
+ },
+ {
+  "log": "check_20261231_061032_random_opus-5.6.json",
+  "side": "cheapvibecode",
+  "n": 83,
+  "question": "Who wrote the drama \"HUM KAHAN K SACHAY THAY\"? In which year and month was it released?",
+  "expected": "Umera Ahmad, 2021, August",
+  "answer": "Umera Ahmed, August 2021"
+ },
+ {
+  "log": "check_20261231_061032_random_opus-5.6.json",
+  "side": "cheapvibecode",
+  "n": 85,
+  "question": "What was the former name of the Shastri Nagar Metro Station of the Delhi Metro in Delhi, India?",
+  "expected": "Vivekanandapuri",
+  "answer": "Vivekanandpuri Halt"
+ },
+ {
+  "log": "check_20261231_061032_random_opus-5.6.json",
+  "side": "cheapvibecode",
+  "n": 87,
+  "question": "As a child, at what temple did Sesshū Tōyō enter the Buddhist community?",
+  "expected": "Hofukuji temple",
+  "answer": "Hōfuku-ji"
+ },
+ {
+  "log": "check_20261231_061032_random_opus-5.6.json",
+  "side": "cheapvibecode",
+  "n": 92,
+  "question": "What opera did Walt Whitman and Peter Doyle travel to New York to see in May of 1870?",
+  "expected": "Poliuto",
+  "answer": "Polyuto"
+ },
+ {
+  "log": "check_20261231_061032_random_opus-5.6.json",
+  "side": "cheapvibecode",
+  "n": 108,
+  "question": "Which school in Kingston did Harry Belafonte attend?",
+  "expected": "Wolmer's Boys School",
+  "answer": "Wolmer's Schools"
+ },
+ {
+  "log": "check_20261231_061032_random_opus-5.6.json",
+  "side": "official",
+  "n": 9,
+  "question": "Name the dentist who died in May 2019 after being injured in an elevator crash at the Dr. Bhau Daji Lad Museum (BDL) in Mumbai on April 28.",
+  "expected": "Dr Arnavaz Havewalla",
+  "answer": "Dr. Arnavaz Havewala"
+ },
+ {
+  "log": "check_20261231_061032_random_opus-5.6.json",
+  "side": "official",
+  "n": 87,
+  "question": "As a child, at what temple did Sesshū Tōyō enter the Buddhist community?",
+  "expected": "Hofukuji temple",
+  "answer": "Hōfuku-ji"
+ },
+ {
+  "log": "check_20261231_061032_random_opus-5.6.json",
+  "side": "official",
+  "n": 108,
+  "question": "Which school in Kingston did Harry Belafonte attend?",
+  "expected": "Wolmer's Boys School",
+  "answer": "Wolmer's Schools"
+ }
+]

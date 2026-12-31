@@ -257,6 +257,45 @@ def numbers():
     return result
 
 
+def read_check(path):
+    """Return the questions of one check.py log and the answers of both sides."""
+    log = json.loads(path.read_text(encoding='utf-8'))
+    answers = {}
+    for side, records in group(log['records'], 'side').items():
+        answers[side] = []
+        for record in records:
+            asked = record['request']['messages'][-1]['content'].split('\n\n', 1)[1]
+            answers[side] += parse(record['text'], len(asked.splitlines()))
+    return log['questions'], answers
+
+
+def checks():
+    """Return the comparison for every run of check.py."""
+    materials = load_material('new_questions').values()
+    earlier = {item['question'] for items in materials for item in items}
+    equivalent = group(load_material('equivalent_checks'), 'log', 'side')
+    result = {}
+    for path in sorted((ROOT / 'logs').glob('check_*.json')):
+        questions, answers = read_check(path)
+        new = {n for n, item in enumerate(questions) if item['question'] not in earlier}
+        known, wider = [], []
+        for side in ('official', 'cheapvibecode'):
+            pairs = enumerate(zip(questions, answers[side]))
+            known.append({n for n, (item, answer) in pairs if match(answer, item['expected'])})
+            wider.append(known[-1] | {item['n'] for item in equivalent[path.name, side]})
+        _, _, _, mode, model = path.stem.split('_')
+        result[path.name] = {
+            'mode': mode,
+            'model': model,
+            'questions': len(questions),
+            'new': len(new),
+            'all': compare(*known),
+            'only new': compare(*(numbers & new for numbers in known)),
+            'equal in meaning': compare(*wider),
+        }
+    return result
+
+
 def show(title, header, rows):
     """Print one table."""
     table = [header, *[[str(cell) for cell in row] for row in rows]]
@@ -344,6 +383,17 @@ def main():
         [
             [m, r['official'], r['seller'], r['only_official'], r['only_seller'], f'{r["p"]:.1e}']
             for m, r in new_questions().items()
+        ],
+    )
+    show(
+        'Runs of check.py: all questions, without materials/new_questions.json, with equal meaning',
+        ['log', 'count', 'official', 'cheapvibecode', 'only official', 'only cheapvibecode', 'p'],
+        [
+            [name[:21], count, r['official'], r['seller'], r['only_official'], r['only_seller']]
+            + [f'{r["p"]:.1e}']
+            for name, run in checks().items()
+            for count, r in run.items()
+            if isinstance(r, dict) and (count == 'all' or r != run['all'])
         ],
     )
     show(

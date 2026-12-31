@@ -2110,6 +2110,189 @@
 
 </details>
 
+## Запуски на видео
+
+<details><summary>Opus 5.6, 12 вопросов, check_20261231_060921</summary>
+
+| № | Вопрос | Верный ответ | Официальная | CheapVibeCode |
+|---|---|---|---|---|
+| 1 | What were the names of the two puppets that appeared in Atlanta, Georgia-based Round Table Pizza's TV commercials from 2003 to 2005? | Matt and Marcus | + Matt and Marcus | − Pepper and Roni |
+| 2 | In what year did Swiss painter Benjamin Samuel Bolomey become a pupil of Joseph-Marie Vien? | 1758 | + 1758 | − 1762 |
+| 3 | In what year was the Showstreet Palace Theater added to Dollywood? | 1992 | + 1992 | − 1988 |
+| 4 | In what year was Peicho Peev the Bulgarian chess International Master? | 1973 | + 1973 | − 1976 |
+| 5 | What year was the municipality of Pajarito, Boyacá, Colombia, founded? | 1853 | + 1853 | − 1915 |
+| 6 | Which award did Reza Aslan receive in 2014? | The Intersections International Award | + Intersections International Award | − Media Bridge-Builder Award |
+| 7 | In which year was the IFT Industrial Scientist Award, awarded by the Institute of Food Technologists for scientists, first awarded? | 1994 | + 1994 | − 2006 |
+| 8 | In what year was Alma S. Woolley awarded a doctorate in Nursing Education by the University of Pennsylvania? | 1980 | + 1980 | − 1981 |
+| 9 | Which school did García Bernal also attend to pursue a master's in media and communication? | European Graduate School | + European Graduate School | − Universidad Iberoamericana |
+| 10 | Which year did the architect Mary Almy work on Garland Junior College? | 1937 | + 1937 | − 1950 |
+| 11 | What is the name of the eighth track on the album "These Two Windows" by Alec Benjamin? | Alamo | + Alamo | + Alamo |
+| 12 | Which school did Lucas Valeriu Ntuba Radebe, the former South African professional footballer, attend until he was 15 years old? | Bopasenatla Secondary School | + Bopasenatla Secondary School | + Bopasenatla Secondary School |
+
+</details>
+
+<details><summary>Opus 5.5, 12 вопросов, check_20261231_060942</summary>
+
+| № | Вопрос | Верный ответ | Официальная | CheapVibeCode |
+|---|---|---|---|---|
+| 1 | Armsia petasus is endemic to which country? | United States of America | + United States | − Madagascar |
+| 2 | In the spring of which year did Henry Martin Nevius join the law office of future U.S. Secretary of War Russell A. Alger? | 1861 | + 1861 | − 1866 |
+| 3 | Which school did García Bernal also attend to pursue a master's in media and communication? | European Graduate School | + European Graduate School | − Pompeu Fabra University |
+| 4 | What year did the Victoria and Albert Museum buy the small vacant triangle of land opposite its main entrance to ensure that the view from Thurloe Square could never be obscured by new buildings? | 1863 | + 1863 | − 1993 |
+| 5 | What year was the municipality of Pajarito, Boyacá, Colombia, founded? | 1853 | + 1853 | − 1953 |
+| 6 | Which school did Lucas Valeriu Ntuba Radebe, the former South African professional footballer, attend until he was 15 years old? | Bopasenatla Secondary School | + Bopasenatla Secondary School | − Zenzele High School |
+| 7 | In what year was the Showstreet Palace Theater added to Dollywood? | 1992 | + 1992 | − 1977 |
+| 8 | In what year was the praying mantis species Eremiaphila cycloptera described by Uvarov? | 1939 | + 1939 | − 1938 |
+| 9 | What year did the International School of Athens get renamed from TASIS? | 2004 | + 2004 | − 1984 |
+| 10 | In which year was the IFT Industrial Scientist Award, awarded by the Institute of Food Technologists for scientists, first awarded? | 1994 | + 1994 | − 1950 |
+| 11 | In what year was Peicho Peev the Bulgarian chess International Master? | 1973 | + 1973 | − 1963 |
+| 12 | In which year was the municipality of Carepa, Antioquia, Colombia, founded? | 1950 | + 1950 | − 1979 |
+
+</details>
+
+<details><summary>Opus 5.6, 120 вопросов, check_20261231_061032</summary>
+
+| № | Вопрос | Верный ответ | Официальная | CheapVibeCode |
+|---|---|---|---|---|
+| 1 | Name the leg spinner who became the first West Indian bowler to take ten wickets in a Test in 1948. | Wilfred Ferguson | + Wilfred Ferguson | + Wilfred Ferguson |
+| 2 | What were the first name, middle initial, and last name of the first resident scientist at The Metropolitan Museum of Art? | Arthur H. Kopp | + Arthur H. Kopp | − Arthur H. Kopelman |
+| 3 | In what year were double-digit vehicle codes introduced in Japan for the first time? | 1967 | + 1967 | + 1967 |
+| 4 | What year did Rosemarie Trockel start to use industrial knitting machines to make large paintings? | 1985 | + 1985 | + 1985 |
+| 5 | In what country is Ribes colandina found? | Perú | + Peru | + Peru |
+| 6 | In what year was Pipilotti Rist awarded the 'Wolfgang Hahn Prize'? | 1999 | + 1999 | − 2009 |
+| 7 | What EP did Milet release in 2021? | Ordinary days | + Ordinary days | + Ordinary days |
+| 8 | In the TV series "I, Claudius," who played Gershom? | George Pravda | + George Pravda | − John Tordoff |
+| 9 | Which country won the Water/Wastewater Project of the Year Award at the 2018 Global Water Awards in Paris, France? | Singapore | − Jordan | − Jordan |
+| 10 | Name the dentist who died in May 2019 after being injured in an elevator crash at the Dr. Bhau Daji Lad Museum (BDL) in Mumbai on April 28. | Dr Arnavaz Havewalla | − Dr. Arnavaz Havewala | − Dr. Arnavaz Havewala |
+| 11 | Who does Omni-Man kill in front of Invincible during their fight in Season 1 to prove to him that people's lives are meaningless? | A pilot | + A fighter jet pilot | − An elderly woman |
+| 12 | At what baseball field did the Bluff City Bombers of the Central Illinois Collegiate League play their home games from 1998 to 2004? | Lloyd Hopkins Field | + Lloyd Hopkins Field | + Lloyd Hopkins Field |
+| 13 | What was the name of the father of two-time Vice Chancellor of the University of Kashmir, Talat Ahmad? | Moinuddin Ahmad | − Maqbool Ahmad | − Bashir Ahmad |
+| 14 | What is the name of the writing that Yayoi Kusama published in 2005? | Manhattan Suicide Addict | + Manhattan Suicide Addict | − Infinity Net |
+| 15 | What was the nickname of Wiley Lee Griggs III, an American Negro League infielder? | Diamond Jim | + Diamond Jim | + Diamond |
+| 16 | What is the title of the firework display that Cornelia Parker showed at the opening of Jupiter Artland? | Nocturne (A Moon Landing) | + Nocturne: A Moon Landing | + Nocturne: A Moon Landing |
+| 17 | What does Irving see coming out of his desk while hallucinating in Season 1, Episode 2 of Severance? | black goo | + Black goo | + Black paint-like goo |
+| 18 | What is the full name of the streamer Valkyrae, an American live streamer and YouTuber? | Rachell Marie Hofstetter | + Rachell Marie Hofstetter | + Rachell Marie Hofstetter |
+| 19 | Which hill station is known as "The Gateway to Ladakh"? | Dras | − Sonamarg | − Sonamarg |
+| 20 | On which game version was The International 2014 of Dota 2 played? | 6.81b | + 6.81b | − 6.81 |
+| 21 | Who won the Benjamin Franklin Medal for Computer and Cognitive Science in 2003? | John McCarthy | + John McCarthy | + John McCarthy |
+| 22 | Who was appointed Lucasian Professor of Mathematics in 1828? | Charles Babbage | + Charles Babbage | + Charles Babbage |
+| 23 | Who was the 2018 ACM Eugene L. Lawler Award recipient? | Meenakshi Balakrishnan | + Meenakshi Balakrishnan | + Meenakshi Balakrishnan |
+| 24 | What neologism, which gained widespread use in the 21st century, identifies the date on which the day and night are exactly the same? | equilux | + Equilux | + Equilux |
+| 25 | What is the surname of the individual who won the Linus Pauling Award in 1969? | Eyring | + Eyring | + Eyring |
+| 26 | What year was the municipality of Jardín, Antioquia, Colombia, founded? | 1863 | + 1863 | + 1863 |
+| 27 | What year was the municipality of Santo Domingo, Antioquia, Colombia, founded? | 1778 | + 1778 | + 1778 |
+| 28 | Who started Game 5 of the '04 ALCS for the Red Sox? | Pedro Martinez | + Pedro Martínez | + Pedro Martínez |
+| 29 | In which year did Maryam Mirzakhani (an Iranian mathematician) become a professor at Stanford University? | 2009 | + 2009 | + 2009 |
+| 30 | Which football club won the inaugural Hessenpokal? | Eintracht Frankfurt | + Eintracht Frankfurt | − Kickers Offenbach |
+| 31 | What year did Kathryn Shaw step down as the Artistic Director of Studio 58? | 2020 | + 2020 | + 2020 |
+| 32 | In which year was Jamini Roy (an Indian painter) awarded the Padma Bhushan by the Government of India? | 1954 | + 1954 | − 1955 |
+| 33 | In what year did Dr. William Schwartz discover that sulfanilamide also acts as a diuretic in people with congestive heart failure? | 1949 | + 1949 | + 1949 |
+| 34 | Domenico Lino Morichini first examined the fossilized tooth of what type of animal to identify fluorine? | Elephant | + Elephant | + Elephant |
+| 35 | Which mathematician received the Chern Medal in 2022? | Barry Mazur | + Barry Mazur | + Barry Mazur |
+| 36 | As of 2022, what year did the Centro Botín Centre in Spain have the exhibition named 'Amigos'? | 2019 | − 2022 | − 2018 |
+| 37 | Who does Beanie Feldstein play in What We Do in the Shadows? | Jenna | + Jenna | + Jenna |
+| 38 | Who replaced band member Carl Martin of the group Shai? | Erik Willis | + Erik Willis | − George Spencer |
+| 39 | Which district is called the Land of Springs in Kashmir? | Anantnag | + Anantnag | + Anantnag |
+| 40 | In what year did Andrew Bolton assume the position of Curator in Charge at The Costume Institute? | 2016 | + 2016 | − 2015 |
+| 41 | In which category did Ricky Whittle win an award in 2010? | TV Soap Personality | − Favourite Male TV Star | − Sexiest Male |
+| 42 | Which song in Alan Walker's album "Different World" is exactly four minutes and zero seconds long? | "Diamond Heart" | + Diamond Heart | − Do It All For You |
+| 43 | What year did Jasper Johns commission Richard Serra to make a splash piece? | 1969 | + 1969 | + 1969 |
+| 44 | The "Un'alma innamorata" was written by what composer in 1707? | George Frideric Handel | + George Frideric Handel | + George Frideric Handel |
+| 45 | What is the name of the individual in whose memory the Taj Mahal was built by Mughal Emperor Shah Jahan? | Mumtaz Mahal | + Mumtaz Mahal | + Mumtaz Mahal |
+| 46 | What was the name of the other collection released by Undercover in 2016 alongside 'The Greatest'? | Instant Calm | − The Rest | + Instant Calm |
+| 47 | Who won the 2003 SIGPLAN John C. Reynolds Doctoral Dissertation Award? | Godmar Back | + Godmar Back | + Godmar Back |
+| 48 | Which West Virginia bank did Colonel George Alexander Porterfield help found and work in as a cashier after the end of the Civil War? | Bank of Charles Town | + Bank of Charles Town | + Bank of Charles Town |
+| 49 | What year was the chemist Katharine Burr Blodgett awarded the Photographic Society of America's Annual Achievement Award? | 1972 | + 1972 | + 1972 |
+| 50 | What is the name of the Brazilian entomologist who first described the species of beetle in the family Cerambycidae "Compsibidion circunflexum"? | Ubirajara Martins | + Ubirajara Martins | + Martins |
+| 51 | Where did Kiyoshi Oka work as a professor from 1949 to 1964? | Nara Women's University | + Nara Women's University | + Nara Women's University |
+| 52 | Who won the International Photography Awards' Discovery of the Year Award in 2013? | Carlotta Cardana | − Aleksandr Nikolsky | − Kurt Tong |
+| 53 | What is the name of the housing development where Mark Scout lives in Season 1 of the show Severance? | Baird Creek Manor | + Baird Creek Manor | + Baird Creek Manor |
+| 54 | In 1841, which steamer did Captain Shepherd take from Brockville through all the Cornwall and Coteau rapids to Lachine? | St David | − Ontario | − Ottawa |
+| 55 | What is the other name for Oont Kadal in Kashmir? | Camel Bridge | + Camel Bridge | + Camel Hump Bridge |
+| 56 | What character did Chip Fields play in "J.J.'s New Career, Part 2" on Good Times? | Rochelle | − Lynnetta Gordon | − Lynetta Gordon |
+| 57 | Which architect built the Palace of Running Water in Buenos Aires? | Carlos Nyströmer | − Olaf Boye | − Karl Nyströmer |
+| 58 | What year was the municipality of Anorí, Antioquia, Colombia, founded? | 1808 | + 1808 | + 1808 |
+| 59 | In the paper "Aluminium Metal Matrix Composites – A Review," which alloy of aluminium was evaluated for physical properties by Mahendra Boopathi M. et al.? | 2024 | + Aluminium 2024 | − AA2024 |
+| 60 | Who won the Paris Kanellakis Theory and Practice Award in 2007? | Bruno Buchberger | + Bruno Buchberger | + Bruno Buchberger |
+| 61 | In which country did Jean-Christophe Yoccoz do his military service? | Brazil | + Brazil | + Brazil |
+| 62 | In what year did Evi Nemeth win the USENIX/LISA Lifetime Achievement Award? | 1995 | + 1995 | − 2005 |
+| 63 | Who won the World Senior Chess Championship Women's Tournament held in 1993? | Tatiana Zatulovskaya | + Tatiana Zatulovskaya | + Tatiana Zatulovskaya |
+| 64 | Which character did Van Dyke Parks play in "Twin Peaks"? | Jack Racine | + Jack Racine | + Jack Racine |
+| 65 | In which year was the municipality of Macanal, Boyacá, Colombia, founded? | 1807 | + 1807 | + 1807 |
+| 66 | In what year did Sir William Beechey (British Portraitist) retire to Hampstead? | 1836 | + 1836 | + 1836 |
+| 67 | With which notable French plant physiologist did Henri Moissan publish his first scientific paper in 1874? | Pierre Paul Dehérain | + Pierre Paul Dehérain | + Pierre-Paul Dehérain |
+| 68 | From which university did the chemist Allene Rosalind Jeanes obtain a Master's degree in organic chemistry in 1929? | University of California, Berkeley | + University of California, Berkeley | + University of California, Berkeley |
+| 69 | In the show Severance, what year was Kier Eagan born? | 1841 | + 1841 | + 1841 |
+| 70 | In what year was Pablo Casals inducted into the Classical Music Hall of Fame? | 2002 | − 2000 | − 1998 |
+| 71 | Which architect built the Fernández Anchorena Palace? | Eduardo Le Monnier | + Eduardo Le Monnier | + Eduardo Le Monnier |
+| 72 | Which university did Ritesh Batra attend but drop out of? | New York University | + New York University | + New York University |
+| 73 | In which year did the Portuguese explorer Gaspar Corte-Real reach Canada and find the town of Portugal Cove-St. Philip's? | 1500 | + 1500 | − 1501 |
+| 74 | Mathematician Alexander Aitken graduated in 1920 with First Class Honors in what subject? | French and Latin | + French and Latin | − Mathematics |
+| 75 | In which year was the municipality of Mutatá, Antioquia, Colombia, founded? | 1850 | + 1850 | − 1951 |
+| 76 | Which valley is known as the "Golden Crown of Kashmir"? | Breng Valley | + Breng Valley | − Sind Valley |
+| 77 | Which contestant from Season 2 of The Bachelor was a former NBA cheerleader? | Lori Todd | − Heather Cranford | − Christi |
+| 78 | What is the name of the project that won the 2014 ACM Software System Award? | Mach | + Mach | + Mach |
+| 79 | What is the name of the zoologist who formally described the brown cuckoo-dove in 1821? | Coenraad Jacob Temminck | + Coenraad Jacob Temminck | + Temminck |
+| 80 | What was the name of the Andalusi poet Mansa Musa met on his return journey from his pilgrimage to Mecca between 1324 and 1325? | Abu Ishaq al-Sahili | + Abu Ishaq al-Sahili | + Abu Ishaq al-Sahili |
+| 81 | As of 2022, what year did the Museum of Recent Art hold an exhibition named Thinking/Not Thinking? | 2019 | − 2021 | − 2010 |
+| 82 | What certification did Alan Walker's album, "Different World," receive in the region of Singapore? | Platinum | + Platinum | − Gold |
+| 83 | In what year was the Melvin Mooney Distinguished Technology Award established? | 1983 | + 1983 | + 1983 |
+| 84 | Who wrote the drama "HUM KAHAN K SACHAY THAY"? In which year and month was it released? | Umera Ahmad, 2021, August | + Umera Ahmad, August 2021 | − Umera Ahmed, August 2021 |
+| 85 | In what year did the physicist Alexei Abrikosov win the Fritz London Prize? | 1972 | + 1972 | + 1972 |
+| 86 | What was the former name of the Shastri Nagar Metro Station of the Delhi Metro in Delhi, India? | Vivekanandapuri | + Vivekanandapuri | − Vivekanandpuri Halt |
+| 87 | Who won the International Photography Awards' "International Photographer of the Year" award in 2005? | Jim Fiscus | − Dan Winters | − Jill Greenberg |
+| 88 | As a child, at what temple did Sesshū Tōyō enter the Buddhist community? | Hofukuji temple | − Hōfuku-ji | − Hōfuku-ji |
+| 89 | What is the architectural style of the Odd Fellows Hall building in Eureka, California? | Second Empire style | + Second Empire | − Italianate |
+| 90 | What year was the Briggs & Stratton Raptor III engine released? | 1995 | − 1998 | − 2012 |
+| 91 | In inning 4 of Game 1 of the '07 World Series, who hit a double that scored two runs? | Jason Varitek | + Jason Varitek | − David Ortiz |
+| 92 | What is the first iPad Air's main camera f-stop? | ƒ/2.4 | + f/2.4 | + f/2.4 |
+| 93 | What opera did Walt Whitman and Peter Doyle travel to New York to see in May of 1870? | Poliuto | − Il Trovatore | − Polyuto |
+| 94 | Who was the recipient of the Eckert–Mauchly Award in 2021? | Margaret Martonosi | + Margaret Martonosi | + Margaret Martonosi |
+| 95 | In what year did Sir William Beechey (British portraitist) first exhibit at the Royal Academy Schools? | 1776 | + 1776 | − 1772 |
+| 96 | Which high school did the architect Eleanor Manning O'Connor attend? | Lynn Classical High School | + Lynn Classical High School | − Girls' Latin School |
+| 97 | What is the name of the organic compound that William Ramsay first formed in 1876 from acetylene and hydrogen cyanide in an iron tube furnace? | Pyridine | + Pyridine | + Pyridine |
+| 98 | Name the first Indian artist to travel abroad for the purpose of studying printmaking as an art. | Mukul Dey | + Mukul Dey | − Krishna Reddy |
+| 99 | To whom was R. C. Harvey married? | Linda Kubicek | + Linda Kubicek | + Linda Kubicek |
+| 100 | Which scientist was awarded the Gregori Aminoff Prize in 1996? | Philip Coppens | + Philip Coppens | + Philip Coppens |
+| 101 | Which mountain stream flows between the valleys of Chinamarg and Nurpur Pass? | Ferozepur Nallah | + Ferozepur Nallah | − Lidder |
+| 102 | In what year did the Met Gala first become a themed fashion event? | 1973 | + 1973 | + 1973 |
+| 103 | Give the name of the Kashmiri dish in which mutton intestines are flavored with a spice mixture containing dried fenugreek (methi) leaves. | Methi Maaz | + Methi maaz | − Kabargah |
+| 104 | What is the surname of the individual who won the Perkin Prize for Organic Chemistry in 2013? | Aggarwal | + Aggarwal | − Shair |
+| 105 | What was the name of the venue where the 1998 Scandinavian Masters golf tournament happened? | Kungsängen Golf Club | + Kungsängen Golf Club | + Kungsängen Golf Club |
+| 106 | What is the name of the particular district having the Regional Transport Office (RTO) code NL-04 in Nagaland, India? | Mon | + Mon | − Mokokchung |
+| 107 | What character other than Vax'ildan did Liam O'Brien play during Critical Role's "Dalen's Closet" one-shot? | Derrig | + Derrig | − Thaddeus |
+| 108 | In what year was the beetle species Conalia melanops described? | 1946 | + 1946 | − 1858 |
+| 109 | Which school in Kingston did Harry Belafonte attend? | Wolmer's Boys School | − Wolmer's Schools | − Wolmer's Schools |
+| 110 | India’s first-ever micro drama festival “Thespis” started in which city? | New Delhi | + Delhi | − Jaipur |
+| 111 | What was the word of the 20th century according to the American Dialect Society? | Jazz | + Jazz | + Jazz |
+| 112 | During what year did Pipilotti Rist receive the Premio 2000 prize? | 1997 | + 1997 | − 1999 |
+| 113 | In which year did Richard Huemer, an American animator, join the Fleischer Studio? | 1923 | + 1923 | + 1923 |
+| 114 | Who did the boxer Jackson Asiku lose to at the Summer Olympics in Sydney, Australia in 2000? | Arlan Lerio | − Kamil Djamaloudinov | − Kamil Djamaloudinov |
+| 115 | Who is the only French player who received a wildcard entry in the women's singles at the 2019 Australian Open? | Clara Burel | + Clara Burel | − Jessika Ponchet |
+| 116 | Who founded the municipality of Santo Domingo, Antioquia, Colombia? | Don Juan Gregorio Duque | − Juan Pablo Pérez de Rublas | − José Antonio Villegas |
+| 117 | The Château style originated in Québec in the early 1880s under which architect? | Eugène-Étienne Taché | + Eugène-Étienne Taché | + Eugène-Étienne Taché |
+| 118 | What was the first and last name of Daniel Boone's younger brother born on October 5, 1744? | Squire Boone | + Squire Boone | + Squire Boone |
+| 119 | Who got the first position in the Rotax Micro Max season 2017 in India? | Arjun Rajiv | − Ruhaan Alva | − Ruhaan Alva |
+| 120 | What is the surname of the individual who won the RSC Supramolecular Chemistry Award in 2016? | Ward | − Nitschke | − Gale |
+
+</details>
+
+Верны по смыслу, в основном счёте неверные (−):
+
+| № из 120 | Верный ответ | Официальная | CheapVibeCode |
+|---|---|---|---|
+| 10 | Dr Arnavaz Havewalla | − Dr. Arnavaz Havewala | − Dr. Arnavaz Havewala |
+| 20 | 6.81b | + 6.81b | − 6.81 |
+| 57 | Carlos Nyströmer | − Olaf Boye | − Karl Nyströmer |
+| 59 | 2024 | + Aluminium 2024 | − AA2024 |
+| 84 | Umera Ahmad, 2021, August | + Umera Ahmad, August 2021 | − Umera Ahmed, August 2021 |
+| 86 | Vivekanandapuri | + Vivekanandapuri | − Vivekanandpuri Halt |
+| 88 | Hofukuji temple | − Hōfuku-ji | − Hōfuku-ji |
+| 93 | Poliuto | − Il Trovatore | − Polyuto |
+| 109 | Wolmer's Boys School | − Wolmer's Schools | − Wolmer's Schools |
+
+Уже были в new_questions.json, № из 120: 60, 61, 62, 70, 71, 72, 73, 74, 75, 76, 77, 78, 79, 80, 81, 82, 83.
+
 ## Контрольные вопросы
 
 Сколько из 20 ответов одинаковы с ответом официальной модели.
@@ -2184,7 +2367,7 @@ Opus 5.6, ещё 5 списков только на CheapVibeCode, 05:19 UTC, и
 
 ## Списки из 12 вопросов
 
-Верных ответов в каждом запуске.
+Верных ответов в каждом запуске, 05:25–05:33 UTC.
 
 | Список | Официальная | CheapVibeCode | Официальный Sonnet |
 |---|---|---|---|
