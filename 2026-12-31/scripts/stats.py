@@ -130,6 +130,17 @@ def simpleqa():
     return result
 
 
+def providers():
+    """Return the comparison of Anthropic with another provider of the same official model."""
+    official = {m: read_answers(r) for m, r in group(load_log('official'), 'model').items()}
+    settings = group(load_log('official_settings'), 'model', 'provider')
+    return {
+        (model, provider): compare(correct(official[model]), correct(read_answers(records)))
+        for (model, provider), records in settings.items()
+        if provider != 'Anthropic'
+    }
+
+
 def new_questions():
     """Return the comparison on 120 other random questions."""
     result = {}
@@ -181,6 +192,15 @@ def repeats():
                 scores[record['side'], record['provider'], record['model']].append(hits)
             result[tested][kind] = {'questions': len(questions), 'scores': dict(scores)}
     return result
+
+
+def judge(official, seller):
+    """Return the p-value and the result for the scores of two sides."""
+    p = permutation_test(official, seller)
+    ratio = (sum(seller) / len(seller)) / (sum(official) / len(official))
+    if p < DIFFERENT and ratio <= 0.5:
+        return p, 'different'
+    return p, 'same' if ratio >= 0.8 else 'unclear'
 
 
 def extra_lists():
@@ -251,6 +271,31 @@ def mean(values):
     return f'{sum(values) / len(values):.2f}' if values else '-'
 
 
+def show_repeats():
+    """Print the table of control questions."""
+    rows = []
+    for tested, sets in repeats().items():
+        for kind, data in sets.items():
+            scores, sonnet = data['scores'], SONNET_OF.get(tested)
+            official = pick(scores, 'official', tested)
+            seller = pick(scores, 'cheapvibecode', tested)
+            means = [
+                mean(official),
+                mean(pick(scores, 'official', tested, cloud=True)),
+                mean(pick(scores, 'official', sonnet)),
+                mean(seller),
+                mean(pick(scores, 'cheapvibecode', sonnet)),
+            ]
+            verdict = ['-', '-']
+            if kind == 'own':
+                p, result = judge(official, seller)
+                verdict = [f'{p:.1e}', result]
+            rows.append([tested, kind, data['questions'], *means, *verdict])
+    header = ['model', 'set', 'questions', 'official', 'other provider', 'official Sonnet']
+    header += ['cheapvibecode', 'cheapvibecode Sonnet', 'p', 'result']
+    show('Control questions, mean of 20 lists', header, rows)
+
+
 def main():
     """Print all tables."""
     exam = simpleqa()
@@ -301,36 +346,22 @@ def main():
             for m, r in new_questions().items()
         ],
     )
-    rows = []
-    for tested, sets in repeats().items():
-        sonnet = SONNET_OF.get(tested)
-        for kind, data in sets.items():
-            scores = data['scores']
-            official, seller = (
-                pick(scores, 'official', tested),
-                pick(scores, 'cheapvibecode', tested),
-            )
-            p = permutation_test(official, seller) if kind == 'own' else None
-            rows.append(
-                [tested, kind, data['questions'], mean(official)]
-                + [mean(pick(scores, 'official', tested, cloud=True))]
-                + [mean(pick(scores, 'official', sonnet)), mean(seller)]
-                + [mean(pick(scores, 'cheapvibecode', sonnet)), f'{p:.1e}' if p else '-']
-            )
     show(
-        'Control questions, mean of 20 lists',
+        '220 questions, the same official model: Anthropic and another provider',
+        ['model', 'provider', 'Anthropic', 'other', 'only Anthropic', 'only other', 'p'],
         [
-            'model',
-            'set',
-            'questions',
-            'official',
-            'other provider',
-            'official Sonnet',
-            'cheapvibecode',
-        ]
-        + ['cheapvibecode Sonnet', 'p'],
-        rows,
+            [
+                *key,
+                r['official'],
+                r['seller'],
+                r['only_official'],
+                r['only_seller'],
+                f'{r["p"]:.2f}',
+            ]
+            for key, r in providers().items()
+        ],
     )
+    show_repeats()
     show(
         'Control questions that meet the selection rule',
         ['model', 'questions'],

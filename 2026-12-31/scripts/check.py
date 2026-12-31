@@ -166,4 +166,7 @@ def main(mode, model, count=120):
 if __name__ == '__main__':
     os.system('')  # enables colours in the Windows console
     sys.stdout.reconfigure(encoding='utf-8')
-    main(sys.argv[1], sys.argv[2], *map(int, sys.argv[3:4]))
+    try:
+        main(sys.argv[1], sys.argv[2], *map(int, sys.argv[3:4]))
+    except requests.RequestException as error:
+        raise SystemExit(f'request failed: {error}') from None
