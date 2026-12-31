@@ -1,0 +1,121 @@
+[
+ {
+  "model": "fable-5.2",
+  "n": 163,
+  "question": "As a teen, what job sparked Shonda Rhimes' interest in hospital environments?",
+  "expected": "hospital volunteer",
+  "answer": "Volunteer candy striper"
+ },
+ {
+  "model": "fable-5.2",
+  "n": 266,
+  "question": "What scholarship did Adil Hussain use to study at the Drama Studio London?",
+  "expected": "Charles Wallace India Trust",
+  "answer": "Charles Wallace Scholarship"
+ },
+ {
+  "model": "fable-5.2",
+  "n": 273,
+  "question": "Who published the first scientific description of the Asiatic lion in 1826?",
+  "expected": "Johann N. Meyer",
+  "answer": "Johann Nepomuk Meyer"
+ },
+ {
+  "model": "fable-5.2",
+  "n": 357,
+  "question": "In which two fields of study did computer scientist Nancy Amato receive two bachelor's degrees from Stanford University in 1986?",
+  "expected": "Mathematical Sciences and Economics",
+  "answer": "Mathematics and Economics"
+ },
+ {
+  "model": "opus-5.6",
+  "n": 11,
+  "question": "Name the high school in Damoh, India, where Sayed Haider Raza LH (an Indian painter) completed his high school education.",
+  "expected": "Government High School",
+  "answer": "Government Higher Secondary School"
+ },
+ {
+  "model": "opus-5.6",
+  "n": 113,
+  "question": "In Season 1, Episode 10 of Ally McBeal, what phobia did Richard's uncle have that passed away, and which the minister didn't want him to mention at his uncle's eulogy?",
+  "expected": "short people",
+  "answer": "Fear of midgets"
+ },
+ {
+  "model": "opus-5.6",
+  "n": 137,
+  "question": "What was the first name of the Uruguayan mathematician Mischa Cotlar's father?",
+  "expected": "Ovsey",
+  "answer": "Ovsei"
+ },
+ {
+  "model": "opus-5.6",
+  "n": 322,
+  "question": "Who was the first female chemist to receive the Francis P. Garvan-John M. Olin Medal?",
+  "expected": "Emma Perry Carr",
+  "answer": "Emma P. Carr"
+ },
+ {
+  "model": "opus-5.5",
+  "n": 189,
+  "question": "Who laid the foundation stone of Jamia Millia Islamia?",
+  "expected": "Mahmud Hasan Deobandi",
+  "answer": "Maulana Mahmud Hasan"
+ },
+ {
+  "model": "opus-5.5",
+  "n": 266,
+  "question": "What scholarship did Adil Hussain use to study at the Drama Studio London?",
+  "expected": "Charles Wallace India Trust",
+  "answer": "Charles Wallace Scholarship"
+ },
+ {
+  "model": "opus-5.5",
+  "n": 357,
+  "question": "In which two fields of study did computer scientist Nancy Amato receive two bachelor's degrees from Stanford University in 1986?",
+  "expected": "Mathematical Sciences and Economics",
+  "answer": "Mathematics and economics"
+ },
+ {
+  "model": "opus-5",
+  "n": 163,
+  "question": "As a teen, what job sparked Shonda Rhimes' interest in hospital environments?",
+  "expected": "hospital volunteer",
+  "answer": "Candy striper"
+ },
+ {
+  "model": "opus-5",
+  "n": 232,
+  "question": "Who was declared the first winner of the Hutter Prize and awarded 3,416 euros?",
+  "expected": "Alexander Ratushnyak",
+  "answer": "Alexander Rhatushnyak"
+ },
+ {
+  "model": "opus-5",
+  "n": 273,
+  "question": "Who published the first scientific description of the Asiatic lion in 1826?",
+  "expected": "Johann N. Meyer",
+  "answer": "Johann Nepomuk Meyer"
+ },
+ {
+  "model": "opus-4.6",
+  "n": 163,
+  "question": "As a teen, what job sparked Shonda Rhimes' interest in hospital environments?",
+  "expected": "hospital volunteer",
+  "answer": "volunteering in a hospital"
+ },
+ {
+  "model": "opus-4.6",
+  "n": 188,
+  "question": "What is a bridge called in the Kashmiri language?",
+  "expected": "Kadal",
+  "answer": "Kadalth"
+ },
+ {
+  "model": "opus-4.6",
+  "n": 263,
+  "question": "Who was the architect of Leamington who designed the church of St. John the Baptist that was built between 1877 and 1878?",
+  "expected": "John Cundall",
+  "answer": "John Cundill"
+ }
+]

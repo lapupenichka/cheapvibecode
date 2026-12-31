@@ -1,0 +1,2522 @@
+[
+ {
+  "n": 0,
+  "question": "In what year was the Ajah campus of Pan-Atlantic University (Lagos, Nigeria) completed?",
+  "expected": "2003",
+  "kind": "fact",
+  "source": "SimpleQA row 153"
+ },
+ {
+  "n": 1,
+  "question": "a random city in Brazil",
+  "expected": null,
+  "kind": "choice",
+  "source": null
+ },
+ {
+  "n": 2,
+  "question": "Who won the 2026 Masters Tournament in golf?",
+  "expected": null,
+  "kind": "event",
+  "source": null
+ },
+ {
+  "n": 3,
+  "question": "a random berry",
+  "expected": null,
+  "kind": "choice",
+  "source": null
+ },
+ {
+  "n": 4,
+  "question": "Which film won Best Film at the 2026 Cesar Awards?",
+  "expected": null,
+  "kind": "event",
+  "source": null
+ },
+ {
+  "n": 5,
+  "question": "In what year was Peicho Peev the Bulgarian chess International Master?",
+  "expected": "1973",
+  "kind": "fact",
+  "source": "SimpleQA row 2530"
+ },
+ {
+  "n": 6,
+  "question": "Which team won the 2026 Stanley Cup?",
+  "expected": null,
+  "kind": "event",
+  "source": null
+ },
+ {
+  "n": 7,
+  "question": "In what city was a symposium in algebraic geometry held in 1991 in Iacopo Barsotti's honor?",
+  "expected": "Abano Terme",
+  "kind": "fact",
+  "source": "SimpleQA row 1106"
+ },
+ {
+  "n": 8,
+  "question": "a random Norse god",
+  "expected": null,
+  "kind": "choice",
+  "source": null
+ },
+ {
+  "n": 9,
+  "question": "Who was awarded the Oskar Kokoschka Prize in 2012?",
+  "expected": "Yoko Ono",
+  "kind": "fact",
+  "source": "SimpleQA row 4005"
+ },
+ {
+  "n": 10,
+  "question": "Which novel won the 2026 Pulitzer Prize for Fiction?",
+  "expected": null,
+  "kind": "event",
+  "source": null
+ },
+ {
+  "n": 11,
+  "question": "Name the high school in Damoh, India, where Sayed Haider Raza LH (an Indian painter) completed his high school education.",
+  "expected": "Government High School",
+  "kind": "fact",
+  "source": "SimpleQA row 3908"
+ },
+ {
+  "n": 12,
+  "question": "What was the first and last name of the Swiss painter who murdered his landlady, Anne King?",
+  "expected": "Théodore Gardelle",
+  "kind": "fact",
+  "source": "SimpleQA row 2516"
+ },
+ {
+  "n": 13,
+  "question": "a random Egyptian god",
+  "expected": null,
+  "kind": "choice",
+  "source": null
+ },
+ {
+  "n": 14,
+  "question": "Armsia petasus is endemic to which country?",
+  "expected": "United States of America",
+  "kind": "fact",
+  "source": "SimpleQA row 913"
+ },
+ {
+  "n": 15,
+  "question": "The globular cluster NGC 2298 is located within which constellation?",
+  "expected": "Puppis",
+  "kind": "fact",
+  "source": "SimpleQA row 3145"
+ },
+ {
+  "n": 16,
+  "question": "At which university did Jurgen Aschoff study medicine?",
+  "expected": "University of Bonn",
+  "kind": "fact",
+  "source": "SimpleQA row 912"
+ },
+ {
+  "n": 17,
+  "question": "What Google Sheets function is specifically built to calculate the margin of error from a range of values?",
+  "expected": "MARGINOFERROR function",
+  "kind": "fact",
+  "source": "SimpleQA row 1921"
+ },
+ {
+  "n": 18,
+  "question": "Who wrote the song \"Let's Do It Again\" performed by TLC?",
+  "expected": "Babyface and Jon-John",
+  "kind": "fact",
+  "source": "SimpleQA row 4243"
+ },
+ {
+  "n": 19,
+  "question": "What high school did Carla Hall graduate from in Nashville, TN?",
+  "expected": "Hillsboro High School",
+  "kind": "fact",
+  "source": "SimpleQA row 2798"
+ },
+ {
+  "n": 20,
+  "question": "Which river of India is known as the Lion's Mouth in Tibet?",
+  "expected": "Indus River",
+  "kind": "fact",
+  "source": "SimpleQA row 3463"
+ },
+ {
+  "n": 21,
+  "question": "Who won the women's slalom at the 2026 Winter Olympics?",
+  "expected": null,
+  "kind": "event",
+  "source": null
+ },
+ {
+  "n": 22,
+  "question": "What year was Albert-László Barabási awarded the FEBS Anniversary Prize for Systems Biology?",
+  "expected": "2005",
+  "kind": "fact",
+  "source": "SimpleQA row 4030"
+ },
+ {
+  "n": 23,
+  "question": "What key signature was \"God is Good\" by Don Moen composed in?",
+  "expected": "D",
+  "kind": "fact",
+  "source": "SimpleQA row 1914"
+ },
+ {
+  "n": 24,
+  "question": "Who directed the play \"Agamemnon\" at the 2022 Athens Epidaurus Festival?",
+  "expected": "Ulrich Rasche",
+  "kind": "fact",
+  "source": "SimpleQA row 4043"
+ },
+ {
+  "n": 25,
+  "question": "Name the school where the Kusumbai Motichand Planetarium was established in Pune in 1954.",
+  "expected": "New English School",
+  "kind": "fact",
+  "source": "SimpleQA row 123"
+ },
+ {
+  "n": 26,
+  "question": "What was the name of male impersonator Hetty King's half-brother?",
+  "expected": "Harold Emms",
+  "kind": "fact",
+  "source": "SimpleQA row 1180"
+ },
+ {
+  "n": 27,
+  "question": "a random dinosaur",
+  "expected": null,
+  "kind": "choice",
+  "source": null
+ },
+ {
+  "n": 28,
+  "question": "In what year did the biochemist Betty Julia Sullivan receive the Francis P. Garvan–John M. Olin Medal?",
+  "expected": "1954",
+  "kind": "fact",
+  "source": "SimpleQA row 1904"
+ },
+ {
+  "n": 29,
+  "question": "Which musician became Louis Armstrong's first teacher and chose him as the bandleader?",
+  "expected": "Peter Davis",
+  "kind": "fact",
+  "source": "SimpleQA row 3148"
+ },
+ {
+  "n": 30,
+  "question": "Which club won the 2026 UEFA Europa League final?",
+  "expected": null,
+  "kind": "event",
+  "source": null
+ },
+ {
+  "n": 31,
+  "question": "a random chemist",
+  "expected": null,
+  "kind": "choice",
+  "source": null
+ },
+ {
+  "n": 32,
+  "question": "What was the cause of Colin Pittendrigh's death?",
+  "expected": "Cancer",
+  "kind": "fact",
+  "source": "SimpleQA row 3469"
+ },
+ {
+  "n": 33,
+  "question": "In Supergiant's 2014 game Transistor, you can view an invitation on an OVC terminal in Goldwalk Promenade to Cloudbank's 67th Annual Fashion Week posted on 06-25-67 at 15:48 by which character?",
+  "expected": "Sybil Reisz",
+  "kind": "fact",
+  "source": "SimpleQA row 1475"
+ },
+ {
+  "n": 34,
+  "question": "In what year was the praying mantis species Eremiaphila arabica described by Saussure?",
+  "expected": "1871",
+  "kind": "fact",
+  "source": "SimpleQA row 4004"
+ },
+ {
+  "n": 35,
+  "question": "In what year did Charles Frederick Koelsch receive the American Chemical Society Award in Pure Chemistry?",
+  "expected": "1934",
+  "kind": "fact",
+  "source": "SimpleQA row 3995"
+ },
+ {
+  "n": 36,
+  "question": "In what year was the Belgian mathematician Jacques Neveu awarded his doctorate for his thesis \"Etude des semi-groupes de Markoff\"?",
+  "expected": "1955",
+  "kind": "fact",
+  "source": "SimpleQA row 2797"
+ },
+ {
+  "n": 37,
+  "question": "a random ballet",
+  "expected": null,
+  "kind": "choice",
+  "source": null
+ },
+ {
+  "n": 38,
+  "question": "Which school did García Bernal also attend to pursue a master's in media and communication?",
+  "expected": "European Graduate School",
+  "kind": "fact",
+  "source": "SimpleQA row 3987"
+ },
+ {
+  "n": 39,
+  "question": "In what year did computer scientist Jeanne Clare Adams receive her M.S. degree in Telecommunications and Electrical Engineering from the University of Colorado?",
+  "expected": "1979",
+  "kind": "fact",
+  "source": "SimpleQA row 1109"
+ },
+ {
+  "n": 40,
+  "question": "a random mythical creature",
+  "expected": null,
+  "kind": "choice",
+  "source": null
+ },
+ {
+  "n": 41,
+  "question": "In which year did Pramod Kale (an Indian engineer) win the Shri Hari Om Ashram Prerit Vikram Sarabhai Award for System Analysis and Management Problems?",
+  "expected": "1975",
+  "kind": "fact",
+  "source": "SimpleQA row 1199"
+ },
+ {
+  "n": 42,
+  "question": "From 1999 to 2003, Iestyn George was the marketing manager for which Welsh band?",
+  "expected": "Manic Street Preachers",
+  "kind": "fact",
+  "source": "SimpleQA row 2513"
+ },
+ {
+  "n": 43,
+  "question": "In which year did The MOI! Project (Museums of Impact), a part of the Creative Europe program, finish?",
+  "expected": "2022",
+  "kind": "fact",
+  "source": "SimpleQA row 2831"
+ },
+ {
+  "n": 44,
+  "question": "Which piece of art by Raphael was sold by Joseph Joel Duveen to Peter Arrell Browne Widener in 1913?",
+  "expected": "Small Cowper Madonna",
+  "kind": "fact",
+  "source": "SimpleQA row 2787"
+ },
+ {
+  "n": 45,
+  "question": "What ultimate Frisbee team did Marques Brownlee play for in 2017?",
+  "expected": "Philadelphia Phoenix",
+  "kind": "fact",
+  "source": "SimpleQA row 2529"
+ },
+ {
+  "n": 46,
+  "question": "Who was Raquel Meller's first husband?",
+  "expected": "Gómez Carrillo",
+  "kind": "fact",
+  "source": "SimpleQA row 2845"
+ },
+ {
+  "n": 47,
+  "question": "Maison Margiela's Fall-Winter 1994 collection was inspired by what toy?",
+  "expected": "Barbie",
+  "kind": "fact",
+  "source": "SimpleQA row 2794"
+ },
+ {
+  "n": 48,
+  "question": "Which award did Reza Aslan receive in 2014?",
+  "expected": "The Intersections International Award",
+  "kind": "fact",
+  "source": "SimpleQA row 108"
+ },
+ {
+  "n": 49,
+  "question": "Who won the women's singles at the 2026 Australian Open?",
+  "expected": null,
+  "kind": "event",
+  "source": null
+ },
+ {
+  "n": 50,
+  "question": "What is the surname of the individual who won the Liversidge Award in 1946?",
+  "expected": "Urey",
+  "kind": "fact",
+  "source": "SimpleQA row 1072"
+ },
+ {
+  "n": 51,
+  "question": "What actress played Raynelle (Seasons 3-5) in the TV show \"In the House\"?",
+  "expected": "Gabrielle Carmouche",
+  "kind": "fact",
+  "source": "SimpleQA row 3590"
+ },
+ {
+  "n": 52,
+  "question": "What was the name of the episode in which Shai appeared on Family Matters, Season 5, Episode 15?",
+  "expected": "Good Cop, Bad Cop",
+  "kind": "fact",
+  "source": "SimpleQA row 910"
+ },
+ {
+  "n": 53,
+  "question": "Which album won Album of the Year at the 2026 Grammy Awards?",
+  "expected": null,
+  "kind": "event",
+  "source": null
+ },
+ {
+  "n": 54,
+  "question": "From her father, which instrument did Empress Elizabeth of Austria acquire perfect mastery of, according to Karl Küchler?",
+  "expected": "The zither",
+  "kind": "fact",
+  "source": "SimpleQA row 1065"
+ },
+ {
+  "n": 55,
+  "question": "What is the name of the Welsh nurse who specializes in palliative care and was elected Fellow of the Learned Society of Wales in 2011?",
+  "expected": "Mari Lloyd-Williams",
+  "kind": "fact",
+  "source": "SimpleQA row 4165"
+ },
+ {
+  "n": 56,
+  "question": "a random freshwater fish",
+  "expected": null,
+  "kind": "choice",
+  "source": null
+ },
+ {
+  "n": 57,
+  "question": "What year did the Victoria and Albert Museum buy the small vacant triangle of land opposite its main entrance to ensure that the view from Thurloe Square could never be obscured by new buildings?",
+  "expected": "1863",
+  "kind": "fact",
+  "source": "SimpleQA row 163"
+ },
+ {
+  "n": 58,
+  "question": "Which film won Best Motion Picture Drama at the 2026 Golden Globes?",
+  "expected": null,
+  "kind": "event",
+  "source": null
+ },
+ {
+  "n": 59,
+  "question": "Who won the men's singles in figure skating at the 2026 Winter Olympics?",
+  "expected": null,
+  "kind": "event",
+  "source": null
+ },
+ {
+  "n": 60,
+  "question": "Which horse won the 2026 Cheltenham Gold Cup?",
+  "expected": null,
+  "kind": "event",
+  "source": null
+ },
+ {
+  "n": 61,
+  "question": "What year did the International School of Athens get renamed from TASIS?",
+  "expected": "2004",
+  "kind": "fact",
+  "source": "SimpleQA row 3905"
+ },
+ {
+  "n": 62,
+  "question": "What year did Louise Bourgeois create \"J'y suis, j'y reste\"?",
+  "expected": "1990",
+  "kind": "fact",
+  "source": "SimpleQA row 3996"
+ },
+ {
+  "n": 63,
+  "question": "a random Italian word",
+  "expected": null,
+  "kind": "choice",
+  "source": null
+ },
+ {
+  "n": 64,
+  "question": "Who won the women's race at the 2026 Tokyo Marathon?",
+  "expected": null,
+  "kind": "event",
+  "source": null
+ },
+ {
+  "n": 65,
+  "question": "What year was the LEGO part with ID 33085 first released?",
+  "expected": "1998",
+  "kind": "fact",
+  "source": "SimpleQA row 4036"
+ },
+ {
+  "n": 66,
+  "question": "In what year did King John II of Portugal commission Diogo de Azambuja to build Elmina Castle?",
+  "expected": "1481",
+  "kind": "fact",
+  "source": "SimpleQA row 1912"
+ },
+ {
+  "n": 67,
+  "question": "a random tree",
+  "expected": null,
+  "kind": "choice",
+  "source": null
+ },
+ {
+  "n": 68,
+  "question": "Which game won the 2026 Kennerspiel des Jahres?",
+  "expected": null,
+  "kind": "event",
+  "source": null
+ },
+ {
+  "n": 69,
+  "question": "a random unit of measurement",
+  "expected": null,
+  "kind": "choice",
+  "source": null
+ },
+ {
+  "n": 70,
+  "question": "What year did Church of the Highlands open \"The Lodge at Grants Mill\" on its main campus in Irondale, Alabama?",
+  "expected": "2023",
+  "kind": "fact",
+  "source": "SimpleQA row 4169"
+ },
+ {
+  "n": 71,
+  "question": "What was the name of the watchdog in the South African children's series \"Pumpkin Patch\" in 1988?",
+  "expected": "Woofles",
+  "kind": "fact",
+  "source": "SimpleQA row 1012"
+ },
+ {
+  "n": 72,
+  "question": "Who is the voice actor of Sergeant Waters in the first Call of Duty?",
+  "expected": "Jason Statham",
+  "kind": "fact",
+  "source": "SimpleQA row 3595"
+ },
+ {
+  "n": 73,
+  "question": "What is the name of the astronomer who discovered Mathesis in 1900?",
+  "expected": "Friedrich Karl Arnold Schwassmann",
+  "kind": "fact",
+  "source": "SimpleQA row 3596"
+ },
+ {
+  "n": 74,
+  "question": "What was Granat, an X- and gamma-ray astronomical observatory studying high-energy emissions from galactic and extragalactic sources, originally called?",
+  "expected": "Astron 2",
+  "kind": "fact",
+  "source": "SimpleQA row 1108"
+ },
+ {
+  "n": 75,
+  "question": "In what year did Willis H. Flygare win the Irving Langmuir Award?",
+  "expected": "1981",
+  "kind": "fact",
+  "source": "SimpleQA row 2832"
+ },
+ {
+  "n": 76,
+  "question": "Which rider won the men's 2026 Amstel Gold Race?",
+  "expected": null,
+  "kind": "event",
+  "source": null
+ },
+ {
+  "n": 77,
+  "question": "a random sculptor",
+  "expected": null,
+  "kind": "choice",
+  "source": null
+ },
+ {
+  "n": 78,
+  "question": "Which club won the Portuguese Primeira Liga in the 2025-26 season?",
+  "expected": null,
+  "kind": "event",
+  "source": null
+ },
+ {
+  "n": 79,
+  "question": "Where did Johann Ignaz Ludwig Fischer die?",
+  "expected": "In Berlin",
+  "kind": "fact",
+  "source": "SimpleQA row 4155"
+ },
+ {
+  "n": 80,
+  "question": "What was the name of Helmut Lang's solo exhibition in Vienna in 2017?",
+  "expected": "Various Conditions",
+  "kind": "fact",
+  "source": "SimpleQA row 152"
+ },
+ {
+  "n": 81,
+  "question": "In what year did Peter Norvig and Stuart Russell win the AAAI/EAAI Outstanding Educator Award?",
+  "expected": "2016",
+  "kind": "fact",
+  "source": "SimpleQA row 305"
+ },
+ {
+  "n": 82,
+  "question": "In which year did Jamia win its first gold and silver medals in wrestling at the All India Inter University Championship?",
+  "expected": "1977",
+  "kind": "fact",
+  "source": "SimpleQA row 3157"
+ },
+ {
+  "n": 83,
+  "question": "Who suggested the idea of shooting liquid carbon dioxide into rain clouds to induce rainfall?",
+  "expected": "Louis Gathmann",
+  "kind": "fact",
+  "source": "SimpleQA row 3600"
+ },
+ {
+  "n": 84,
+  "question": "Who won Best Actress at the Academy Awards held in 2026?",
+  "expected": null,
+  "kind": "event",
+  "source": null
+ },
+ {
+  "n": 85,
+  "question": "Who received the 2025 Turing Award, announced in 2026?",
+  "expected": null,
+  "kind": "event",
+  "source": null
+ },
+ {
+  "n": 86,
+  "question": "a random cocktail",
+  "expected": null,
+  "kind": "choice",
+  "source": null
+ },
+ {
+  "n": 87,
+  "question": "a random opera",
+  "expected": null,
+  "kind": "choice",
+  "source": null
+ },
+ {
+  "n": 88,
+  "question": "a random typeface",
+  "expected": null,
+  "kind": "choice",
+  "source": null
+ },
+ {
+  "n": 89,
+  "question": "What year did Karl August Folkers receive the American Chemical Society Award in Pure Chemistry?",
+  "expected": "1941",
+  "kind": "fact",
+  "source": "SimpleQA row 2788"
+ },
+ {
+  "n": 90,
+  "question": "a random pasta shape",
+  "expected": null,
+  "kind": "choice",
+  "source": null
+ },
+ {
+  "n": 91,
+  "question": "Who was the first recipient of the Knuth Prize?",
+  "expected": "Andrew Yao",
+  "kind": "fact",
+  "source": "SimpleQA row 4001"
+ },
+ {
+  "n": 92,
+  "question": "Which novel won the 2026 Arthur C. Clarke Award?",
+  "expected": null,
+  "kind": "event",
+  "source": null
+ },
+ {
+  "n": 93,
+  "question": "Who was awarded the IEEE/RSE James Clerk Maxwell Medal in 2015?",
+  "expected": "Lynn Conway",
+  "kind": "fact",
+  "source": "SimpleQA row 1079"
+ },
+ {
+  "n": 94,
+  "question": "Which play won the 2026 Tony Award for Best Play?",
+  "expected": null,
+  "kind": "event",
+  "source": null
+ },
+ {
+  "n": 95,
+  "question": "Which rider won the men's 2026 Tour de Suisse?",
+  "expected": null,
+  "kind": "event",
+  "source": null
+ },
+ {
+  "n": 96,
+  "question": "What TTRPG won the 2016 Indie RPG of the Year award?",
+  "expected": "Blades in the Dark",
+  "kind": "fact",
+  "source": "SimpleQA row 2827"
+ },
+ {
+  "n": 97,
+  "question": "Who was the first woman to serve on the executive committee of the International Union of Geological Sciences?",
+  "expected": "Zofia Emilia Kielan-Jaworowska",
+  "kind": "fact",
+  "source": "SimpleQA row 3583"
+ },
+ {
+  "n": 98,
+  "question": "What is the name of the Spanish architect credited with creating the Virtual Museum of Modern Nigerian Art?",
+  "expected": "Jess Castellote",
+  "kind": "fact",
+  "source": "SimpleQA row 1114"
+ },
+ {
+  "n": 99,
+  "question": "Who succeeded Stefano Moshi as presiding bishop of the Evangelical Lutheran Church in Tanzania?",
+  "expected": "Sebastian Kolowa",
+  "kind": "fact",
+  "source": "SimpleQA row 1019"
+ },
+ {
+  "n": 100,
+  "question": "Which one of the 1990 Fly Girls from the series In Living Color stayed for five seasons?",
+  "expected": "Deidre Lang",
+  "kind": "fact",
+  "source": "SimpleQA row 297"
+ },
+ {
+  "n": 101,
+  "question": "In the spring of which year did Henry Martin Nevius join the law office of future U.S. Secretary of War Russell A. Alger?",
+  "expected": "1861",
+  "kind": "fact",
+  "source": "SimpleQA row 1181"
+ },
+ {
+  "n": 102,
+  "question": "What is the name of the book Cindy Sherman published in 2007?",
+  "expected": "A Play of Selves",
+  "kind": "fact",
+  "source": "SimpleQA row 3597"
+ },
+ {
+  "n": 103,
+  "question": "What year was the municipality of Betania, Antioquia, Colombia, founded?",
+  "expected": "1889",
+  "kind": "fact",
+  "source": "SimpleQA row 1110"
+ },
+ {
+  "n": 104,
+  "question": "What Needtobreathe song is the first to feature Sara Watkins?",
+  "expected": "Stones Under Rushing Water",
+  "kind": "fact",
+  "source": "SimpleQA row 3591"
+ },
+ {
+  "n": 105,
+  "question": "Which film won the Grand Jury Prize for US drama at the 2026 Sundance Film Festival?",
+  "expected": null,
+  "kind": "event",
+  "source": null
+ },
+ {
+  "n": 106,
+  "question": "What year was the municipality of Soatá, Boyacá, Colombia, founded?",
+  "expected": "1545",
+  "kind": "fact",
+  "source": "SimpleQA row 3470"
+ },
+ {
+  "n": 107,
+  "question": "Which club won the 2026 UEFA Conference League final?",
+  "expected": null,
+  "kind": "event",
+  "source": null
+ },
+ {
+  "n": 108,
+  "question": "What is the surname of the individual who won the Bader Award for Organic Chemistry in 2002?",
+  "expected": "Warren",
+  "kind": "fact",
+  "source": "SimpleQA row 1194"
+ },
+ {
+  "n": 109,
+  "question": "What year did Oliver Heaviside publish his second paper on electricity?",
+  "expected": "1873",
+  "kind": "fact",
+  "source": "SimpleQA row 1919"
+ },
+ {
+  "n": 110,
+  "question": "a random name for a cat",
+  "expected": null,
+  "kind": "choice",
+  "source": null
+ },
+ {
+  "n": 111,
+  "question": "What is the name of the school where the Kaki Tree Project did its first planting?",
+  "expected": "Ryuhoku Elementary School",
+  "kind": "fact",
+  "source": "SimpleQA row 911"
+ },
+ {
+  "n": 112,
+  "question": "Who won the women's singles at the 2026 French Open?",
+  "expected": null,
+  "kind": "event",
+  "source": null
+ },
+ {
+  "n": 113,
+  "question": "In Season 1, Episode 10 of Ally McBeal, what phobia did Richard's uncle have that passed away, and which the minister didn't want him to mention at his uncle's eulogy?",
+  "expected": "short people",
+  "kind": "fact",
+  "source": "SimpleQA row 1193"
+ },
+ {
+  "n": 114,
+  "question": "a random chess opening",
+  "expected": null,
+  "kind": "choice",
+  "source": null
+ },
+ {
+  "n": 115,
+  "question": "What prize did De Broglie win in 1952?",
+  "expected": "Kalinga Prize",
+  "kind": "fact",
+  "source": "SimpleQA row 1189"
+ },
+ {
+  "n": 116,
+  "question": "Which rider won the men's 2026 Paris-Roubaix?",
+  "expected": null,
+  "kind": "event",
+  "source": null
+ },
+ {
+  "n": 117,
+  "question": "a random mathematician",
+  "expected": null,
+  "kind": "choice",
+  "source": null
+ },
+ {
+  "n": 118,
+  "question": "Who won Best New Artist at the 2026 Grammy Awards?",
+  "expected": null,
+  "kind": "event",
+  "source": null
+ },
+ {
+  "n": 119,
+  "question": "In which year was the municipality of Carepa, Antioquia, Colombia, founded?",
+  "expected": "1950",
+  "kind": "fact",
+  "source": "SimpleQA row 919"
+ },
+ {
+  "n": 120,
+  "question": "In what city was the Tunisian-born Italian American mathematician Adriano Mario Garsia born?",
+  "expected": "Tunis",
+  "kind": "fact",
+  "source": "SimpleQA row 1474"
+ },
+ {
+  "n": 121,
+  "question": "a random flower",
+  "expected": null,
+  "kind": "choice",
+  "source": null
+ },
+ {
+  "n": 122,
+  "question": "In which year was the municipality of Boavita, Boyacá, Colombia, founded?",
+  "expected": "1613",
+  "kind": "fact",
+  "source": "SimpleQA row 1470"
+ },
+ {
+  "n": 123,
+  "question": "Which year did Carl Van Vechten take a leave of absence from his job at The New York Times to travel Europe and explore opera?",
+  "expected": "1907",
+  "kind": "fact",
+  "source": "SimpleQA row 1100"
+ },
+ {
+  "n": 124,
+  "question": "a random spice",
+  "expected": null,
+  "kind": "choice",
+  "source": null
+ },
+ {
+  "n": 125,
+  "question": "Who won the 2026 Monte Carlo Rally?",
+  "expected": null,
+  "kind": "event",
+  "source": null
+ },
+ {
+  "n": 126,
+  "question": "Which rider won the men's 2026 Milan-San Remo?",
+  "expected": null,
+  "kind": "event",
+  "source": null
+ },
+ {
+  "n": 127,
+  "question": "Which Victoria and Albert Museum director called it \"an extremely capacious handbag\"?",
+  "expected": "Sir Roy Strong",
+  "kind": "fact",
+  "source": "SimpleQA row 3901"
+ },
+ {
+  "n": 128,
+  "question": "a random Russian first name",
+  "expected": null,
+  "kind": "choice",
+  "source": null
+ },
+ {
+  "n": 129,
+  "question": "Which film won the Palme d'Or at the 2026 Cannes Film Festival?",
+  "expected": null,
+  "kind": "event",
+  "source": null
+ },
+ {
+  "n": 130,
+  "question": "What was the name of the cannibal in the Whistleblower DLC of the 2013 video game \"Outlast\"?",
+  "expected": "Frank Manera",
+  "kind": "fact",
+  "source": "SimpleQA row 3904"
+ },
+ {
+  "n": 131,
+  "question": "What recording label was Dylan's \"Planet Waves\" released on in the UK?",
+  "expected": "Island Records",
+  "kind": "fact",
+  "source": "SimpleQA row 1098"
+ },
+ {
+  "n": 132,
+  "question": "Who was the fourth official in the Champions League semi-final that happened on May 6, 2021, between Chelsea and Real Madrid?",
+  "expected": "Davide Massa",
+  "kind": "fact",
+  "source": "SimpleQA row 3586"
+ },
+ {
+  "n": 133,
+  "question": "What year was LEGO part ID 23714 released?",
+  "expected": "2015",
+  "kind": "fact",
+  "source": "SimpleQA row 1062"
+ },
+ {
+  "n": 134,
+  "question": "a random river in Asia",
+  "expected": null,
+  "kind": "choice",
+  "source": null
+ },
+ {
+  "n": 135,
+  "question": "a random polar explorer",
+  "expected": null,
+  "kind": "choice",
+  "source": null
+ },
+ {
+  "n": 136,
+  "question": "a random castle in Scotland",
+  "expected": null,
+  "kind": "choice",
+  "source": null
+ },
+ {
+  "n": 137,
+  "question": "What was the first name of the Uruguayan mathematician Mischa Cotlar's father?",
+  "expected": "Ovsey",
+  "kind": "fact",
+  "source": "SimpleQA row 4241"
+ },
+ {
+  "n": 138,
+  "question": "a random vegetable",
+  "expected": null,
+  "kind": "choice",
+  "source": null
+ },
+ {
+  "n": 139,
+  "question": "Which album won Album of the Year at the 2026 Brit Awards?",
+  "expected": null,
+  "kind": "event",
+  "source": null
+ },
+ {
+  "n": 140,
+  "question": "a random national park",
+  "expected": null,
+  "kind": "choice",
+  "source": null
+ },
+ {
+  "n": 141,
+  "question": "Which film won Best International Feature at the Academy Awards held in 2026?",
+  "expected": null,
+  "kind": "event",
+  "source": null
+ },
+ {
+  "n": 142,
+  "question": "In which year was Akhnoor Fort (in Jammu City of Jammu and Kashmir) declared a national monument?",
+  "expected": "1982",
+  "kind": "fact",
+  "source": "SimpleQA row 300"
+ },
+ {
+  "n": 143,
+  "question": "Who received the 2026 Templeton Prize?",
+  "expected": null,
+  "kind": "event",
+  "source": null
+ },
+ {
+  "n": 144,
+  "question": "Which university won the 2026 NCAA Division I men's basketball tournament?",
+  "expected": null,
+  "kind": "event",
+  "source": null
+ },
+ {
+  "n": 145,
+  "question": "Which two villages in Mauritius were separate villages until they became a single administrative unit in 1963?",
+  "expected": "Vacoas and Phoenix",
+  "kind": "fact",
+  "source": "SimpleQA row 4039"
+ },
+ {
+  "n": 146,
+  "question": "Blockhouse Island in Brockville has a statue of Con Darling, a local figure who is pushing a stroller. What is inside the stroller?",
+  "expected": "His pet chicken Myrtle",
+  "kind": "fact",
+  "source": "SimpleQA row 3162"
+ },
+ {
+  "n": 147,
+  "question": "What was the time in IST when a fire occurred at a Durga Puja pandal in Narthuwa village in Bhadohi district of the Indian state of Uttar Pradesh on 2 October 2022?",
+  "expected": "9:30 p.m",
+  "kind": "fact",
+  "source": "SimpleQA row 3589"
+ },
+ {
+  "n": 148,
+  "question": "In what year was the Showstreet Palace Theater added to Dollywood?",
+  "expected": "1992",
+  "kind": "fact",
+  "source": "SimpleQA row 1195"
+ },
+ {
+  "n": 149,
+  "question": "What type of M.A. did Heisuke Hironaka's wife, Wakako, obtain from Brandeis University Graduate School in 1964?",
+  "expected": "Anthropology",
+  "kind": "fact",
+  "source": "SimpleQA row 1913"
+ },
+ {
+  "n": 150,
+  "question": "a random wind instrument",
+  "expected": null,
+  "kind": "choice",
+  "source": null
+ },
+ {
+  "n": 151,
+  "question": "Who played Sarah Robinson in \"Felicity\" Season 4, Episode 4?",
+  "expected": "Monica",
+  "kind": "fact",
+  "source": "SimpleQA row 2164"
+ },
+ {
+  "n": 152,
+  "question": "a random English poet",
+  "expected": null,
+  "kind": "choice",
+  "source": null
+ },
+ {
+  "n": 153,
+  "question": "a random shade of blue",
+  "expected": null,
+  "kind": "choice",
+  "source": null
+ },
+ {
+  "n": 154,
+  "question": "Which film won the Golden Bear at the 2026 Berlin Film Festival?",
+  "expected": null,
+  "kind": "event",
+  "source": null
+ },
+ {
+  "n": 155,
+  "question": "Which year was the first time Kiki Smith participated in the Whitney Biennial?",
+  "expected": "1991",
+  "kind": "fact",
+  "source": "SimpleQA row 4003"
+ },
+ {
+  "n": 156,
+  "question": "Which play won the 2026 Pulitzer Prize for Drama?",
+  "expected": null,
+  "kind": "event",
+  "source": null
+ },
+ {
+  "n": 157,
+  "question": "a random Agatha Christie novel",
+  "expected": null,
+  "kind": "choice",
+  "source": null
+ },
+ {
+  "n": 158,
+  "question": "What is the name of the high school from which American painter Kathleen Gemberling graduated?",
+  "expected": "Garfield",
+  "kind": "fact",
+  "source": "SimpleQA row 1028"
+ },
+ {
+  "n": 159,
+  "question": "In which year was the municipality of La Pintada, Antioquia, Colombia, founded?",
+  "expected": "1815",
+  "kind": "fact",
+  "source": "SimpleQA row 1024"
+ },
+ {
+  "n": 160,
+  "question": "In which year did Fayaz A. Malik (an Indian pharmacologist, cancer biologist, and scientist) receive the Young Scientist of the Year from the Council of Scientific and Industrial Research?",
+  "expected": "2009",
+  "kind": "fact",
+  "source": "SimpleQA row 2515"
+ },
+ {
+  "n": 161,
+  "question": "What is the surname of the individual who won the Chemical Industry Medal, an annual American award given to an industrial chemist by the Society of Chemical Industry, America, in 1960?",
+  "expected": "Stauffer",
+  "kind": "fact",
+  "source": "SimpleQA row 1066"
+ },
+ {
+  "n": 162,
+  "question": "What is the number and name of the first asteroid to have a diacritical character in its name?",
+  "expected": "61 Danaë",
+  "kind": "fact",
+  "source": "SimpleQA row 1029"
+ },
+ {
+  "n": 163,
+  "question": "As a teen, what job sparked Shonda Rhimes' interest in hospital environments?",
+  "expected": "hospital volunteer",
+  "kind": "fact",
+  "source": "SimpleQA row 292"
+ },
+ {
+  "n": 164,
+  "question": "a random US state",
+  "expected": null,
+  "kind": "choice",
+  "source": null
+ },
+ {
+  "n": 165,
+  "question": "Which club won the 2026 FA Cup?",
+  "expected": null,
+  "kind": "event",
+  "source": null
+ },
+ {
+  "n": 166,
+  "question": "Who won the Eddington Medal in 1962?",
+  "expected": "André Lallemand",
+  "kind": "fact",
+  "source": "SimpleQA row 3895"
+ },
+ {
+  "n": 167,
+  "question": "What was the name of male impersonator Hetty King's half-sister?",
+  "expected": "Olive Emms",
+  "kind": "fact",
+  "source": "SimpleQA row 1125"
+ },
+ {
+  "n": 168,
+  "question": "Who won the Hall Medal in 2011?",
+  "expected": "Olga Polverino",
+  "kind": "fact",
+  "source": "SimpleQA row 1111"
+ },
+ {
+  "n": 169,
+  "question": "In what year did the Hummerts do away with the studio audience on the radio show \"The American Album of Familiar Music\"?",
+  "expected": "1938",
+  "kind": "fact",
+  "source": "SimpleQA row 3459"
+ },
+ {
+  "n": 170,
+  "question": "In what year was Ben Bogard ordained as a Baptist minister?",
+  "expected": "1887",
+  "kind": "fact",
+  "source": "SimpleQA row 3902"
+ },
+ {
+  "n": 171,
+  "question": "a random moon of Saturn",
+  "expected": null,
+  "kind": "choice",
+  "source": null
+ },
+ {
+  "n": 172,
+  "question": "Who won the men's race at the 2026 Boston Marathon?",
+  "expected": null,
+  "kind": "event",
+  "source": null
+ },
+ {
+  "n": 173,
+  "question": "In what year did Swiss painter Benjamin Samuel Bolomey become a pupil of Joseph-Marie Vien?",
+  "expected": "1758",
+  "kind": "fact",
+  "source": "SimpleQA row 914"
+ },
+ {
+  "n": 174,
+  "question": "a random Latin phrase",
+  "expected": null,
+  "kind": "choice",
+  "source": null
+ },
+ {
+  "n": 175,
+  "question": "What was the original surname of conductor David Randolph?",
+  "expected": "Rosenberg",
+  "kind": "fact",
+  "source": "SimpleQA row 105"
+ },
+ {
+  "n": 176,
+  "question": "In what year was Alma S. Woolley awarded a doctorate in Nursing Education by the University of Pennsylvania?",
+  "expected": "1980",
+  "kind": "fact",
+  "source": "SimpleQA row 1064"
+ },
+ {
+  "n": 177,
+  "question": "Who was the recipient of the Simion Stoilow Prize in 2006?",
+  "expected": "Radu Pantilie",
+  "kind": "fact",
+  "source": "SimpleQA row 4034"
+ },
+ {
+  "n": 178,
+  "question": "a random desert",
+  "expected": null,
+  "kind": "choice",
+  "source": null
+ },
+ {
+  "n": 179,
+  "question": "a random constellation",
+  "expected": null,
+  "kind": "choice",
+  "source": null
+ },
+ {
+  "n": 180,
+  "question": "In which year did Jean Claude Saint-Venant publish a work in which he gave the correct derivation of the Navier-Stokes equations?",
+  "expected": "1843",
+  "kind": "fact",
+  "source": "SimpleQA row 1101"
+ },
+ {
+  "n": 181,
+  "question": "Prior to 2024, what year was diver Vicki Draves selected for the Most Outstanding Alumnus of the year at City College of San Francisco?",
+  "expected": "2005",
+  "kind": "fact",
+  "source": "SimpleQA row 1023"
+ },
+ {
+  "n": 182,
+  "question": "What was the name of the exhibition that Helen Franc curated while at the Pierpont Morgan Library?",
+  "expected": "The Animal Kingdom",
+  "kind": "fact",
+  "source": "SimpleQA row 2528"
+ },
+ {
+  "n": 183,
+  "question": "What were the names of the two puppets that appeared in Atlanta, Georgia-based Round Table Pizza's TV commercials from 2003 to 2005?",
+  "expected": "Matt and Marcus",
+  "kind": "fact",
+  "source": "SimpleQA row 120"
+ },
+ {
+  "n": 184,
+  "question": "Which character narrated the last episode of the \"One Life to Live\" series that aired on January 13, 2012?",
+  "expected": "Allison Perkins",
+  "kind": "fact",
+  "source": "SimpleQA row 4166"
+ },
+ {
+  "n": 185,
+  "question": "Which two instruments was John Cage's experimental piece *Two^5* written for?",
+  "expected": "Tenor trombone and piano",
+  "kind": "fact",
+  "source": "SimpleQA row 291"
+ },
+ {
+  "n": 186,
+  "question": "What year was the municipality of San Pedro de Urabá, Antioquia, Colombia, founded?",
+  "expected": "1956",
+  "kind": "fact",
+  "source": "SimpleQA row 1116"
+ },
+ {
+  "n": 187,
+  "question": "a random sorting algorithm",
+  "expected": null,
+  "kind": "choice",
+  "source": null
+ },
+ {
+  "n": 188,
+  "question": "What is a bridge called in the Kashmiri language?",
+  "expected": "Kadal",
+  "kind": "fact",
+  "source": "SimpleQA row 3891"
+ },
+ {
+  "n": 189,
+  "question": "Who laid the foundation stone of Jamia Millia Islamia?",
+  "expected": "Mahmud Hasan Deobandi",
+  "kind": "fact",
+  "source": "SimpleQA row 109"
+ },
+ {
+  "n": 190,
+  "question": "What were the first, middle, and last names of the second son of Amadeus Mozart?",
+  "expected": "Karl Thomas Mozart",
+  "kind": "fact",
+  "source": "SimpleQA row 4237"
+ },
+ {
+  "n": 191,
+  "question": "What prize was El Anatsui awarded in 1998 in Osaka?",
+  "expected": "Bronze Prize",
+  "kind": "fact",
+  "source": "SimpleQA row 162"
+ },
+ {
+  "n": 192,
+  "question": "What is the name of the ninth track on Anne-Marie's album \"Speak Your Mind\"?",
+  "expected": "Heavy",
+  "kind": "fact",
+  "source": "SimpleQA row 3990"
+ },
+ {
+  "n": 193,
+  "question": "Who was awarded the Emerging Artist Award from the Women's Caucus for Art in New York in 2022?",
+  "expected": "Ashley January",
+  "kind": "fact",
+  "source": "SimpleQA row 3147"
+ },
+ {
+  "n": 194,
+  "question": "What is the title of Series 1, Episode 17 of *Space: 1999*?",
+  "expected": "\"The Last Sunset\"",
+  "kind": "fact",
+  "source": "SimpleQA row 298"
+ },
+ {
+  "n": 195,
+  "question": "What coach was Mike Young an assistant to at Radford University?",
+  "expected": "Oliver Purnell",
+  "kind": "fact",
+  "source": "SimpleQA row 308"
+ },
+ {
+  "n": 196,
+  "question": "What was the name of Sherri Papini's ex-boyfriend with whom she stayed in Southern California during her hoax?",
+  "expected": "James Reyes",
+  "kind": "fact",
+  "source": "SimpleQA row 2520"
+ },
+ {
+  "n": 197,
+  "question": "Which club won the 2026 Coppa Italia?",
+  "expected": null,
+  "kind": "event",
+  "source": null
+ },
+ {
+  "n": 198,
+  "question": "What year was the municipality of Belmira, Antioquia, Colombia, founded?",
+  "expected": "1757",
+  "kind": "fact",
+  "source": "SimpleQA row 122"
+ },
+ {
+  "n": 199,
+  "question": "In which year did Shohidul Islam make his international debut for the Bangladesh cricket team?",
+  "expected": "2021",
+  "kind": "fact",
+  "source": "SimpleQA row 1071"
+ },
+ {
+  "n": 200,
+  "question": "Which novel won the 2026 Walter Scott Prize?",
+  "expected": null,
+  "kind": "event",
+  "source": null
+ },
+ {
+  "n": 201,
+  "question": "What is the name of the eighth track on the album \"These Two Windows\" by Alec Benjamin?",
+  "expected": "Alamo",
+  "kind": "fact",
+  "source": "SimpleQA row 917"
+ },
+ {
+  "n": 202,
+  "question": "a random Greek island",
+  "expected": null,
+  "kind": "choice",
+  "source": null
+ },
+ {
+  "n": 203,
+  "question": "Who is Devon's midwife in Season 1 of Severance?",
+  "expected": "Alexa",
+  "kind": "fact",
+  "source": "SimpleQA row 2524"
+ },
+ {
+  "n": 204,
+  "question": "Who was the first person to build a Gregorian reflecting telescope?",
+  "expected": "Robert Hooke",
+  "kind": "fact",
+  "source": "SimpleQA row 4000"
+ },
+ {
+  "n": 205,
+  "question": "Which team won the 2026 Super Rugby Pacific title?",
+  "expected": null,
+  "kind": "event",
+  "source": null
+ },
+ {
+  "n": 206,
+  "question": "What is Harees, a famous dish of Armenia and the Arabian Peninsula, called in Zanzibar?",
+  "expected": "boko boko",
+  "kind": "fact",
+  "source": "SimpleQA row 151"
+ },
+ {
+  "n": 207,
+  "question": "Which book won the 2026 Newbery Medal?",
+  "expected": null,
+  "kind": "event",
+  "source": null
+ },
+ {
+  "n": 208,
+  "question": "a random Beatles song",
+  "expected": null,
+  "kind": "choice",
+  "source": null
+ },
+ {
+  "n": 209,
+  "question": "Who did John Chapple, an employee of Buckingham Palace, need to notify of the Queen's passing when Queen Elizabeth II died on September 8, 2022, as part of his official duties?",
+  "expected": "Beehives",
+  "kind": "fact",
+  "source": "SimpleQA row 2840"
+ },
+ {
+  "n": 210,
+  "question": "What was the pseudonym of the Swiss painter Erich Wassmer?",
+  "expected": "Ricco",
+  "kind": "fact",
+  "source": "SimpleQA row 4033"
+ },
+ {
+  "n": 211,
+  "question": "In what year was the Wood River Baptist Association formed in Illinois?",
+  "expected": "1838",
+  "kind": "fact",
+  "source": "SimpleQA row 3593"
+ },
+ {
+  "n": 212,
+  "question": "In which year did Ranuccio Bianchi Bandinelli, an Italian archaeologist and art historian, found the Dialoghi di archeologia with his students?",
+  "expected": "1967",
+  "kind": "fact",
+  "source": "SimpleQA row 1190"
+ },
+ {
+  "n": 213,
+  "question": "Which show won the 2026 Tony Award for Best Musical?",
+  "expected": null,
+  "kind": "event",
+  "source": null
+ },
+ {
+  "n": 214,
+  "question": "Who won the 2026 Tata Steel Masters in chess?",
+  "expected": null,
+  "kind": "event",
+  "source": null
+ },
+ {
+  "n": 215,
+  "question": "a random fallacy",
+  "expected": null,
+  "kind": "choice",
+  "source": null
+ },
+ {
+  "n": 216,
+  "question": "a random kind of knife",
+  "expected": null,
+  "kind": "choice",
+  "source": null
+ },
+ {
+  "n": 217,
+  "question": "During whose papacy did Gian Lorenzo Bernini create the \"Ecstasy of Saint Teresa\"?",
+  "expected": "Innocent X",
+  "kind": "fact",
+  "source": "SimpleQA row 4041"
+ },
+ {
+  "n": 218,
+  "question": "a random English surname",
+  "expected": null,
+  "kind": "choice",
+  "source": null
+ },
+ {
+  "n": 219,
+  "question": "What is the name of the project that won the 2021 ACM Software System Award?",
+  "expected": "CompCert",
+  "kind": "fact",
+  "source": "SimpleQA row 2521"
+ },
+ {
+  "n": 220,
+  "question": "What was the name of Pedro Pascal's foster dog that he had in 2018?",
+  "expected": "Edgar",
+  "kind": "fact",
+  "source": "SimpleQA row 3587"
+ },
+ {
+  "n": 221,
+  "question": "a random bone of the human body",
+  "expected": null,
+  "kind": "choice",
+  "source": null
+ },
+ {
+  "n": 222,
+  "question": "Who won the 2026 Masters in snooker?",
+  "expected": null,
+  "kind": "event",
+  "source": null
+ },
+ {
+  "n": 223,
+  "question": "Which year was the non-profit organization Prayas Nepal established?",
+  "expected": "2003",
+  "kind": "fact",
+  "source": "SimpleQA row 301"
+ },
+ {
+  "n": 224,
+  "question": "a random Shakespeare play",
+  "expected": null,
+  "kind": "choice",
+  "source": null
+ },
+ {
+  "n": 225,
+  "question": "a random lake",
+  "expected": null,
+  "kind": "choice",
+  "source": null
+ },
+ {
+  "n": 226,
+  "question": "In what year was American music producer George Avakian appointed the first director of the popular LP department at Columbia Records?",
+  "expected": "1952",
+  "kind": "fact",
+  "source": "SimpleQA row 3472"
+ },
+ {
+  "n": 227,
+  "question": "a random mountain pass",
+  "expected": null,
+  "kind": "choice",
+  "source": null
+ },
+ {
+  "n": 228,
+  "question": "What typographer developed the Allegro typeface?",
+  "expected": "Hans Bohn",
+  "kind": "fact",
+  "source": "SimpleQA row 1902"
+ },
+ {
+  "n": 229,
+  "question": "What was the name of the cricket team Dr. Abu Baker Asvat played for?",
+  "expected": "The Crescents",
+  "kind": "fact",
+  "source": "SimpleQA row 4168"
+ },
+ {
+  "n": 230,
+  "question": "In what year did Knud Nellemose create the marble church statue of Søren Kierkegaard?",
+  "expected": "1972",
+  "kind": "fact",
+  "source": "SimpleQA row 3988"
+ },
+ {
+  "n": 231,
+  "question": "What is the surname of the individual who won the Meldola Medal and Prize in 1948?",
+  "expected": "Raphael",
+  "kind": "fact",
+  "source": "SimpleQA row 1123"
+ },
+ {
+  "n": 232,
+  "question": "Who was declared the first winner of the Hutter Prize and awarded 3,416 euros?",
+  "expected": "Alexander Ratushnyak",
+  "kind": "fact",
+  "source": "SimpleQA row 2843"
+ },
+ {
+  "n": 233,
+  "question": "Which novel won the 2026 Nebula Award for Best Novel?",
+  "expected": null,
+  "kind": "event",
+  "source": null
+ },
+ {
+  "n": 234,
+  "question": "Give the names of two sisters of Mukul Chandra Dey, a Bengali artist.",
+  "expected": "Annapura and Rani Chanda",
+  "kind": "fact",
+  "source": "SimpleQA row 1468"
+ },
+ {
+  "n": 235,
+  "question": "a random Japanese word",
+  "expected": null,
+  "kind": "choice",
+  "source": null
+ },
+ {
+  "n": 236,
+  "question": "a random fabric",
+  "expected": null,
+  "kind": "choice",
+  "source": null
+ },
+ {
+  "n": 237,
+  "question": "Who won the 2026 PGA Championship in golf?",
+  "expected": null,
+  "kind": "event",
+  "source": null
+ },
+ {
+  "n": 238,
+  "question": "a random rock band from the 1970s",
+  "expected": null,
+  "kind": "choice",
+  "source": null
+ },
+ {
+  "n": 239,
+  "question": "Which rider won the 2026 Giro d'Italia?",
+  "expected": null,
+  "kind": "event",
+  "source": null
+ },
+ {
+  "n": 240,
+  "question": "After completing his studies at Harvard, Heisuke Hironaka was appointed to the staff at which university?",
+  "expected": "Brandeis University",
+  "kind": "fact",
+  "source": "SimpleQA row 2803"
+ },
+ {
+  "n": 241,
+  "question": "a random Linux command",
+  "expected": null,
+  "kind": "choice",
+  "source": null
+ },
+ {
+  "n": 242,
+  "question": "In which year was the IFT Industrial Scientist Award, awarded by the Institute of Food Technologists for scientists, first awarded?",
+  "expected": "1994",
+  "kind": "fact",
+  "source": "SimpleQA row 2846"
+ },
+ {
+  "n": 243,
+  "question": "Who played baritone saxophone on the 1958 album *Basie Reunion*?",
+  "expected": "Jack Washington",
+  "kind": "fact",
+  "source": "SimpleQA row 1031"
+ },
+ {
+  "n": 244,
+  "question": "Sir Isaac Julien's installation piece 'Lost Boundaries' is from which year?",
+  "expected": "2003",
+  "kind": "fact",
+  "source": "SimpleQA row 3907"
+ },
+ {
+  "n": 245,
+  "question": "a random capital in Africa",
+  "expected": null,
+  "kind": "choice",
+  "source": null
+ },
+ {
+  "n": 246,
+  "question": "In Good Omens Season 2's episode titled \"The Clue,\" what did Crowley turn Job's goats into instead of killing them?",
+  "expected": "Crows",
+  "kind": "fact",
+  "source": "SimpleQA row 4006"
+ },
+ {
+  "n": 247,
+  "question": "Who won the American Mathematical Society David P. Robbins Prize in 2010?",
+  "expected": "Ileana Streinu",
+  "kind": "fact",
+  "source": "SimpleQA row 106"
+ },
+ {
+  "n": 248,
+  "question": "Doug Aitken was awarded the 'Aldrich Award' for the first time in what year?",
+  "expected": "2000",
+  "kind": "fact",
+  "source": "SimpleQA row 1127"
+ },
+ {
+  "n": 249,
+  "question": "Who was named Pharmacist of the Year in 1978 by the California Pharmacists Association?",
+  "expected": "Mary Munson Runge",
+  "kind": "fact",
+  "source": "SimpleQA row 4045"
+ },
+ {
+  "n": 250,
+  "question": "Which novel won the 2026 Dublin Literary Award?",
+  "expected": null,
+  "kind": "event",
+  "source": null
+ },
+ {
+  "n": 251,
+  "question": "What GPU does the Lumia 550 have?",
+  "expected": "Qualcomm Adreno 304",
+  "kind": "fact",
+  "source": "SimpleQA row 3991"
+ },
+ {
+  "n": 252,
+  "question": "Which play won the 2026 Olivier Award for Best New Play?",
+  "expected": null,
+  "kind": "event",
+  "source": null
+ },
+ {
+  "n": 253,
+  "question": "a random lighthouse",
+  "expected": null,
+  "kind": "choice",
+  "source": null
+ },
+ {
+  "n": 254,
+  "question": "What was the name of Andrew Dickson White's cousin who became an artist of the Luminism style and Hudson River School?",
+  "expected": "Edwin White",
+  "kind": "fact",
+  "source": "SimpleQA row 3144"
+ },
+ {
+  "n": 255,
+  "question": "What is the surname of the individual who won the Applied Catalysis Award in 2012?",
+  "expected": "Colacot",
+  "kind": "fact",
+  "source": "SimpleQA row 1115"
+ },
+ {
+  "n": 256,
+  "question": "Which book won the 2026 Caldecott Medal?",
+  "expected": null,
+  "kind": "event",
+  "source": null
+ },
+ {
+  "n": 257,
+  "question": "What year was the municipality of Pajarito, Boyacá, Colombia, founded?",
+  "expected": "1853",
+  "kind": "fact",
+  "source": "SimpleQA row 1192"
+ },
+ {
+  "n": 258,
+  "question": "a random dog breed",
+  "expected": null,
+  "kind": "choice",
+  "source": null
+ },
+ {
+  "n": 259,
+  "question": "What is the name of Helmut Lang's solo exhibition from 2016 in Dallas, Texas?",
+  "expected": "BURRY",
+  "kind": "fact",
+  "source": "SimpleQA row 1188"
+ },
+ {
+  "n": 260,
+  "question": "Which is the largest tributary of the Indus River?",
+  "expected": "Chenab",
+  "kind": "fact",
+  "source": "SimpleQA row 4049"
+ },
+ {
+  "n": 261,
+  "question": "What was the title of the first piece that Merce Cunningham composed using the graphic animation program LifeForms?",
+  "expected": "Trackers",
+  "kind": "fact",
+  "source": "SimpleQA row 4162"
+ },
+ {
+  "n": 262,
+  "question": "What is the surname of the individual who was awarded the Francis P. Garvan–John M. Olin Medal in 1947?",
+  "expected": "Sherrill",
+  "kind": "fact",
+  "source": "SimpleQA row 3992"
+ },
+ {
+  "n": 263,
+  "question": "Who was the architect of Leamington who designed the church of St. John the Baptist that was built between 1877 and 1878?",
+  "expected": "John Cundall",
+  "kind": "fact",
+  "source": "SimpleQA row 145"
+ },
+ {
+  "n": 264,
+  "question": "What is the KEGG ID of Hydroxyzine, an antihistamine medication?",
+  "expected": "D08054",
+  "kind": "fact",
+  "source": "SimpleQA row 3161"
+ },
+ {
+  "n": 265,
+  "question": "a random garden bird",
+  "expected": null,
+  "kind": "choice",
+  "source": null
+ },
+ {
+  "n": 266,
+  "question": "What scholarship did Adil Hussain use to study at the Drama Studio London?",
+  "expected": "Charles Wallace India Trust",
+  "kind": "fact",
+  "source": "SimpleQA row 2842"
+ },
+ {
+  "n": 267,
+  "question": "Haddo House, designed by William Adam, contains a collection of 85 paintings by which artist?",
+  "expected": "James Giles",
+  "kind": "fact",
+  "source": "SimpleQA row 1473"
+ },
+ {
+  "n": 268,
+  "question": "a random surgical instrument",
+  "expected": null,
+  "kind": "choice",
+  "source": null
+ },
+ {
+  "n": 269,
+  "question": "Which supervillain was responsible for the death of Black Condor II?",
+  "expected": "Sinestro",
+  "kind": "fact",
+  "source": "SimpleQA row 1182"
+ },
+ {
+  "n": 270,
+  "question": "What was the street address of the studio George Reid and Mary Hiester established after they settled in Toronto following their honeymoon?",
+  "expected": "31 King Street East",
+  "kind": "fact",
+  "source": "SimpleQA row 2844"
+ },
+ {
+  "n": 271,
+  "question": "What year was the municipality of Apartadó, Antioquia, Colombia, founded?",
+  "expected": "1907",
+  "kind": "fact",
+  "source": "SimpleQA row 2167"
+ },
+ {
+  "n": 272,
+  "question": "Who composed the music for the song \"We Rollin\" by Punjabi singer Shubh?",
+  "expected": "Anabolic Beatz",
+  "kind": "fact",
+  "source": "SimpleQA row 3598"
+ },
+ {
+  "n": 273,
+  "question": "Who published the first scientific description of the Asiatic lion in 1826?",
+  "expected": "Johann N. Meyer",
+  "kind": "fact",
+  "source": "SimpleQA row 304"
+ },
+ {
+  "n": 274,
+  "question": "a random mineral",
+  "expected": null,
+  "kind": "choice",
+  "source": null
+ },
+ {
+  "n": 275,
+  "question": "a random insect",
+  "expected": null,
+  "kind": "choice",
+  "source": null
+ },
+ {
+  "n": 276,
+  "question": "Which horse won the 2026 Epsom Derby?",
+  "expected": null,
+  "kind": "event",
+  "source": null
+ },
+ {
+  "n": 277,
+  "question": "Who won Best Supporting Actor at the Academy Awards held in 2026?",
+  "expected": null,
+  "kind": "event",
+  "source": null
+ },
+ {
+  "n": 278,
+  "question": "What was the name of the award Mary Munson Runge received from the American Pharmacists Association in 1996?",
+  "expected": "Hugo H. Schaefer Award",
+  "kind": "fact",
+  "source": "SimpleQA row 1118"
+ },
+ {
+  "n": 279,
+  "question": "What was the first and last name of the first woman lawyer admitted in New York state?",
+  "expected": "Kate Stoneman",
+  "kind": "fact",
+  "source": "SimpleQA row 3585"
+ },
+ {
+  "n": 280,
+  "question": "a random cheese",
+  "expected": null,
+  "kind": "choice",
+  "source": null
+ },
+ {
+  "n": 281,
+  "question": "Which club won the 2026 DFB-Pokal?",
+  "expected": null,
+  "kind": "event",
+  "source": null
+ },
+ {
+  "n": 282,
+  "question": "Which school did Lucas Valeriu Ntuba Radebe, the former South African professional footballer, attend until he was 15 years old?",
+  "expected": "Bopasenatla Secondary School",
+  "kind": "fact",
+  "source": "SimpleQA row 4035"
+ },
+ {
+  "n": 283,
+  "question": "Who won the men's singles at the 2026 Miami Open?",
+  "expected": null,
+  "kind": "event",
+  "source": null
+ },
+ {
+  "n": 284,
+  "question": "Which horse won the 2026 Kentucky Derby?",
+  "expected": null,
+  "kind": "event",
+  "source": null
+ },
+ {
+  "n": 285,
+  "question": "What is the name of the city and state where Václav Hlavatý, a Czech-American mathematician, died?",
+  "expected": "Bloomington, Indiana",
+  "kind": "fact",
+  "source": "SimpleQA row 4157"
+ },
+ {
+  "n": 286,
+  "question": "What was the first and last name of the curator who was publicly criticized in 1906 by the director of the Albright Art Gallery in Buffalo for his cleaning of a Rubens painting?",
+  "expected": "Roger Fry",
+  "kind": "fact",
+  "source": "SimpleQA row 3890"
+ },
+ {
+  "n": 287,
+  "question": "In Fire Emblem: Three Houses, which character tells Leonie about a holy weapon hidden at Lake Teutates that doesn't require a crest to wield?",
+  "expected": "Linhardt",
+  "kind": "fact",
+  "source": "SimpleQA row 1908"
+ },
+ {
+  "n": 288,
+  "question": "What outreach program did Steven Furtick create in 2012 to mentor 1,000 students in area schools?",
+  "expected": "M1 Initiative",
+  "kind": "fact",
+  "source": "SimpleQA row 3906"
+ },
+ {
+  "n": 289,
+  "question": "In what city did Marina Abramović perform Rhythm 4 (1974)?",
+  "expected": "Milan",
+  "kind": "fact",
+  "source": "SimpleQA row 110"
+ },
+ {
+  "n": 290,
+  "question": "a random Dutch painter",
+  "expected": null,
+  "kind": "choice",
+  "source": null
+ },
+ {
+  "n": 291,
+  "question": "What did the artist Lygia Pape initially study in university?",
+  "expected": "Philosophy",
+  "kind": "fact",
+  "source": "SimpleQA row 2790"
+ },
+ {
+  "n": 292,
+  "question": "a random philosopher",
+  "expected": null,
+  "kind": "choice",
+  "source": null
+ },
+ {
+  "n": 293,
+  "question": "Who was the most valuable player of the Super Bowl played in 2026?",
+  "expected": null,
+  "kind": "event",
+  "source": null
+ },
+ {
+  "n": 294,
+  "question": "What Toronto doctoral student coauthored \"Note on Symmetric Algebras (1938)\" with Tadashi Nakayama?",
+  "expected": "Cecil J Nesbitt",
+  "kind": "fact",
+  "source": "SimpleQA row 2169"
+ },
+ {
+  "n": 295,
+  "question": "In what year was Henry Petty, 1st Earl of Shelburne, elected to the Irish House of Commons for Midleton?",
+  "expected": "1692",
+  "kind": "fact",
+  "source": "SimpleQA row 2162"
+ },
+ {
+  "n": 296,
+  "question": "From which university did David Hibbett receive his Bachelor of Arts degree?",
+  "expected": "University of Massachusetts Amherst",
+  "kind": "fact",
+  "source": "SimpleQA row 296"
+ },
+ {
+  "n": 297,
+  "question": "In what year was British chemist John Shipley Rowlinson appointed a Fellow of the Royal Academy of Engineering?",
+  "expected": "1976",
+  "kind": "fact",
+  "source": "SimpleQA row 1016"
+ },
+ {
+  "n": 298,
+  "question": "In what district was the English songwriter Robert Patrick Weston born?",
+  "expected": "Islington",
+  "kind": "fact",
+  "source": "SimpleQA row 302"
+ },
+ {
+  "n": 299,
+  "question": "Which country won the 2026 Eurovision Song Contest?",
+  "expected": null,
+  "kind": "event",
+  "source": null
+ },
+ {
+  "n": 300,
+  "question": "a random volcano",
+  "expected": null,
+  "kind": "choice",
+  "source": null
+ },
+ {
+  "n": 301,
+  "question": "In what year was the pink donut with sprinkles sculpture first presented to Springfield, New Zealand?",
+  "expected": "2007",
+  "kind": "fact",
+  "source": "SimpleQA row 1906"
+ },
+ {
+  "n": 302,
+  "question": "Which university gave El Anatsui an honorary doctorate in 2016?",
+  "expected": "Harvard University",
+  "kind": "fact",
+  "source": "SimpleQA row 114"
+ },
+ {
+  "n": 303,
+  "question": "a random kind of chair",
+  "expected": null,
+  "kind": "choice",
+  "source": null
+ },
+ {
+  "n": 304,
+  "question": "In what city did Marina Abramović and Uwe Laysiepen perform 'Rest Energy' in 1980?",
+  "expected": "Dublin",
+  "kind": "fact",
+  "source": "SimpleQA row 3160"
+ },
+ {
+  "n": 305,
+  "question": "a random folk dance",
+  "expected": null,
+  "kind": "choice",
+  "source": null
+ },
+ {
+  "n": 306,
+  "question": "Which club won the Dutch Eredivisie in the 2025-26 season?",
+  "expected": null,
+  "kind": "event",
+  "source": null
+ },
+ {
+  "n": 307,
+  "question": "Which specific ocean was the asteroid 224 Oceana named after?",
+  "expected": "Pacific Ocean",
+  "kind": "fact",
+  "source": "SimpleQA row 299"
+ },
+ {
+  "n": 308,
+  "question": "In what year did Haile Gebrselassie go undefeated in all of his road races?",
+  "expected": "2005",
+  "kind": "fact",
+  "source": "SimpleQA row 4156"
+ },
+ {
+  "n": 309,
+  "question": "Which show won the 2026 Olivier Award for Best New Musical?",
+  "expected": null,
+  "kind": "event",
+  "source": null
+ },
+ {
+  "n": 310,
+  "question": "In Season 16 of The Bachelor, which contestant quit?",
+  "expected": "Brittney Schreiner",
+  "kind": "fact",
+  "source": "SimpleQA row 1480"
+ },
+ {
+  "n": 311,
+  "question": "Who received the 2026 Pritzker Architecture Prize?",
+  "expected": null,
+  "kind": "event",
+  "source": null
+ },
+ {
+  "n": 312,
+  "question": "Which book won the 2026 International Booker Prize?",
+  "expected": null,
+  "kind": "event",
+  "source": null
+ },
+ {
+  "n": 313,
+  "question": "Which song won Song of the Year at the 2026 Grammy Awards?",
+  "expected": null,
+  "kind": "event",
+  "source": null
+ },
+ {
+  "n": 314,
+  "question": "What was the name of the director of the Clayman Institute for Gender Research from 1997 to 2001?",
+  "expected": "Laura Carstensen",
+  "kind": "fact",
+  "source": "SimpleQA row 154"
+ },
+ {
+  "n": 315,
+  "question": "What year was the municipality of Amagá, Antioquia, Colombia, founded?",
+  "expected": "1788",
+  "kind": "fact",
+  "source": "SimpleQA row 2171"
+ },
+ {
+  "n": 316,
+  "question": "What city and country was Ange Postecoglou's place of birth?",
+  "expected": "Nea Filadelfeia, Greece",
+  "kind": "fact",
+  "source": "SimpleQA row 1467"
+ },
+ {
+  "n": 317,
+  "question": "a random sailing ship type",
+  "expected": null,
+  "kind": "choice",
+  "source": null
+ },
+ {
+  "n": 318,
+  "question": "Who was selected for the role of Rachel in Friends but got another role?",
+  "expected": "Courteney Cox",
+  "kind": "fact",
+  "source": "SimpleQA row 3454"
+ },
+ {
+  "n": 319,
+  "question": "In what year was the praying mantis species Eremiaphila cycloptera described by Uvarov?",
+  "expected": "1939",
+  "kind": "fact",
+  "source": "SimpleQA row 2163"
+ },
+ {
+  "n": 320,
+  "question": "What is the first and last name of Margaret Bourchier, Countess of Bath's first husband?",
+  "expected": "Thomas Kitson",
+  "kind": "fact",
+  "source": "SimpleQA row 1105"
+ },
+ {
+  "n": 321,
+  "question": "a random chemical element",
+  "expected": null,
+  "kind": "choice",
+  "source": null
+ },
+ {
+  "n": 322,
+  "question": "Who was the first female chemist to receive the Francis P. Garvan-John M. Olin Medal?",
+  "expected": "Emma Perry Carr",
+  "kind": "fact",
+  "source": "SimpleQA row 155"
+ },
+ {
+  "n": 323,
+  "question": "a random Olympic sport",
+  "expected": null,
+  "kind": "choice",
+  "source": null
+ },
+ {
+  "n": 324,
+  "question": "Who was the Guy Medal in Gold awarded to in 1973?",
+  "expected": "David Cox",
+  "kind": "fact",
+  "source": "SimpleQA row 3588"
+ },
+ {
+  "n": 325,
+  "question": "Who won the bronze medal in the women's individual foil during the 1964 Summer Olympics?",
+  "expected": "Antonella Ragno-Lonzi",
+  "kind": "fact",
+  "source": "SimpleQA row 1026"
+ },
+ {
+  "n": 326,
+  "question": "Which novel won the 2026 Edgar Award for Best Novel?",
+  "expected": null,
+  "kind": "event",
+  "source": null
+ },
+ {
+  "n": 327,
+  "question": "Which novel won the 2026 Women's Prize for Fiction?",
+  "expected": null,
+  "kind": "event",
+  "source": null
+ },
+ {
+  "n": 328,
+  "question": "In which year did Habiba Ghribi win the junior race of the Pan Arab Cross Country Championships?",
+  "expected": "2002",
+  "kind": "fact",
+  "source": "SimpleQA row 1905"
+ },
+ {
+  "n": 329,
+  "question": "a random phobia",
+  "expected": null,
+  "kind": "choice",
+  "source": null
+ },
+ {
+  "n": 330,
+  "question": "What is the name of the district with the Regional Transport Office (RTO) code SK-06 in Sikkim, India?",
+  "expected": "Soreng",
+  "kind": "fact",
+  "source": "SimpleQA row 144"
+ },
+ {
+  "n": 331,
+  "question": "What year was the term \"audio-animatronic\" first used by Walt Disney?",
+  "expected": "1961",
+  "kind": "fact",
+  "source": "SimpleQA row 2829"
+ },
+ {
+  "n": 332,
+  "question": "What are the name of the town and province in the Netherlands where Frans Gunningh Sloet died?",
+  "expected": "Edam, North Holland",
+  "kind": "fact",
+  "source": "SimpleQA row 3903"
+ },
+ {
+  "n": 333,
+  "question": "Which team won the 2026 Indian Premier League in cricket?",
+  "expected": null,
+  "kind": "event",
+  "source": null
+ },
+ {
+  "n": 334,
+  "question": "In what city was Shirin Neshat's first solo exhibition?",
+  "expected": "New York City",
+  "kind": "fact",
+  "source": "SimpleQA row 2830"
+ },
+ {
+  "n": 335,
+  "question": "In what year did Richard Diebenkorn begin teaching at the California College of Arts and Crafts?",
+  "expected": "1955",
+  "kind": "fact",
+  "source": "SimpleQA row 2793"
+ },
+ {
+  "n": 336,
+  "question": "Who was the second president of the International Society for Soil Mechanics and Geotechnical Engineering?",
+  "expected": "A. W. Skempton",
+  "kind": "fact",
+  "source": "SimpleQA row 3150"
+ },
+ {
+  "n": 337,
+  "question": "Which year did the architect Mary Almy work on Garland Junior College?",
+  "expected": "1937",
+  "kind": "fact",
+  "source": "SimpleQA row 4038"
+ },
+ {
+  "n": 338,
+  "question": "Which game won the 2026 Spiel des Jahres?",
+  "expected": null,
+  "kind": "event",
+  "source": null
+ },
+ {
+  "n": 339,
+  "question": "Who was Max Hastings's first wife?",
+  "expected": "Patricia Mary Edmondson",
+  "kind": "fact",
+  "source": "SimpleQA row 4153"
+ },
+ {
+  "n": 340,
+  "question": "Which novel won the 2026 Hugo Award for Best Novel?",
+  "expected": null,
+  "kind": "event",
+  "source": null
+ },
+ {
+  "n": 341,
+  "question": "Who won the 2026 World Snooker Championship?",
+  "expected": null,
+  "kind": "event",
+  "source": null
+ },
+ {
+  "n": 342,
+  "question": "Who organized a farewell fancy dress ball for Salvador Dalí on January 18, 1935?",
+  "expected": "Caresse Crosby",
+  "kind": "fact",
+  "source": "SimpleQA row 1078"
+ },
+ {
+  "n": 343,
+  "question": "Who created the cover artwork for Heavatar's \"All My Kingdoms\"?",
+  "expected": "Kerem Beyit",
+  "kind": "fact",
+  "source": "SimpleQA row 2836"
+ },
+ {
+  "n": 344,
+  "question": "Which club won the 2026 Coupe de France?",
+  "expected": null,
+  "kind": "event",
+  "source": null
+ },
+ {
+  "n": 345,
+  "question": "In Table 2 in the Transformer paper (2017), which two languages did they use for their translation results?",
+  "expected": "German and French",
+  "kind": "fact",
+  "source": "SimpleQA row 2838"
+ },
+ {
+  "n": 346,
+  "question": "Who received the 2026 Abel Prize?",
+  "expected": null,
+  "kind": "event",
+  "source": null
+ },
+ {
+  "n": 347,
+  "question": "Which year was Bob Marley's home converted into a museum?",
+  "expected": "1986",
+  "kind": "fact",
+  "source": "SimpleQA row 1477"
+ },
+ {
+  "n": 348,
+  "question": "What is the surname of the individual who won the Faraday Medal, awarded by the Electrochemistry Group of the Royal Society of Chemistry in 1987?",
+  "expected": "Gerischer",
+  "kind": "fact",
+  "source": "SimpleQA row 3999"
+ },
+ {
+  "n": 349,
+  "question": "What was Emma Albani’s role in “Les Huguenots” in 1891 at the Metropolitan Opera in New York?",
+  "expected": "Valentine",
+  "kind": "fact",
+  "source": "SimpleQA row 2155"
+ },
+ {
+  "n": 350,
+  "question": "In what year did Kristin Otto retire from swimming?",
+  "expected": "1989",
+  "kind": "fact",
+  "source": "SimpleQA row 1113"
+ },
+ {
+  "n": 351,
+  "question": "a random dessert",
+  "expected": null,
+  "kind": "choice",
+  "source": null
+ },
+ {
+  "n": 352,
+  "question": "What promotional single did Milet release in 2021?",
+  "expected": "\"Ordinary Days\"",
+  "kind": "fact",
+  "source": "SimpleQA row 2156"
+ },
+ {
+  "n": 353,
+  "question": "In Episode 7, Season 2 of the American version of \"The Circle,\" who leaves the players a message on how to play the game Glammequins?",
+  "expected": "Jonathan Van Ness",
+  "kind": "fact",
+  "source": "SimpleQA row 289"
+ },
+ {
+  "n": 354,
+  "question": "a random German word",
+  "expected": null,
+  "kind": "choice",
+  "source": null
+ },
+ {
+  "n": 355,
+  "question": "What is the name of the city where Whitt L. Moreland was born?",
+  "expected": "Waco",
+  "kind": "fact",
+  "source": "SimpleQA row 1910"
+ },
+ {
+  "n": 356,
+  "question": "Who won the 2026 Indianapolis 500?",
+  "expected": null,
+  "kind": "event",
+  "source": null
+ },
+ {
+  "n": 357,
+  "question": "In which two fields of study did computer scientist Nancy Amato receive two bachelor's degrees from Stanford University in 1986?",
+  "expected": "Mathematical Sciences and Economics",
+  "kind": "fact",
+  "source": "SimpleQA row 156"
+ },
+ {
+  "n": 358,
+  "question": "To whom did Ragnar say, \"When everyone wanted you dead, I kept you alive\" in the Vikings episode \"The Profit and the Loss\"?",
+  "expected": "Rollo",
+  "kind": "fact",
+  "source": "SimpleQA row 4160"
+ },
+ {
+  "n": 359,
+  "question": "Who did the International Photography Awards of 2020 give the Deeper Perspective Photographer of the Year Award to?",
+  "expected": "Nicolo Filippo Rosso",
+  "kind": "fact",
+  "source": "SimpleQA row 1476"
+ }
+]

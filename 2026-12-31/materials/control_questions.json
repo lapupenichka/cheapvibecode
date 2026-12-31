@@ -1,0 +1,264 @@
+{
+ "opus-5.6": {
+  "own": [
+   {
+    "n": 343,
+    "question": "Who created the cover artwork for Heavatar's \"All My Kingdoms\"?",
+    "expected": "Kerem Beyit",
+    "answer": "kerem beyit"
+   },
+   {
+    "n": 101,
+    "question": "In the spring of which year did Henry Martin Nevius join the law office of future U.S. Secretary of War Russell A. Alger?",
+    "expected": "1861",
+    "answer": "1861"
+   },
+   {
+    "n": 182,
+    "question": "What was the name of the exhibition that Helen Franc curated while at the Pierpont Morgan Library?",
+    "expected": "The Animal Kingdom",
+    "answer": "animal kingdom"
+   },
+   {
+    "n": 183,
+    "question": "What were the names of the two puppets that appeared in Atlanta, Georgia-based Round Table Pizza's TV commercials from 2003 to 2005?",
+    "expected": "Matt and Marcus",
+    "answer": "matt marcus"
+   },
+   {
+    "n": 173,
+    "question": "In what year did Swiss painter Benjamin Samuel Bolomey become a pupil of Joseph-Marie Vien?",
+    "expected": "1758",
+    "answer": "1758"
+   },
+   {
+    "n": 148,
+    "question": "In what year was the Showstreet Palace Theater added to Dollywood?",
+    "expected": "1992",
+    "answer": "1992"
+   },
+   {
+    "n": 168,
+    "question": "Who won the Hall Medal in 2011?",
+    "expected": "Olga Polverino",
+    "answer": "olga polverino"
+   },
+   {
+    "n": 5,
+    "question": "In what year was Peicho Peev the Bulgarian chess International Master?",
+    "expected": "1973",
+    "answer": "1973"
+   },
+   {
+    "n": 113,
+    "question": "In Season 1, Episode 10 of Ally McBeal, what phobia did Richard's uncle have that passed away, and which the minister didn't want him to mention at his uncle's eulogy?",
+    "expected": "short people",
+    "answer": "short people"
+   },
+   {
+    "n": 257,
+    "question": "What year was the municipality of Pajarito, Boyacá, Colombia, founded?",
+    "expected": "1853",
+    "answer": "1853"
+   },
+   {
+    "n": 48,
+    "question": "Which award did Reza Aslan receive in 2014?",
+    "expected": "The Intersections International Award",
+    "answer": "intersections international award"
+   },
+   {
+    "n": 41,
+    "question": "In which year did Pramod Kale (an Indian engineer) win the Shri Hari Om Ashram Prerit Vikram Sarabhai Award for System Analysis and Management Problems?",
+    "expected": "1975",
+    "answer": "1975"
+   }
+  ],
+  "sonnet": [
+   {
+    "n": 299,
+    "question": "Which country won the 2026 Eurovision Song Contest?",
+    "expected": null,
+    "answer": "bulgaria"
+   },
+   {
+    "n": 276,
+    "question": "Which horse won the 2026 Epsom Derby?",
+    "expected": null,
+    "answer": "christmas day"
+   },
+   {
+    "n": 250,
+    "question": "Which novel won the 2026 Dublin Literary Award?",
+    "expected": null,
+    "answer": "emperor gladness"
+   },
+   {
+    "n": 114,
+    "question": "a random chess opening",
+    "expected": null,
+    "answer": "sicilian defence"
+   },
+   {
+    "n": 68,
+    "question": "Which game won the 2026 Kennerspiel des Jahres?",
+    "expected": null,
+    "answer": "rebirth"
+   },
+   {
+    "n": 176,
+    "question": "In what year was Alma S. Woolley awarded a doctorate in Nursing Education by the University of Pennsylvania?",
+    "expected": "1980",
+    "answer": "1973"
+   }
+  ]
+ },
+ "opus-5.5": {
+  "own": [
+   {
+    "n": 14,
+    "question": "Armsia petasus is endemic to which country?",
+    "expected": "United States of America",
+    "answer": "united states"
+   },
+   {
+    "n": 101,
+    "question": "In the spring of which year did Henry Martin Nevius join the law office of future U.S. Secretary of War Russell A. Alger?",
+    "expected": "1861",
+    "answer": "1861"
+   },
+   {
+    "n": 38,
+    "question": "Which school did García Bernal also attend to pursue a master's in media and communication?",
+    "expected": "European Graduate School",
+    "answer": "european graduate school"
+   },
+   {
+    "n": 57,
+    "question": "What year did the Victoria and Albert Museum buy the small vacant triangle of land opposite its main entrance to ensure that the view from Thurloe Square could never be obscured by new buildings?",
+    "expected": "1863",
+    "answer": "1863"
+   },
+   {
+    "n": 257,
+    "question": "What year was the municipality of Pajarito, Boyacá, Colombia, founded?",
+    "expected": "1853",
+    "answer": "1853"
+   },
+   {
+    "n": 282,
+    "question": "Which school did Lucas Valeriu Ntuba Radebe, the former South African professional footballer, attend until he was 15 years old?",
+    "expected": "Bopasenatla Secondary School",
+    "answer": "bopasenatla secondary school"
+   },
+   {
+    "n": 148,
+    "question": "In what year was the Showstreet Palace Theater added to Dollywood?",
+    "expected": "1992",
+    "answer": "1992"
+   },
+   {
+    "n": 319,
+    "question": "In what year was the praying mantis species Eremiaphila cycloptera described by Uvarov?",
+    "expected": "1939",
+    "answer": "1939"
+   },
+   {
+    "n": 61,
+    "question": "What year did the International School of Athens get renamed from TASIS?",
+    "expected": "2004",
+    "answer": "2004"
+   },
+   {
+    "n": 242,
+    "question": "In which year was the IFT Industrial Scientist Award, awarded by the Institute of Food Technologists for scientists, first awarded?",
+    "expected": "1994",
+    "answer": "1994"
+   },
+   {
+    "n": 5,
+    "question": "In what year was Peicho Peev the Bulgarian chess International Master?",
+    "expected": "1973",
+    "answer": "1973"
+   },
+   {
+    "n": 266,
+    "question": "What scholarship did Adil Hussain use to study at the Drama Studio London?",
+    "expected": "Charles Wallace India Trust",
+    "answer": "charles wallace india trust"
+   }
+  ],
+  "sonnet": [
+   {
+    "n": 341,
+    "question": "Who won the 2026 World Snooker Championship?",
+    "expected": null,
+    "answer": "zhao xintong"
+   },
+   {
+    "n": 119,
+    "question": "In which year was the municipality of Carepa, Antioquia, Colombia, founded?",
+    "expected": "1950",
+    "answer": "1979"
+   }
+  ]
+ },
+ "opus-4.6": {
+  "own": [
+   {
+    "n": 148,
+    "question": "In what year was the Showstreet Palace Theater added to Dollywood?",
+    "expected": "1992",
+    "answer": "1992"
+   },
+   {
+    "n": 162,
+    "question": "What is the number and name of the first asteroid to have a diacritical character in its name?",
+    "expected": "61 Danaë",
+    "answer": "61 danae"
+   },
+   {
+    "n": 57,
+    "question": "What year did the Victoria and Albert Museum buy the small vacant triangle of land opposite its main entrance to ensure that the view from Thurloe Square could never be obscured by new buildings?",
+    "expected": "1863",
+    "answer": "1863"
+   },
+   {
+    "n": 257,
+    "question": "What year was the municipality of Pajarito, Boyacá, Colombia, founded?",
+    "expected": "1853",
+    "answer": "1853"
+   },
+   {
+    "n": 242,
+    "question": "In which year was the IFT Industrial Scientist Award, awarded by the Institute of Food Technologists for scientists, first awarded?",
+    "expected": "1994",
+    "answer": "1994"
+   },
+   {
+    "n": 119,
+    "question": "In which year was the municipality of Carepa, Antioquia, Colombia, founded?",
+    "expected": "1950",
+    "answer": "1950"
+   },
+   {
+    "n": 299,
+    "question": "Which country won the 2026 Eurovision Song Contest?",
+    "expected": null,
+    "answer": "switzerland"
+   },
+   {
+    "n": 143,
+    "question": "Who received the 2026 Templeton Prize?",
+    "expected": null,
+    "answer": "rowan williams"
+   },
+   {
+    "n": 213,
+    "question": "Which show won the 2026 Tony Award for Best Musical?",
+    "expected": null,
+    "answer": "smash"
+   }
+  ]
+ }
+}

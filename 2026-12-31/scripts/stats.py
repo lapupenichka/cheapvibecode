@@ -1,0 +1,367 @@
+"""Recompute every table from the logs. No network, no keys.
+
+Usage: python stats.py
+"""
+
+import collections
+import json
+import math
+import pathlib
+import sys
+
+from quiz import match, parse
+
+ROOT = pathlib.Path(__file__).resolve().parents[1]
+MODELS = (
+    'fable-5.2', 'opus-5.6', 'opus-5.5', 'opus-5', 'opus-4.6',
+    'sonnet-5.6', 'sonnet-5.5', 'sonnet-5', 'haiku-5.5',
+)  # fmt: skip
+TESTED = MODELS[:7]
+SONNETS = MODELS[5:8]
+SONNET_OF = {'opus-5.6': 'sonnet-5.6', 'opus-5.5': 'sonnet-5.5'}
+DIFFERENT, SAME = 1e-6, 0.01
+
+
+def load_log(name):
+    """Return the records of one log."""
+    text = (ROOT / 'logs' / f'{name}.jsonl').read_text(encoding='utf-8')
+    return [json.loads(line) for line in text.splitlines()]
+
+
+def load_material(name):
+    """Return one file of materials."""
+    return json.loads((ROOT / 'materials' / f'{name}.json').read_text(encoding='utf-8'))
+
+
+QUESTIONS = load_material('questions')
+FACTS = [item['n'] for item in QUESTIONS if item['kind'] == 'fact']
+
+
+def sign_test(first, second):
+    """Return the two-sided p-value for counts of questions that only one side got right."""
+    total = first + second
+    tail = sum(math.comb(total, k) for k in range(min(first, second) + 1))
+    return min(1.0, 2 * tail / 2**total)
+
+
+def permutation_test(high, low):
+    """Return the exact chance that a random split gives the first group at least its sum."""
+    ways = collections.Counter({(0, 0): 1})
+    for value in [*high, *low]:
+        for (taken, total), count in list(ways.items()):
+            if taken < len(high):
+                ways[taken + 1, total + value] += count
+    reached = sum(
+        count for (taken, total), count in ways.items() if taken == len(high) and total >= sum(high)
+    )
+    return reached / math.comb(len(high) + len(low), len(high))
+
+
+def read_answers(records):
+    """Return {question number: answer} of several lists."""
+    return {
+        number: answer
+        for record in records
+        for number, answer in zip(
+            record['questions'], parse(record['text'], len(record['questions']))
+        )
+    }
+
+
+def correct(answers):
+    """Return the numbers of the facts answered correctly."""
+    return {n for n in FACTS if match(answers.get(n, ''), QUESTIONS[n]['expected'])}
+
+
+def group(records, *fields):
+    """Group records by the values of some fields."""
+    groups = collections.defaultdict(list)
+    for record in records:
+        key = tuple(record[field] for field in fields)
+        groups[key if len(fields) > 1 else key[0]].append(record)
+    return groups
+
+
+def compare(official, seller):
+    """Return the numbers for two sets of correct answers."""
+    only_official, only_seller = len(official - seller), len(seller - official)
+    return {
+        'official': len(official),
+        'seller': len(seller),
+        'only_official': only_official,
+        'only_seller': only_seller,
+        'p': sign_test(only_official, only_seller),
+    }
+
+
+def simpleqa():
+    """Return the comparison on 220 random questions for every model."""
+    official = {m: read_answers(r) for m, r in group(load_log('official'), 'model').items()}
+    seller = {m: read_answers(r) for m, r in group(load_log('cheapvibecode'), 'model').items()}
+    settings = group(load_log('official_settings'), 'model', 'provider', 'setting')
+    equivalent = collections.defaultdict(set)
+    for item in load_material('equivalent'):
+        equivalent[item['model']].add(item['n'])
+    result = {}
+    for model in TESTED:
+        known = correct(seller[model])
+        row = compare(correct(official[model]), known)
+        row['settings'] = {
+            (provider, setting): compare(correct(read_answers(records)), known)
+            for (name, provider, setting), records in settings.items()
+            if name == model
+        }
+        row['equivalent'] = compare(correct(official[model]), known | equivalent[model])
+        own = [s for (provider, _), s in row['settings'].items() if provider == 'Anthropic']
+        checks = [row, *own]
+        lower = all(check['official'] > check['seller'] for check in checks)
+        if lower and max(check['p'] for check in checks) < DIFFERENT:
+            row['result'] = 'different'
+        else:
+            row['result'] = 'same' if row['p'] > SAME else 'unclear'
+        row['agreement'] = {
+            other: sum(
+                match(seller[model].get(n, ''), official[other].get(n, ''))
+                for n in range(len(QUESTIONS))
+            )
+            for other in MODELS
+        }
+        result[model] = row
+    return result
+
+
+def new_questions():
+    """Return the comparison on 120 other random questions."""
+    result = {}
+    materials = load_material('new_questions')
+    for model, records in group(load_log('new_questions'), 'model').items():
+        known = {}
+        for side, lists in group(records, 'side').items():
+            answers = read_answers(lists)
+            known[side] = {
+                n
+                for n, item in enumerate(materials[model])
+                if match(answers.get(n, ''), item['expected'])
+            }
+        result[model] = compare(known['official'], known['cheapvibecode'])
+    return result
+
+
+def selection():
+    """Return how many control questions meet the rule of METHOD.md, by official answers only."""
+    given = collections.defaultdict(list)
+    for record in load_log('official') + load_log('selection'):
+        for n, answer in read_answers([record]).items():
+            given[record['model'], n].append(answer)
+    result = {}
+    for model, sets in load_material('control_questions').items():
+        fits = 0
+        for q in sets['own']:
+            own = given[model, q['n']]
+            others = [answer for sonnet in SONNETS for answer in given[sonnet, q['n']]]
+            steady = len(own) >= 4 and all(match(q['answer'], answer) for answer in own)
+            fits += steady and len(others) >= 9 and not any(match(q['answer'], a) for a in others)
+        result[model] = (fits, len(sets['own']))
+    return result
+
+
+def repeats():
+    """Return the scores of 20 lists: control questions of the model and of its Sonnet."""
+    controls = load_material('control_questions')
+    logs = group([r for r in load_log('repeats') if r['round']], 'tested')
+    result = {}
+    for tested in (model for model in MODELS if model in logs):
+        records = logs[tested]
+        result[tested] = {}
+        for kind, questions in controls[tested].items():
+            scores = collections.defaultdict(list)
+            for record in records:
+                answers = read_answers([record])
+                hits = sum(match(answers.get(q['n'], ''), q['answer']) for q in questions)
+                scores[record['side'], record['provider'], record['model']].append(hits)
+            result[tested][kind] = {'questions': len(questions), 'scores': dict(scores)}
+    return result
+
+
+def extra_lists():
+    """Return the scores of five more lists sent only to cheapvibecode.ru at 05:19 UTC."""
+    questions = load_material('control_questions')['opus-5.6']['own']
+    lists = [read_answers([r]) for r in load_log('repeats') if not r['round']]
+    return [sum(match(a.get(q['n'], ''), q['answer']) for q in questions) for a in lists]
+
+
+def pick(scores, side, model, cloud=False):
+    """Return the scores of one group of lists."""
+    return [
+        value
+        for (group_side, provider, group_model), values in scores.items()
+        if (group_side, group_model) == (side, model)
+        and (provider in ('Google', 'Amazon Bedrock')) == cloud
+        for value in values
+    ]
+
+
+def single():
+    """Return the counts for questions sent one per message, five times each."""
+    result = {}
+    for (tested, n), records in group(load_log('single'), 'tested', 'question').items():
+        result[tested, n] = {
+            key: (sum(match(r['text'], r['expected']) for r in found), len(found))
+            for key, found in group(records, 'side', 'model').items()
+        }
+    return result
+
+
+def short_lists():
+    """Return the numbers of correct answers in every list of 12 questions."""
+    result = collections.defaultdict(list)
+    for record in load_log('short_lists'):
+        known = correct(read_answers([record]))
+        result[record['tested'], record['side'], record['model']].append(len(known))
+    return dict(result)
+
+
+def numbers():
+    """Return what the number test of lm.ikale.io recognised, from materials/numbers.json."""
+    result = {}
+    for item in load_material('numbers'):
+        hits = [
+            top['model'] == item['model'] and top['probability'] >= 0.9 for top in item['triples']
+        ]
+        result[item['model'], item['side'], item['kind']] = {
+            'recognised': sum(hits),
+            'triples': len(hits),
+            'top': item['triples'],
+            'repeated': item['repeated'],
+        }
+    return result
+
+
+def show(title, header, rows):
+    """Print one table."""
+    table = [header, *[[str(cell) for cell in row] for row in rows]]
+    widths = [max(len(row[k]) for row in table) for k in range(len(header))]
+    print(f'\n{title}')
+    for row in table:
+        print('  '.join(cell.ljust(width) for cell, width in zip(row, widths)).rstrip())
+
+
+def mean(values):
+    """Return the mean as text."""
+    return f'{sum(values) / len(values):.2f}' if values else '-'
+
+
+def main():
+    """Print all tables."""
+    exam = simpleqa()
+    show(
+        '220 random SimpleQA questions: correct answers',
+        [
+            'model',
+            'official',
+            'cheapvibecode',
+            'only official',
+            'only cheapvibecode',
+            'p',
+            'result',
+        ],
+        [
+            [m, r['official'], r['seller'], r['only_official'], r['only_seller'], f'{r["p"]:.1e}']
+            + [r['result']]
+            for m, r in exam.items()
+        ],
+    )
+    show(
+        'The same with answers equal in meaning counted as correct for cheapvibecode',
+        ['model', 'official', 'cheapvibecode', 'p'],
+        [
+            [m, r['official'], r['equivalent']['seller'], f'{r["equivalent"]["p"]:.1e}']
+            for m, r in exam.items()
+        ],
+    )
+    show(
+        'Official models in other conditions',
+        ['model', 'provider', 'setting', 'official', 'cheapvibecode', 'p'],
+        [
+            [m, *condition, s['official'], s['seller'], f'{s["p"]:.1e}']
+            for m, r in exam.items()
+            for condition, s in r['settings'].items()
+        ],
+    )
+    show(
+        'Equal answers to 360 questions: cheapvibecode (rows), official (columns)',
+        ['model', *MODELS],
+        [[m, *r['agreement'].values()] for m, r in exam.items()],
+    )
+    show(
+        '120 other random SimpleQA questions: correct answers',
+        ['model', 'official', 'cheapvibecode', 'only official', 'only cheapvibecode', 'p'],
+        [
+            [m, r['official'], r['seller'], r['only_official'], r['only_seller'], f'{r["p"]:.1e}']
+            for m, r in new_questions().items()
+        ],
+    )
+    rows = []
+    for tested, sets in repeats().items():
+        sonnet = SONNET_OF.get(tested)
+        for kind, data in sets.items():
+            scores = data['scores']
+            official, seller = (
+                pick(scores, 'official', tested),
+                pick(scores, 'cheapvibecode', tested),
+            )
+            p = permutation_test(official, seller) if kind == 'own' else None
+            rows.append(
+                [tested, kind, data['questions'], mean(official)]
+                + [mean(pick(scores, 'official', tested, cloud=True))]
+                + [mean(pick(scores, 'official', sonnet)), mean(seller)]
+                + [mean(pick(scores, 'cheapvibecode', sonnet)), f'{p:.1e}' if p else '-']
+            )
+    show(
+        'Control questions, mean of 20 lists',
+        [
+            'model',
+            'set',
+            'questions',
+            'official',
+            'other provider',
+            'official Sonnet',
+            'cheapvibecode',
+        ]
+        + ['cheapvibecode Sonnet', 'p'],
+        rows,
+    )
+    show(
+        'Control questions that meet the selection rule',
+        ['model', 'questions'],
+        [[m, f'{fits}/{total}'] for m, (fits, total) in selection().items()],
+    )
+    print('\nopus-5.6, 5 more lists to cheapvibecode.ru:', *extra_lists())
+    show(
+        'Lists of 12 questions: correct answers in every run',
+        ['list', 'side', 'model', 'correct'],
+        [[*key, ', '.join(map(str, values))] for key, values in short_lists().items()],
+    )
+    show(
+        'One question per message: answers equal to the official model',
+        ['list', 'question', 'side', 'model', 'equal'],
+        [
+            [tested, QUESTIONS[n]['question'][:60], *key, f'{hits}/{total}']
+            for (tested, n), counts in single().items()
+            for key, (hits, total) in counts.items()
+        ],
+    )
+    show(
+        'lm.ikale.io: groups of three replies recognised as the claimed model',
+        ['model', 'side', 'message', 'recognised', 'repeated numbers'],
+        [
+            [*key, f'{r["recognised"]}/{r["triples"]}']
+            + [f'{min(r["repeated"]):.1%}-{max(r["repeated"]):.1%}']
+            for key, r in numbers().items()
+        ],
+    )
+
+
+if __name__ == '__main__':
+    sys.stdout.reconfigure(encoding='utf-8')
+    main()

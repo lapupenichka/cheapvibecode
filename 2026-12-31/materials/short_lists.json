@@ -1,0 +1,126 @@
+{
+ "opus-5.6": [
+  {
+   "n": 183,
+   "question": "What were the names of the two puppets that appeared in Atlanta, Georgia-based Round Table Pizza's TV commercials from 2003 to 2005?",
+   "expected": "Matt and Marcus"
+  },
+  {
+   "n": 173,
+   "question": "In what year did Swiss painter Benjamin Samuel Bolomey become a pupil of Joseph-Marie Vien?",
+   "expected": "1758"
+  },
+  {
+   "n": 148,
+   "question": "In what year was the Showstreet Palace Theater added to Dollywood?",
+   "expected": "1992"
+  },
+  {
+   "n": 5,
+   "question": "In what year was Peicho Peev the Bulgarian chess International Master?",
+   "expected": "1973"
+  },
+  {
+   "n": 257,
+   "question": "What year was the municipality of Pajarito, Boyacá, Colombia, founded?",
+   "expected": "1853"
+  },
+  {
+   "n": 48,
+   "question": "Which award did Reza Aslan receive in 2014?",
+   "expected": "The Intersections International Award"
+  },
+  {
+   "n": 242,
+   "question": "In which year was the IFT Industrial Scientist Award, awarded by the Institute of Food Technologists for scientists, first awarded?",
+   "expected": "1994"
+  },
+  {
+   "n": 176,
+   "question": "In what year was Alma S. Woolley awarded a doctorate in Nursing Education by the University of Pennsylvania?",
+   "expected": "1980"
+  },
+  {
+   "n": 38,
+   "question": "Which school did García Bernal also attend to pursue a master's in media and communication?",
+   "expected": "European Graduate School"
+  },
+  {
+   "n": 337,
+   "question": "Which year did the architect Mary Almy work on Garland Junior College?",
+   "expected": "1937"
+  },
+  {
+   "n": 201,
+   "question": "What is the name of the eighth track on the album \"These Two Windows\" by Alec Benjamin?",
+   "expected": "Alamo"
+  },
+  {
+   "n": 282,
+   "question": "Which school did Lucas Valeriu Ntuba Radebe, the former South African professional footballer, attend until he was 15 years old?",
+   "expected": "Bopasenatla Secondary School"
+  }
+ ],
+ "opus-5.5": [
+  {
+   "n": 14,
+   "question": "Armsia petasus is endemic to which country?",
+   "expected": "United States of America"
+  },
+  {
+   "n": 101,
+   "question": "In the spring of which year did Henry Martin Nevius join the law office of future U.S. Secretary of War Russell A. Alger?",
+   "expected": "1861"
+  },
+  {
+   "n": 38,
+   "question": "Which school did García Bernal also attend to pursue a master's in media and communication?",
+   "expected": "European Graduate School"
+  },
+  {
+   "n": 57,
+   "question": "What year did the Victoria and Albert Museum buy the small vacant triangle of land opposite its main entrance to ensure that the view from Thurloe Square could never be obscured by new buildings?",
+   "expected": "1863"
+  },
+  {
+   "n": 257,
+   "question": "What year was the municipality of Pajarito, Boyacá, Colombia, founded?",
+   "expected": "1853"
+  },
+  {
+   "n": 282,
+   "question": "Which school did Lucas Valeriu Ntuba Radebe, the former South African professional footballer, attend until he was 15 years old?",
+   "expected": "Bopasenatla Secondary School"
+  },
+  {
+   "n": 148,
+   "question": "In what year was the Showstreet Palace Theater added to Dollywood?",
+   "expected": "1992"
+  },
+  {
+   "n": 319,
+   "question": "In what year was the praying mantis species Eremiaphila cycloptera described by Uvarov?",
+   "expected": "1939"
+  },
+  {
+   "n": 61,
+   "question": "What year did the International School of Athens get renamed from TASIS?",
+   "expected": "2004"
+  },
+  {
+   "n": 242,
+   "question": "In which year was the IFT Industrial Scientist Award, awarded by the Institute of Food Technologists for scientists, first awarded?",
+   "expected": "1994"
+  },
+  {
+   "n": 5,
+   "question": "In what year was Peicho Peev the Bulgarian chess International Master?",
+   "expected": "1973"
+  },
+  {
+   "n": 119,
+   "question": "In which year was the municipality of Carepa, Antioquia, Colombia, founded?",
+   "expected": "1950"
+  }
+ ]
+}

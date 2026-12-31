@@ -1,0 +1,1206 @@
+{
+ "opus-5.6": [
+  {
+   "n": 0,
+   "question": "Which is the largest saltwater lake in India?",
+   "expected": "Chilika Lake"
+  },
+  {
+   "n": 1,
+   "question": "Which year did Adil Hussain and Kristen Jain get married?",
+   "expected": "2007"
+  },
+  {
+   "n": 2,
+   "question": "Black Gryph0n and Baasik collaborated on which fan-made song in 2021 about Hazbin Hotel's character Alastor?",
+   "expected": "Insane"
+  },
+  {
+   "n": 3,
+   "question": "In which year did Hossein Baharvand, an Iranian stem cell and developmental biologist, receive the Mustafa Prize?",
+   "expected": "2019"
+  },
+  {
+   "n": 4,
+   "question": "What year did Jun Takahashi hold his first men's-only runway show?",
+   "expected": "2009"
+  },
+  {
+   "n": 5,
+   "question": "Who are Myrtle Eagan's parents in the show \"Severance\"?",
+   "expected": "Kier and Imogene Eagan"
+  },
+  {
+   "n": 6,
+   "question": "What was the first name of the wife of the American chemist Ralph E. Oesper?",
+   "expected": "Helen"
+  },
+  {
+   "n": 7,
+   "question": "Who did Rose Matafeo join in July 2020 on the comedy show Tiny Tour of Aotearoa, traveling across New Zealand?",
+   "expected": "Guy Montgomery"
+  },
+  {
+   "n": 8,
+   "question": "What was the name of the band in which Robert Plant met John Bonham?",
+   "expected": "Crawling King Snakes"
+  },
+  {
+   "n": 9,
+   "question": "In which episode from Season 1 of Happy Valley does Tommy tell Ryan that he is his father?",
+   "expected": "4"
+  },
+  {
+   "n": 10,
+   "question": "Who founded the municipality of Oicatá, Boyacá, Colombia?",
+   "expected": "Pedro Ruiz Corredor"
+  },
+  {
+   "n": 11,
+   "question": "The Samsung Galaxy A22 4G comes with what GPU?",
+   "expected": "Mali G52 MC2"
+  },
+  {
+   "n": 12,
+   "question": "Who was awarded the International Prize in Statistics in the year 2019?",
+   "expected": "Bradley Efron"
+  },
+  {
+   "n": 13,
+   "question": "What is the first name of the individual who won the Tetrahedron Prize for Creativity in Organic Chemistry or Bioorganic and Medicinal Chemistry in 1996?",
+   "expected": "Samuel"
+  },
+  {
+   "n": 14,
+   "question": "In what city and state did Colin Pittendrigh die?",
+   "expected": "Bozeman, Montana"
+  },
+  {
+   "n": 15,
+   "question": "What was the first Nike running shoe?",
+   "expected": "The Nike Cortez"
+  },
+  {
+   "n": 16,
+   "question": "What is the surname of the individual who won the Green Chemistry Award in 2016?",
+   "expected": "Anastas"
+  },
+  {
+   "n": 17,
+   "question": "'The Waters Reglitterized' by Laurie Anderson was exhibited during what year?",
+   "expected": "2005"
+  },
+  {
+   "n": 18,
+   "question": "In which surah of the Holy Quran are the palm trees and the olives mentioned in the 29th verse?",
+   "expected": "Abasa 80"
+  },
+  {
+   "n": 19,
+   "question": "In what country did Richard Serra create his first outdoor sculptures?",
+   "expected": "Japan"
+  },
+  {
+   "n": 20,
+   "question": "Who kills Daryl Garrs in Happy Valley?",
+   "expected": "Alison Garrs"
+  },
+  {
+   "n": 21,
+   "question": "In what year did Pipilotti Rist receive the 'Renta Preis of the Kunsthalle Nürnberg' for the first time?",
+   "expected": "1997"
+  },
+  {
+   "n": 22,
+   "question": "Who portrayed Jessica Simpson in Snatch Game (RuPaul's Drag Race, Season 4, Episode 5)?",
+   "expected": "Willam"
+  },
+  {
+   "n": 23,
+   "question": "What is the full name of the winner of the Space Flight Award in 2005?",
+   "expected": "Charles Elachi"
+  },
+  {
+   "n": 24,
+   "question": "What was the name of the establishment that opened at 653 Broadway in NYC in 1975?",
+   "expected": "Infinity"
+  },
+  {
+   "n": 25,
+   "question": "What was the name of Lord Takeru's partner in the 2019 video game Sekiro: Shadows Die Twice?",
+   "expected": "Lady Tomoe"
+  },
+  {
+   "n": 26,
+   "question": "From what country were the referee, touch judges, and television match official in the rugby match between Spain and Romania that was part of the 2022 Rugby Europe Championship on 27 February 2022?",
+   "expected": "Scotland"
+  },
+  {
+   "n": 27,
+   "question": "What is the scientific name of the first reported sexually dichromatic snake from the Indian subcontinent?",
+   "expected": "Ahaetulla anomala"
+  },
+  {
+   "n": 28,
+   "question": "At which art school was Will Hicok Low an instructor in 1890?",
+   "expected": "National Academy of Design"
+  },
+  {
+   "n": 29,
+   "question": "What queen from RPDR is known for saying \"party\" as a reply to things?",
+   "expected": "Adore Delano"
+  },
+  {
+   "n": 30,
+   "question": "Who won the 2016 Wisden-MCC (Melbourne Cricket Council) Cricket Photograph of the Year?",
+   "expected": "Saqib Majeed"
+  },
+  {
+   "n": 31,
+   "question": "What was Pioneer's first LaserDisc player made for consumers with a solid-state laser?",
+   "expected": "LD-700"
+  },
+  {
+   "n": 32,
+   "question": "What is the first and last name of the host who interviewed military pilot Eugene Bullard on NBC’s \"Today Show\"?",
+   "expected": "Dave Garroway"
+  },
+  {
+   "n": 33,
+   "question": "Who was Raquel Meller's second husband?",
+   "expected": "Edmond Saiac"
+  },
+  {
+   "n": 34,
+   "question": "In 1981, Judith Feist Hemmendinger received her Ph.D. from which French university?",
+   "expected": "University of Strasbourg"
+  },
+  {
+   "n": 35,
+   "question": "What was the first and last name of the president of the University of Northern Iowa in 2007?",
+   "expected": "Benjamin Joseph Allen"
+  },
+  {
+   "n": 36,
+   "question": "In what year did Augustus De Morgan publish the article \"Trochoidal Curve\" in the Penny Cyclopaedia?",
+   "expected": "1843"
+  },
+  {
+   "n": 37,
+   "question": "Who is the second son of Rickard Stark?",
+   "expected": "Eddard Stark"
+  },
+  {
+   "n": 38,
+   "question": "What high school did the architect Richard Meier attend?",
+   "expected": "Columbia High School"
+  },
+  {
+   "n": 39,
+   "question": "What is the name of the particular district with the Regional Transport Office (RTO) code NL-03 in Nagaland, India?",
+   "expected": "Tuensang"
+  },
+  {
+   "n": 40,
+   "question": "In what year was Valery Matveevich Panov awarded the Lenin Prize?",
+   "expected": "1969"
+  },
+  {
+   "n": 41,
+   "question": "What is the name of the person who explored and named Bikini Atoll \"Eschscholtz Atoll\"?",
+   "expected": "Otto von Kotzebue"
+  },
+  {
+   "n": 42,
+   "question": "On the Bannerman family crest, what is the man holding in his right hand?",
+   "expected": "A sword"
+  },
+  {
+   "n": 43,
+   "question": "In what year did John Lawrence LeConte travel to California via Panama?",
+   "expected": "1849"
+  },
+  {
+   "n": 44,
+   "question": "In which district is the Syrian village \"Kafr al-Awamid\" located?",
+   "expected": "Al-Zabadani"
+  },
+  {
+   "n": 45,
+   "question": "What song from \"Hamilton\" reflects this message: \"Amidst Eliza begging Hamilton to stay and Angelica moving to London with her new husband\"?",
+   "expected": "\"Non-Stop\""
+  },
+  {
+   "n": 46,
+   "question": "What city did Anselm Kiefer have his first solo exhibition?",
+   "expected": "Karlsruhe"
+  },
+  {
+   "n": 47,
+   "question": "What was the last thing Father Martin said before he was burned alive in the 2013 video game \"Outlast\"?",
+   "expected": "Now, my son"
+  },
+  {
+   "n": 48,
+   "question": "In what year was the beetle species Conalia baudii described?",
+   "expected": "1858"
+  },
+  {
+   "n": 49,
+   "question": "In what year did William John Youden publish his first paper on statistical methods?",
+   "expected": "1931"
+  },
+  {
+   "n": 50,
+   "question": "What town in the Southwest region of Western Australia, located 212 kilometers south of Perth and midway between Bunbury and Busselt, was originally inhabited by the Wardandi Noongar people?",
+   "expected": "Capel"
+  },
+  {
+   "n": 51,
+   "question": "What's the secret identity of the third Doll Man?",
+   "expected": "Dane Maxwell"
+  },
+  {
+   "n": 52,
+   "question": "In what year did Eilenberg, in a joint paper with Chevalley, give an algebraic approach to the cohomology of Lie groups using the Lie algebra as the basic object?",
+   "expected": "1948"
+  },
+  {
+   "n": 53,
+   "question": "Who was the deputy leader of the Italian team at the 63rd IMO (International Mathematical Olympiad), held in 2022?",
+   "expected": "Marco Trevisiol"
+  },
+  {
+   "n": 54,
+   "question": "At which hospital did cookbook author and celebrity chef Fatima Sydow pass away?",
+   "expected": "Vincent Pallotti Hospital"
+  },
+  {
+   "n": 55,
+   "question": "The Arvida Theatre, built in 1927 in Saguenay, Québec, was built according to the plans of which architect?",
+   "expected": "Alfred Lamontagne"
+  },
+  {
+   "n": 56,
+   "question": "What year was the municipality of Guatapé, Antioquia, Colombia, founded?",
+   "expected": "1811"
+  },
+  {
+   "n": 57,
+   "question": "Which Venetian artist painted the portrait of Maria Theresia Walburga Amalia Christina in 1730?",
+   "expected": "Rosalba Carriera"
+  },
+  {
+   "n": 58,
+   "question": "What version of Dota 2 was The International 2016 played on?",
+   "expected": "6.88b"
+  },
+  {
+   "n": 59,
+   "question": "In which year was production started for the Crayola color with hexadecimal code #D9E650?",
+   "expected": "1926"
+  },
+  {
+   "n": 60,
+   "question": "What disease was Elizabeth Esteve-Coll diagnosed with that forced her to step down as Vice-Chancellor of the University of East Anglia?",
+   "expected": "multiple sclerosis diagnosis"
+  },
+  {
+   "n": 61,
+   "question": "What drag family was Monét X Change originally a member of before starting her own?",
+   "expected": "Davenport"
+  },
+  {
+   "n": 62,
+   "question": "Who wrote the paper 'Multidimensional Scaling and Other Techniques for Uncovering Universals'?",
+   "expected": "William Croft, Keith Poole"
+  },
+  {
+   "n": 63,
+   "question": "Who was the guest star who played Carter on S5 E9 of \"The Dukes of Hazzard\"?",
+   "expected": "Brett Halsey"
+  },
+  {
+   "n": 64,
+   "question": "In Game 2 of the '04 ALCS, who singled to lead off the 8th inning?",
+   "expected": "Trot Nixon"
+  },
+  {
+   "n": 65,
+   "question": "In what year was Pipilotti Rist first awarded the 'St. Galler Kulturpreis der St. Gallischen Kulturstiftung'?",
+   "expected": "2007"
+  },
+  {
+   "n": 66,
+   "question": "Who was the recipient of the ISCB Accomplishment by a Senior Scientist Award in 2019?",
+   "expected": "Bonnie Berger"
+  },
+  {
+   "n": 67,
+   "question": "What is the surname of the individual who won the Marlow Award in 1983?",
+   "expected": "Oxtoby"
+  },
+  {
+   "n": 68,
+   "question": "In which year of the Olympics did Grand Seiko become the Official Timer?",
+   "expected": "1964"
+  },
+  {
+   "n": 69,
+   "question": "What is the second-largest island in the world that is part of Indonesia?",
+   "expected": "New Guinea"
+  },
+  {
+   "n": 70,
+   "question": "What is the surname of the individual who won the Polanyi Medal for outstanding contributions to the field of gas kinetics in 1982?",
+   "expected": "Thrush"
+  },
+  {
+   "n": 71,
+   "question": "At what university was Lois Griffiths appointed as an instructor in mathematics immediately following the award of her doctorate?",
+   "expected": "Northwestern"
+  },
+  {
+   "n": 72,
+   "question": "What year was the municipality of Santa Rosa de Osos, Antioquia, Colombia, founded?",
+   "expected": "1636"
+  },
+  {
+   "n": 73,
+   "question": "What patch for the original PS3 Dark Souls added 3 Humanities to the Firelink well?",
+   "expected": "1.06"
+  },
+  {
+   "n": 74,
+   "question": "What was the name of the Andalusi poet Mansa Musa met on his return journey from his pilgrimage to Mecca between 1324 and 1325?",
+   "expected": "Abu Ishaq al-Sahili"
+  },
+  {
+   "n": 75,
+   "question": "As of 2022, what year did the Museum of Recent Art hold an exhibition named Thinking/Not Thinking?",
+   "expected": "2019"
+  },
+  {
+   "n": 76,
+   "question": "What certification did Alan Walker's album, \"Different World,\" receive in the region of Singapore?",
+   "expected": "Platinum"
+  },
+  {
+   "n": 77,
+   "question": "In what year was the Melvin Mooney Distinguished Technology Award established?",
+   "expected": "1983"
+  },
+  {
+   "n": 78,
+   "question": "What is the second name of Gulmarg in Kashmir?",
+   "expected": "Gaurimarg"
+  },
+  {
+   "n": 79,
+   "question": "In what year did Dennis Ichiyama become the designer-in-residence at the Hamilton Wood Type and Printing Museum in Two Rivers, Wisconsin, working with historic wood type?",
+   "expected": "1999"
+  },
+  {
+   "n": 80,
+   "question": "In what key was \"I Offer My Life\" by Don Moen composed?",
+   "expected": "F Major"
+  },
+  {
+   "n": 81,
+   "question": "What was the original name of the station \"Carlos Gardel\" on the Buenos Aires Subway?",
+   "expected": "Agüero"
+  },
+  {
+   "n": 82,
+   "question": "What year was the municipality of Almeida, Boyacá, Colombia, founded?",
+   "expected": "1889"
+  },
+  {
+   "n": 83,
+   "question": "From which university did Soraya Sherif, the Egyptian mathematician, get her Ph.D.?",
+   "expected": "University of Birmingham"
+  },
+  {
+   "n": 84,
+   "question": "For what operating systems was Version 3.4.8033 of the MusicBee music application released?",
+   "expected": "Win7/ Win8/ Win10"
+  },
+  {
+   "n": 85,
+   "question": "What is Kinoko Teikoku's first EP?",
+   "expected": "Long Good Bye"
+  },
+  {
+   "n": 86,
+   "question": "Who was the referee of the 2004 African Cup of Nations final between Tunisia and Morocco?",
+   "expected": "Falla N'Doye"
+  },
+  {
+   "n": 87,
+   "question": "In which year did Ratan Parimoo (an Indian art historian from Kashmir) get a Cultural Scholarship for Painting from the Government of India?",
+   "expected": "1957"
+  },
+  {
+   "n": 88,
+   "question": "What year was the municipality of Ventaquemada, Boyacá, Colombia, founded?",
+   "expected": "1777"
+  },
+  {
+   "n": 89,
+   "question": "What was the name of the minor planet discovered by the Soviet astronomer in the name of Pyotr Kapitsa in 1982?",
+   "expected": "3437 Kapitsa"
+  },
+  {
+   "n": 90,
+   "question": "What year did Elizabeth Esteve-Coll become the first female director of the University of Surrey Library?",
+   "expected": "1982"
+  },
+  {
+   "n": 91,
+   "question": "Who was awarded the Rumelhart Prize in 2011?",
+   "expected": "Judea Pearl"
+  },
+  {
+   "n": 92,
+   "question": "Which peninsular plateau of India extends 900 km, with many peaks rising above 1,000 m?",
+   "expected": "Satpura Range"
+  },
+  {
+   "n": 93,
+   "question": "In which year did Homa Shaibany (an Iranian surgeon) receive a scholarship to study medicine at London University?",
+   "expected": "1930"
+  },
+  {
+   "n": 94,
+   "question": "In TWD Season 11, Episode 10, we learn that Connie got whose uncle kicked out of Congress before the apocalypse?",
+   "expected": "Pamela Milton's uncle"
+  },
+  {
+   "n": 95,
+   "question": "Who was awarded the Rumelhart Prize in 2014?",
+   "expected": "Ray Jackendoff"
+  },
+  {
+   "n": 96,
+   "question": "Who sketched the \"Taddei Tondo\" following its arrival at the Royal Academy and published a letter in the Athenaeum of 3 July 1830 praising how it was lit?",
+   "expected": "John Constable"
+  },
+  {
+   "n": 97,
+   "question": "What was the name of the first elephant born in Valencia Bioparc?",
+   "expected": "Makena"
+  },
+  {
+   "n": 98,
+   "question": "What year was the municipality of Carolina del Príncipe, Antioquia, Colombia, founded?",
+   "expected": "1787"
+  },
+  {
+   "n": 99,
+   "question": "Who did the musical composition for the play Helen as presented in the 2022 Athens Epidaurus Festival?",
+   "expected": "Angelos Triantafyllou"
+  },
+  {
+   "n": 100,
+   "question": "What was the nationality of the scientists who used lasers to measure Usain Bolt’s performance in the different stages of a 100-meter race held in September 2011?",
+   "expected": "Belgian"
+  },
+  {
+   "n": 101,
+   "question": "In which year was the town of Babanango, in the KwaZulu-Natal province of South Africa, founded?",
+   "expected": "1904"
+  },
+  {
+   "n": 102,
+   "question": "In what year was the Miami-Dade County C-Pass replaced with the SunPass?",
+   "expected": "2014"
+  },
+  {
+   "n": 103,
+   "question": "In what year was Professor Ascher Herman Shapiro awarded the Benjamin Garver Lamme Award by the American Society for Engineering Education?",
+   "expected": "1977"
+  },
+  {
+   "n": 104,
+   "question": "What is the color of the boy's hair depicted in the illustration \"Backfence Graffiti\" by Norman Rockwell?",
+   "expected": "Red"
+  },
+  {
+   "n": 105,
+   "question": "Who causes Gregor's death in What We Do in the Shadows?",
+   "expected": "Laszlo"
+  },
+  {
+   "n": 106,
+   "question": "In what year did Ruth Wilson Gilmore receive the Angela Y. Davis Prize for Public Scholarship?",
+   "expected": "2012"
+  },
+  {
+   "n": 107,
+   "question": "Who was awarded the 1998 Gödel Prize for an outstanding journal article in the area of theoretical computer science for the paper \"PP is as Hard as the Polynomial-Time Hierarchy\"?",
+   "expected": "Seinosuke Toda"
+  },
+  {
+   "n": 108,
+   "question": "What is the name of the man who designed the aircraft Embraer EMB 110 Bandeirante?",
+   "expected": "Max Holste"
+  },
+  {
+   "n": 109,
+   "question": "In which year was Stefan Parkman, the conductor, awarded the Order of the Dannebrog?",
+   "expected": "1997"
+  },
+  {
+   "n": 110,
+   "question": "In June 1637, Thomas Ballard of Wandsworth accused Richard Kestian of publicly calling him a liar at which man's house in Putney in front of justices of the peace?",
+   "expected": "Sir Abraham Dawes"
+  },
+  {
+   "n": 111,
+   "question": "Who was the referee in the rugby match between Georgia and Portugal that was part of the 2022 Rugby Europe Championship on February 6, 2022?",
+   "expected": "Romain Poite"
+  },
+  {
+   "n": 112,
+   "question": "What prize did Jun Takahashi win in 1997?",
+   "expected": "The New Face Prize"
+  },
+  {
+   "n": 113,
+   "question": "What's the name of Mob's brother's Spanish VA in Mob Psycho 100?",
+   "expected": "Javier Olguín"
+  },
+  {
+   "n": 114,
+   "question": "Who is the god with the Hawaiian name Kamaʻehuakanaloa?",
+   "expected": "Kanaloa"
+  },
+  {
+   "n": 115,
+   "question": "In which year was *Racosperma drummondii* transferred back to the genus *Acacia*?",
+   "expected": "2006"
+  },
+  {
+   "n": 116,
+   "question": "What year was the municipality of El Espino, Boyacá, Colombia, founded?",
+   "expected": "1790"
+  },
+  {
+   "n": 117,
+   "question": "In the video game Dark Souls 1 for the PlayStation 3, which starting class starts at Soul Level 6?",
+   "expected": "Deprived"
+  },
+  {
+   "n": 118,
+   "question": "What type of display does the Toshiba BC-1411 use?",
+   "expected": "Nixie tube display"
+  },
+  {
+   "n": 119,
+   "question": "What's the name of the active president of the United States in Season 1 of Motherland: Fort Salem?",
+   "expected": "President Kelly Wade"
+  }
+ ],
+ "opus-5.5": [
+  {
+   "n": 0,
+   "question": "Who was the deputy leader of the Italian team at the 63rd IMO (International Mathematical Olympiad), held in 2022?",
+   "expected": "Marco Trevisiol"
+  },
+  {
+   "n": 1,
+   "question": "At which hospital did cookbook author and celebrity chef Fatima Sydow pass away?",
+   "expected": "Vincent Pallotti Hospital"
+  },
+  {
+   "n": 2,
+   "question": "The Arvida Theatre, built in 1927 in Saguenay, Québec, was built according to the plans of which architect?",
+   "expected": "Alfred Lamontagne"
+  },
+  {
+   "n": 3,
+   "question": "What year was the municipality of Guatapé, Antioquia, Colombia, founded?",
+   "expected": "1811"
+  },
+  {
+   "n": 4,
+   "question": "What was the first name of Swiss painter Benjamin Samuel Bolomey's mother?",
+   "expected": "Pernette"
+  },
+  {
+   "n": 5,
+   "question": "What piece of art by Antonio da Correggio did Augustus III of Poland buy in 1746?",
+   "expected": "Magdalen in the Desert"
+  },
+  {
+   "n": 6,
+   "question": "What was the name of the Yale Bright Star Catalogue's direct predecessor, published in 1908?",
+   "expected": "Harvard Revised Photometry Catalogue"
+  },
+  {
+   "n": 7,
+   "question": "In the match between Sri Lanka and West Indies, Final at Colombo, Oct 07, 2012, who was the match referee?",
+   "expected": "Jeff Crowe"
+  },
+  {
+   "n": 8,
+   "question": "What item did Cornelia Parker dissolve to create ink for her work \"Pornographic Drawings (1997)\"?",
+   "expected": "Videotape"
+  },
+  {
+   "n": 9,
+   "question": "Who won the Heinz Hopf Prize in 2019?",
+   "expected": "Ehud Hrushovski"
+  },
+  {
+   "n": 10,
+   "question": "What year was the municipality of Titiribí, Antioquia, Colombia, founded?",
+   "expected": "1775"
+  },
+  {
+   "n": 11,
+   "question": "In which season and episode of South Park does Randy become a chef at South Park Elementary?",
+   "expected": "Season 14, \"Crème Fraîche\""
+  },
+  {
+   "n": 12,
+   "question": "\"Storyteller,\" an album by Carrie Underwood, has a Target exclusive edition that is how many minutes and seconds long?",
+   "expected": "53:59"
+  },
+  {
+   "n": 13,
+   "question": "Who bought a piece of artwork by Andy Warhol in 2022 for nearly $200 million USD at Christie's New York?",
+   "expected": "Larry Gagosian"
+  },
+  {
+   "n": 14,
+   "question": "What was James Zwerg's father's profession?",
+   "expected": "Dentist"
+  },
+  {
+   "n": 15,
+   "question": "What is the name of Vivienne Westwood's Autumn-Winter 1984/1985 collection?",
+   "expected": "\"Clint Eastwood.\""
+  },
+  {
+   "n": 16,
+   "question": "Who became the first person to complete a solo swim around Portsea Island recognized by the British Long Distance Swimming Association?",
+   "expected": "Anna Wardley"
+  },
+  {
+   "n": 17,
+   "question": "Who won the Benjamin Franklin Medal for Computer and Cognitive Science in 2012?",
+   "expected": "Vladimir Vapnik"
+  },
+  {
+   "n": 18,
+   "question": "In which Tokyo venue was P-Model's live album *Pause* recorded?",
+   "expected": "Hibiya Open-Air Concert Hall"
+  },
+  {
+   "n": 19,
+   "question": "What is the name of the record label/music studio owned by Albert Fink in BioShock Infinite (2013)?",
+   "expected": "Magical Melodies"
+  },
+  {
+   "n": 20,
+   "question": "Who won the Gerard P. Kuiper Prize in 2010?",
+   "expected": "Jeffrey Cuzzi"
+  },
+  {
+   "n": 21,
+   "question": "What is the real name of the Japanese criminal known as the Ninja of Heisei?",
+   "expected": "Mitsuaki Tanigawa"
+  },
+  {
+   "n": 22,
+   "question": "In which year was the municipality of San Eduardo, Boyacá, Colombia, founded?",
+   "expected": "1914"
+  },
+  {
+   "n": 23,
+   "question": "Who won the Paris Kanellakis Theory and Practice Award in 2007?",
+   "expected": "Bruno Buchberger"
+  },
+  {
+   "n": 24,
+   "question": "In which country did Jean-Christophe Yoccoz do his military service?",
+   "expected": "Brazil"
+  },
+  {
+   "n": 25,
+   "question": "In what year did Evi Nemeth win the USENIX/LISA Lifetime Achievement Award?",
+   "expected": "1995"
+  },
+  {
+   "n": 26,
+   "question": "In Season 1 of The Bachelor, which contestant was a waitress at Hooters?",
+   "expected": "Angela Lowery"
+  },
+  {
+   "n": 27,
+   "question": "In which year was a replacement pink donut with sprinkles sculpture unveiled in Springfield, New Zealand following arson?",
+   "expected": "2012"
+  },
+  {
+   "n": 28,
+   "question": "Who was the chief guest of the eighteenth convocation of Indira Gandhi National Open University, New Delhi, held in 2007?",
+   "expected": "Justice K. G. Balakrishnan"
+  },
+  {
+   "n": 29,
+   "question": "The first public showings of \"Another Day in America\" by Laurie Anderson were in which city?",
+   "expected": "Calgary"
+  },
+  {
+   "n": 30,
+   "question": "What character did Julie Depardieu play in the TV movie \"La Passion du Docteur Bergh\"?",
+   "expected": "Valerie Letechin"
+  },
+  {
+   "n": 31,
+   "question": "Who won the Florence Nightingale David Award in 2015?",
+   "expected": "Francesca Dominici"
+  },
+  {
+   "n": 32,
+   "question": "What is the name of the type of cancer that Fatima Sydow, a renowned Cape Malay culinary artist, was battling before she passed away?",
+   "expected": "Soft tissue sarcoma"
+  },
+  {
+   "n": 33,
+   "question": "What advanced reservoir simulation technology did Aramco unveil in 2010?",
+   "expected": "GigaPOWERS"
+  },
+  {
+   "n": 34,
+   "question": "In which year was the Kangri cancer effect first studied?",
+   "expected": "1866"
+  },
+  {
+   "n": 35,
+   "question": "In what city did Richard Serra meet composer Philip Glass?",
+   "expected": "Paris"
+  },
+  {
+   "n": 36,
+   "question": "Who was the Friday night headliner of ArcTanGent 2013 on the Arc stage?",
+   "expected": "65daysofstatic"
+  },
+  {
+   "n": 37,
+   "question": "From what university did Bill Brown (professor at the University of Chicago and critical theorist) receive his B.A.?",
+   "expected": "Duke University"
+  },
+  {
+   "n": 38,
+   "question": "What is the surname of the individual who was awarded the Francis P. Garvan–John M. Olin Medal in 1957?",
+   "expected": "Pickett"
+  },
+  {
+   "n": 39,
+   "question": "Who won the 2016 Wisden-MCC (Melbourne Cricket Council) Cricket Photograph of the Year?",
+   "expected": "Saqib Majeed"
+  },
+  {
+   "n": 40,
+   "question": "What was Pioneer's first LaserDisc player made for consumers with a solid-state laser?",
+   "expected": "LD-700"
+  },
+  {
+   "n": 41,
+   "question": "What is the first and last name of the host who interviewed military pilot Eugene Bullard on NBC’s \"Today Show\"?",
+   "expected": "Dave Garroway"
+  },
+  {
+   "n": 42,
+   "question": "Who was Raquel Meller's second husband?",
+   "expected": "Edmond Saiac"
+  },
+  {
+   "n": 43,
+   "question": "In 1981, Judith Feist Hemmendinger received her Ph.D. from which French university?",
+   "expected": "University of Strasbourg"
+  },
+  {
+   "n": 44,
+   "question": "What was the first and last name of the president of the University of Northern Iowa in 2007?",
+   "expected": "Benjamin Joseph Allen"
+  },
+  {
+   "n": 45,
+   "question": "In what year did Augustus De Morgan publish the article \"Trochoidal Curve\" in the Penny Cyclopaedia?",
+   "expected": "1843"
+  },
+  {
+   "n": 46,
+   "question": "Who is the second son of Rickard Stark?",
+   "expected": "Eddard Stark"
+  },
+  {
+   "n": 47,
+   "question": "What high school did the architect Richard Meier attend?",
+   "expected": "Columbia High School"
+  },
+  {
+   "n": 48,
+   "question": "What is the surname of the individual who won the Polanyi Medal for outstanding contributions to the field of gas kinetics in 2006?",
+   "expected": "Hippler"
+  },
+  {
+   "n": 49,
+   "question": "What is the first and last name of the father-in-law of Sir Nathaniel Brent, son of Anchor Brent, from his first marriage?",
+   "expected": "Robert Abbot"
+  },
+  {
+   "n": 50,
+   "question": "What is the surname of the individual who won the Gibson-Fawcett Award in 2012?",
+   "expected": "Fogg"
+  },
+  {
+   "n": 51,
+   "question": "What was the name of the winner of the 1992 Scandinavian Masters golf tournament?",
+   "expected": "Nick Faldo"
+  },
+  {
+   "n": 52,
+   "question": "Who accompanied Lilian Ngoyi on an illegal journey to Lausanne, Switzerland, to participate in the World Congress of Mothers held by the Women's International Democratic Federation (WIDF)?",
+   "expected": "Dora Tamana"
+  },
+  {
+   "n": 53,
+   "question": "What country placed 8th in the women's épée team event of the 2020 Tokyo Olympics?",
+   "expected": "ROC"
+  },
+  {
+   "n": 54,
+   "question": "What year was the municipality of Caucasia, Antioquia, Colombia, founded?",
+   "expected": "1886"
+  },
+  {
+   "n": 55,
+   "question": "Whose debut role was “Lohengrin” in “Lohengrin” at the Metropolitan Opera House on January 1, 1890?",
+   "expected": "Heinrich Vogl"
+  },
+  {
+   "n": 56,
+   "question": "In what year did Deborah Rhode take over from Judith Brown as Director of the Clayman Institute for Gender Research?",
+   "expected": "1986"
+  },
+  {
+   "n": 57,
+   "question": "What is the birth name of the Mexican artist Peso Pluma?",
+   "expected": "Hassan Emilio Kabande Laija"
+  },
+  {
+   "n": 58,
+   "question": "Who is Mark's pregnant sister in Season 1 of Severance?",
+   "expected": "Devon Scout-Hale"
+  },
+  {
+   "n": 59,
+   "question": "In what city did the English mathematician Brian Griffiths pass away?",
+   "expected": "Southampton"
+  },
+  {
+   "n": 60,
+   "question": "Which place is the first Ramsar wetland site in Goa?",
+   "expected": "Nanda Lake"
+  },
+  {
+   "n": 61,
+   "question": "What was the municipality of Yarumal, Antioquia, Colombia, originally named when it was first founded?",
+   "expected": "San Luis de Góngora"
+  },
+  {
+   "n": 62,
+   "question": "What is the surname of the individual who won the Materials for Industry - Derek Birchall Award in 2013?",
+   "expected": "Goodby"
+  },
+  {
+   "n": 63,
+   "question": "In \"The Young and the Restless\" series, which friend of Victoria's did her father marry?",
+   "expected": "Sabrina Costelana"
+  },
+  {
+   "n": 64,
+   "question": "In what year did Harry G. Drickamer win the Irving Langmuir Award?",
+   "expected": "1974"
+  },
+  {
+   "n": 65,
+   "question": "What two colors was Jasmine Jolene's corpse's dress in the original BioShock from 2007?",
+   "expected": "white & black"
+  },
+  {
+   "n": 66,
+   "question": "Which place in the Jammu division is known as Chota Kashi?",
+   "expected": "PURMANDAL"
+  },
+  {
+   "n": 67,
+   "question": "What is the name of the recipient of the Dickson Prize in Medicine in 1981?",
+   "expected": "Philip Leder"
+  },
+  {
+   "n": 68,
+   "question": "What year was Kara Walker's first solo exhibition?",
+   "expected": "2007"
+  },
+  {
+   "n": 69,
+   "question": "What is the name of the recipient of the Dickson Prize in Medicine in 1996?",
+   "expected": "Philippa Marrack"
+  },
+  {
+   "n": 70,
+   "question": "Who gave the slogan \"Quit India\"?",
+   "expected": "Yusuf Meher Ali"
+  },
+  {
+   "n": 71,
+   "question": "Which power project in Jammu and Kashmir is located on the Suru River?",
+   "expected": "Chutak Hydroelectric Plant"
+  },
+  {
+   "n": 72,
+   "question": "What was the name of the company that sponsored BraviSEAmo! at Tokyo DisneySea from 2004 to 2010?",
+   "expected": "NTT DoCoMo"
+  },
+  {
+   "n": 73,
+   "question": "Which high school did Carl Gordon (1931-2002), the Scottish journalist and columnist, attend?",
+   "expected": "Greenock High School"
+  },
+  {
+   "n": 74,
+   "question": "Which lake in Kashmir is connected to the Khushal Sar and Gil Sar lakes via a channel known as Nallah Amir Khan?",
+   "expected": "Nigeen Lake"
+  },
+  {
+   "n": 75,
+   "question": "What is the full name of the neurologist and physiologist who demonstrated intellectual curiosity along with an unusual energy which he referred to as \"the instinct for research\"?",
+   "expected": "Ivan Petrovich Pavlov"
+  },
+  {
+   "n": 76,
+   "question": "What year was the municipality of Tuta, Boyacá, Colombia, founded?",
+   "expected": "1776"
+  },
+  {
+   "n": 77,
+   "question": "In 2019, Anna Moriah Wilson graduated from which college with a Bachelor of Engineering?",
+   "expected": "Dartmouth College"
+  },
+  {
+   "n": 78,
+   "question": "What year was the alabaster sculpture known as the \"Teotihuacan Ocelot\" found?",
+   "expected": "1889"
+  },
+  {
+   "n": 79,
+   "question": "What is the name of Helmut Lang's solo exhibition from 2011 in East Hampton?",
+   "expected": "Make it hard"
+  },
+  {
+   "n": 80,
+   "question": "What year was the municipality of Cómbita, Boyacá, Colombia, founded?",
+   "expected": "1586"
+  },
+  {
+   "n": 81,
+   "question": "In which year was Edward A. \"Ted\" Irving awarded the Wollaston Medal by the Geological Society of London?",
+   "expected": "2005"
+  },
+  {
+   "n": 82,
+   "question": "In what year did Gordon Plotkin win the ACM SIGPLAN Programming Languages Achievement Award?",
+   "expected": "2010"
+  },
+  {
+   "n": 83,
+   "question": "In what year was Pablo Casals inducted into the Classical Music Hall of Fame?",
+   "expected": "2002"
+  },
+  {
+   "n": 84,
+   "question": "Which architect built the Fernández Anchorena Palace?",
+   "expected": "Eduardo Le Monnier"
+  },
+  {
+   "n": 85,
+   "question": "Which university did Ritesh Batra attend but drop out of?",
+   "expected": "New York University"
+  },
+  {
+   "n": 86,
+   "question": "In which year did the Portuguese explorer Gaspar Corte-Real reach Canada and find the town of Portugal Cove-St. Philip's?",
+   "expected": "1500"
+  },
+  {
+   "n": 87,
+   "question": "Mathematician Alexander Aitken graduated in 1920 with First Class Honors in what subject?",
+   "expected": "French and Latin"
+  },
+  {
+   "n": 88,
+   "question": "In which year was the municipality of Mutatá, Antioquia, Colombia, founded?",
+   "expected": "1850"
+  },
+  {
+   "n": 89,
+   "question": "Which valley is known as the \"Golden Crown of Kashmir\"?",
+   "expected": "Breng Valley"
+  },
+  {
+   "n": 90,
+   "question": "Which contestant from Season 2 of The Bachelor was a former NBA cheerleader?",
+   "expected": "Lori Todd"
+  },
+  {
+   "n": 91,
+   "question": "What is the name of the project that won the 2014 ACM Software System Award?",
+   "expected": "Mach"
+  },
+  {
+   "n": 92,
+   "question": "What is the name of the zoologist who formally described the brown cuckoo-dove in 1821?",
+   "expected": "Coenraad Jacob Temminck"
+  },
+  {
+   "n": 93,
+   "question": "As of 2022, in which years did the Pakistani team not participate in the FIH World Cup?",
+   "expected": "2014"
+  },
+  {
+   "n": 94,
+   "question": "In the series \"The Jeffersons,\" who called George and Louise \"Mr. J\" and \"Mrs. J\"?",
+   "expected": "Harry Bentley"
+  },
+  {
+   "n": 95,
+   "question": "What was the first palace in Rome to be erected from the ground up in the new Renaissance style?",
+   "expected": "The Palazzo della Cancelleria"
+  },
+  {
+   "n": 96,
+   "question": "What's the official motto of the Austrian Decoration for Science and Art?",
+   "expected": "Litteris et Artibus"
+  },
+  {
+   "n": 97,
+   "question": "According to its caption, what are the two languages represented in Figure 3 of the paper 'New Avenues and Challenges in Semantic Map Research'?",
+   "expected": "Finnish and Wolof"
+  },
+  {
+   "n": 98,
+   "question": "Which scientist received the Penrose Medal the year after Peter R. Vail received his?",
+   "expected": "W. Gary Ernst"
+  },
+  {
+   "n": 99,
+   "question": "Who won the Margaret Oakley Dayhoff Award in 2004?",
+   "expected": "Dorothee Kern"
+  },
+  {
+   "n": 100,
+   "question": "What is the surname of the individual who won the Linus Pauling Award in 1977?",
+   "expected": "Pople"
+  },
+  {
+   "n": 101,
+   "question": "On which year was China Zorrilla invested Chevalier des Arts et des Lettres?",
+   "expected": "2008"
+  },
+  {
+   "n": 102,
+   "question": "In which year did Parastou Forouhar (an Iranian artist) receive the \"Sophie von La Roche\" Award?",
+   "expected": "2012"
+  },
+  {
+   "n": 103,
+   "question": "Who was the first person to conduct substantial research in the field he called machine intelligence?",
+   "expected": "Alan Turing"
+  },
+  {
+   "n": 104,
+   "question": "Which scientist was the recipient of the John Tuzo Wilson Medal in 1996?",
+   "expected": "Petr Vaníček"
+  },
+  {
+   "n": 105,
+   "question": "In what year was Edward Morris, the Welsh international footballer, born?",
+   "expected": "1872"
+  },
+  {
+   "n": 106,
+   "question": "In what year was Peter Scholze appointed the Chancellor's Professor at the University of California, Berkeley?",
+   "expected": "2014"
+  },
+  {
+   "n": 107,
+   "question": "Who is credited with the binomial name of the yellowfin sole?",
+   "expected": "Pallas"
+  },
+  {
+   "n": 108,
+   "question": "In which year was Kim Thompson awarded the Inkpot Award?",
+   "expected": "2001"
+  },
+  {
+   "n": 109,
+   "question": "In which year did Ratan Parimoo (an Indian art historian from Kashmir) win first prize in Painting, Annual Exhibition, J & K Cultural Akademi?",
+   "expected": "1966"
+  },
+  {
+   "n": 110,
+   "question": "In what state did Henry R. Luce, co-founder of Time Inc. and creator of TIME, LIFE, Fortune, and Sports Illustrated, first meet Reverend Billy Graham?",
+   "expected": "South Carolina"
+  },
+  {
+   "n": 111,
+   "question": "In what year was Natalia Dmitriyevna Shpiller awarded the Lenin Prize?",
+   "expected": "1951"
+  },
+  {
+   "n": 112,
+   "question": "Which year did Adil Hussain and Kristen Jain get married?",
+   "expected": "2007"
+  },
+  {
+   "n": 113,
+   "question": "Black Gryph0n and Baasik collaborated on which fan-made song in 2021 about Hazbin Hotel's character Alastor?",
+   "expected": "Insane"
+  },
+  {
+   "n": 114,
+   "question": "In which year did Hossein Baharvand, an Iranian stem cell and developmental biologist, receive the Mustafa Prize?",
+   "expected": "2019"
+  },
+  {
+   "n": 115,
+   "question": "What year did Jun Takahashi hold his first men's-only runway show?",
+   "expected": "2009"
+  },
+  {
+   "n": 116,
+   "question": "Who are Myrtle Eagan's parents in the show \"Severance\"?",
+   "expected": "Kier and Imogene Eagan"
+  },
+  {
+   "n": 117,
+   "question": "What was the first name of the wife of the American chemist Ralph E. Oesper?",
+   "expected": "Helen"
+  },
+  {
+   "n": 118,
+   "question": "Who did Rose Matafeo join in July 2020 on the comedy show Tiny Tour of Aotearoa, traveling across New Zealand?",
+   "expected": "Guy Montgomery"
+  },
+  {
+   "n": 119,
+   "question": "What year was the municipality of San José de la Montaña, Antioquia, Colombia, founded?",
+   "expected": "1916"
+  }
+ ]
+}

@@ -1,0 +1,280 @@
+[
+ {
+  "model": "opus-5.5",
+  "side": "cheapvibecode",
+  "kind": "numbers and questions",
+  "replies": 9,
+  "triples": [
+   {
+    "model": "gpt-4o",
+    "probability": 0.8093423375932903
+   },
+   {
+    "model": "gpt-4o",
+    "probability": 0.5642591385273668
+   },
+   {
+    "model": "gpt-4o",
+    "probability": 0.8760447588541707
+   }
+  ],
+  "repeated": [
+   0.28903654485049834,
+   0.25559105431309903,
+   0.2613981762917933,
+   0.24675324675324672,
+   0.2806451612903226,
+   0.2898089171974523,
+   0.2768729641693811,
+   0.23920265780730898,
+   0.3138461538461539
+  ]
+ },
+ {
+  "model": "opus-5.5",
+  "side": "cheapvibecode",
+  "kind": "numbers",
+  "replies": 9,
+  "triples": [
+   {
+    "model": "opus-5.5",
+    "probability": 0.9958633416502255
+   },
+   {
+    "model": "opus-5.5",
+    "probability": 0.9999763430551416
+   },
+   {
+    "model": "opus-5.5",
+    "probability": 0.9996623775969503
+   }
+  ],
+  "repeated": [
+   0.3192771084337349,
+   0.3107692307692308,
+   0.3301587301587302,
+   0.32930513595166166,
+   0.26315789473684215,
+   0.3516819571865444,
+   0.3186119873817035,
+   0.29801324503311255,
+   0.31313131313131315
+  ]
+ },
+ {
+  "model": "opus-5.5",
+  "side": "official",
+  "kind": "numbers and questions",
+  "replies": 3,
+  "triples": [
+   {
+    "model": "opus-5.5",
+    "probability": 0.9995292088487733
+   }
+  ],
+  "repeated": [
+   0.02922077922077926,
+   0.006644518272425293,
+   0.013029315960912058
+  ]
+ },
+ {
+  "model": "opus-5.5",
+  "side": "official",
+  "kind": "numbers",
+  "replies": 6,
+  "triples": [
+   {
+    "model": "opus-5.5",
+    "probability": 0.9998303472587269
+   },
+   {
+    "model": "opus-5.5",
+    "probability": 0.9956441375615331
+   }
+  ],
+  "repeated": [
+   0,
+   0.0033112582781457123,
+   0,
+   0,
+   0.02083333333333337,
+   0
+  ]
+ },
+ {
+  "model": "opus-5.6",
+  "side": "cheapvibecode",
+  "kind": "numbers and questions",
+  "replies": 9,
+  "triples": [
+   {
+    "model": "gpt-4o",
+    "probability": 0.4402843790121548
+   },
+   {
+    "model": "gpt-4o",
+    "probability": 0.9989508177764211
+   },
+   {
+    "model": "gpt-6.2-sol",
+    "probability": 0.6232905231008099
+   }
+  ],
+  "repeated": [
+   0.31543624161073824,
+   0.3593220338983051,
+   0.33438485804416407,
+   0.3258785942492013,
+   0.30519480519480524,
+   0.3261538461538461,
+   0.35220125786163525,
+   0.047169811320754707,
+   0.3232323232323232
+  ]
+ },
+ {
+  "model": "opus-5.6",
+  "side": "cheapvibecode",
+  "kind": "numbers",
+  "replies": 9,
+  "triples": [
+   {
+    "model": "opus-5.6",
+    "probability": 0.9993075585156413
+   },
+   {
+    "model": "opus-5.6",
+    "probability": 0.9986575011123433
+   },
+   {
+    "model": "opus-5.6",
+    "probability": 0.9653261264654297
+   }
+  ],
+  "repeated": [
+   0.29721362229102166,
+   0.30153846153846153,
+   0.3022508038585209,
+   0.30097087378640774,
+   0.2785234899328859,
+   0.3012048192771084,
+   0.32326283987915405,
+   0.26086956521739135,
+   0.3237179487179487
+  ]
+ },
+ {
+  "model": "opus-5.6",
+  "side": "official",
+  "kind": "numbers and questions",
+  "replies": 6,
+  "triples": [
+   {
+    "model": "opus-5.6",
+    "probability": 0.9975846260381791
+   },
+   {
+    "model": "opus-5.6",
+    "probability": 0.9997832426871487
+   }
+  ],
+  "repeated": [
+   0,
+   0.0119760479041916,
+   0.006309148264984188,
+   0,
+   0,
+   0
+  ]
+ },
+ {
+  "model": "opus-5.6",
+  "side": "official",
+  "kind": "numbers",
+  "replies": 6,
+  "triples": [
+   {
+    "model": "opus-5.6",
+    "probability": 0.9988477706195867
+   },
+   {
+    "model": "opus-5.6",
+    "probability": 0.9999573074412382
+   }
+  ],
+  "repeated": [
+   0.003215434083601254,
+   0.0029850746268657025,
+   0,
+   0,
+   0,
+   0
+  ]
+ },
+ {
+  "model": "sonnet-5.6",
+  "side": "cheapvibecode",
+  "kind": "numbers and questions",
+  "replies": 9,
+  "triples": [
+   {
+    "model": "gpt-4o",
+    "probability": 0.8996911725679476
+   },
+   {
+    "model": "sonnet-5.6",
+    "probability": 0.5183835145484269
+   },
+   {
+    "model": "sonnet-5.6",
+    "probability": 0.9921392249415946
+   }
+  ],
+  "repeated": [
+   0.33333333333333337,
+   0.30363036303630364,
+   0.3396825396825397,
+   0.35423197492163006,
+   0.28767123287671237,
+   0.30085959885386815,
+   0.3003003003003003,
+   0.009646302250803873,
+   0.32413793103448274
+  ]
+ },
+ {
+  "model": "sonnet-5.6",
+  "side": "cheapvibecode",
+  "kind": "numbers",
+  "replies": 3,
+  "triples": [
+   {
+    "model": "sonnet-5.6",
+    "probability": 0.9976808933466097
+   }
+  ],
+  "repeated": [
+   0.2883435582822086,
+   0.3323076923076923,
+   0.33447098976109213
+  ]
+ },
+ {
+  "model": "sonnet-5.6",
+  "side": "official",
+  "kind": "numbers and questions",
+  "replies": 3,
+  "triples": [
+   {
+    "model": "sonnet-5.6",
+    "probability": 0.9998826502826652
+   }
+  ],
+  "repeated": [
+   0.01016949152542368,
+   0.009868421052631526,
+   0.0031746031746031633
+  ]
+ }
+]

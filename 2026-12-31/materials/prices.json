@@ -1,0 +1,61 @@
+{
+ "source": "https://cheapvibecode.ru/models",
+ "date": "2026-12-31",
+ "unit": "service tokens per one model token",
+ "models": {
+  "fable-5.2": {
+   "input": 70.0,
+   "output": 350.0,
+   "cache_read": 1.75,
+   "cache_write": 87.5
+  },
+  "opus-5.6": {
+   "input": 35.0,
+   "output": 175.0,
+   "cache_read": 1.75,
+   "cache_write": 43.75
+  },
+  "opus-5.5": {
+   "input": 35.0,
+   "output": 175.0,
+   "cache_read": 1.75,
+   "cache_write": 43.75
+  },
+  "opus-5": {
+   "input": 43.75,
+   "output": 218.75,
+   "cache_read": 4.375,
+   "cache_write": 54.6875
+  },
+  "opus-4.6": {
+   "input": 43.75,
+   "output": 218.75,
+   "cache_read": 4.375,
+   "cache_write": 54.6875
+  },
+  "sonnet-5.6": {
+   "input": 17.5,
+   "output": 87.5,
+   "cache_read": 0.875,
+   "cache_write": 21.875
+  },
+  "sonnet-5.5": {
+   "input": 17.5,
+   "output": 87.5,
+   "cache_read": 0.875,
+   "cache_write": 21.875
+  },
+  "sonnet-5": {
+   "input": 17.5,
+   "output": 87.5,
+   "cache_read": 1.75,
+   "cache_write": 21.875
+  },
+  "haiku-5.5": {
+   "input": 0.875,
+   "output": 4.375,
+   "cache_read": 0.0875,
+   "cache_write": 1.09375
+  }
+ }
+}
